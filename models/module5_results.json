@@ -1,0 +1,14 @@
+{
+  "total_users": 73,
+  "total_events": 2000,
+  "modules_executed": [],
+  "clusters_formed": 0,
+  "nudges_generated": 0,
+  "rewards_collected": 0,
+  "performance_metrics": {
+    "avg_embedding_dim": 128,
+    "total_clusters": 0,
+    "avg_reward": 0.0,
+    "nudge_success_rate": 0.0
+  }
+}

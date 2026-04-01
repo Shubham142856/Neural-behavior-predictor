@@ -1,0 +1,23 @@
+{
+  "venvPath": ".",
+  "venv": ".venv",
+  "pythonPath": ".venv/Scripts/python.exe",
+  "pythonVersion": "3.13",
+  "typeCheckingMode": "basic",
+  "include": [
+    "."
+  ],
+  "exclude": [
+    ".venv",
+    "node_modules",
+    "__pycache__",
+    ".pytest_cache"
+  ],
+  "extraPythonPath": [
+    "shared",
+    "services"
+  ],
+  "reportMissingImports": false,
+  "reportMissingTypeStubs": false,
+  "stubPath": ""
+}

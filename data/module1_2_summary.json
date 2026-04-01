@@ -1,0 +1,17 @@
+{
+  "timestamp": "2026-03-31T10:41:28.151489",
+  "pipeline": "Module 1 + Module 2",
+  "raw_events": 500,
+  "filtered_events": 500,
+  "filter_rate": 0.0,
+  "user_sessions": 18,
+  "embeddings_generated": 18,
+  "embedding_dim": 128,
+  "avg_events_per_user": 27.77777777777778,
+  "embedding_statistics": {
+    "mean": 0.0009181105415336788,
+    "std": 0.08838357776403427,
+    "min": -0.23585642874240875,
+    "max": 0.21875448524951935
+  }
+}

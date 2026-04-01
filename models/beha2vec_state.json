@@ -1,0 +1,8 @@
+{
+  "embedding_dim": 128,
+  "learning_rate": 0.001,
+  "training_epochs_target": 150,
+  "training_epochs_current": 0,
+  "description": "Beha2Vec transformer model state - Requires 150 epochs minimum for proper cluster formation",
+  "training_history": []
+}

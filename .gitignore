@@ -1,0 +1,119 @@
+# ============================================================
+# NEURAL BEHAVIOR PREDICTOR - GITIGNORE
+# ============================================================
+
+# ============================================================
+# Python & Virtual Environments
+# ============================================================
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg
+*.egg-info/
+dist/
+build/
+.Python
+env/
+venv/
+ENV/
+.venv/
+.env_venv/
+pip-log.txt
+pip-delete-this-directory.txt
+
+# ============================================================
+# IDE & Editor
+# ============================================================
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+.sublime-project
+.sublime-workspace
+*.code-workspace
+
+# ============================================================
+# SENSITIVE: ENVIRONMENT & SECRETS
+# ============================================================
+.env
+.env.local
+.env.*.local
+.env.production.local
+*.key
+*.pem
+*.crt
+
+# ============================================================
+# TESTING & COVERAGE
+# ============================================================
+.pytest_cache/
+.coverage
+.coverage.*
+htmlcov/
+.tox/
+.hypothesis/
+
+# ============================================================
+# RUNTIME LOGS
+# ============================================================
+*.log
+logs/
+*.out
+
+# ============================================================
+# LARGE BINARY FILES (Keep structure, exclude binaries)
+# ============================================================
+# Pre-trained models - too large for GitHub
+models/*.pt
+models/*.ckpt
+models/*.pth
+models/*.bin
+models/*.h5
+models/*.onnx
+
+# ============================================================
+# RAW DATA (Keep processed structure only)
+# ============================================================
+data/raw/
+data/*.csv
+data/*.jsonl
+!data/google_merch_store/processed/*.jsonl
+
+# ============================================================
+# System & Temporary
+# ============================================================
+.DS_Store
+Thumbs.db
+*.tmp
+*.bak
+*.swp
+*~
+
+# ============================================================
+# OS specific
+# ============================================================
+.AppleDouble
+.LSOverride
+network.log
+._*
+/models/*.pth
+
+# Cache
+.cache/
+*.cache
+
+# OS
+Thumbs.db
+.DS_Store
+
+# Notebooks
+.ipynb_checkpoints/
+*.ipynb
+
+# Temporary
+tmp/
+temp/
+*.tmp

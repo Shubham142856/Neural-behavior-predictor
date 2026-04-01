@@ -1,0 +1,2113 @@
+user_id,ts,url,page_title,referrer,event_type,session_id
+user_1,1000385359.0,https://www.googlestore.com/product/home,Pixel Phone - Google Store,,view_item,0
+user_1,1003790062.0,https://www.googlestore.com/product/nest,Pixel Phone - Google Store,,view_item,1
+user_1,1111242550.0,https://www.googlestore.com/search?q=phone,Checkout,,page_view,2
+user_1,1128878605.0,https://www.googlestore.com/product/pixel,Pixel Phone - Google Store,,page_view,3
+user_1,1130197925.0,https://www.googlestore.com/product/home,Shopping Cart,,purchase,4
+user_1,1132412144.0,https://www.googlestore.com/product/nest,Nest Hub - Google Store,,purchase,5
+user_1,1148306457.0,https://www.googlestore.com/checkout,Pixel Phone - Google Store,,purchase,6
+user_1,1168262169.0,https://www.googlestore.com/product/home,Shopping Cart,,view_item,7
+user_1,1252734376.0,https://www.googlestore.com/product/pixel,Shopping Cart,,page_view,8
+user_1,1329191954.0,https://www.googlestore.com/search?q=phone,Pixel Phone - Google Store,,view_item,9
+user_1,1397125767.0,https://www.googlestore.com/help,Google Home,,page_view,10
+user_1,1433846310.0,https://www.googlestore.com/help,Nest Hub - Google Store,,purchase,11
+user_1,1459004360.0,https://www.googlestore.com/product/pixel,Checkout,,add_to_cart,12
+user_1,1487366957.0,https://www.googlestore.com/search?q=phone,Google Home,,view_item,13
+user_1,1504516808.0,https://www.googlestore.com/product/pixel,Shopping Cart,,purchase,14
+user_1,1520467734.0,https://www.googlestore.com/product/pixel,Pixel Phone - Google Store,,page_view,15
+user_1,1521529021.0,https://www.googlestore.com/cart,Google Home,,add_to_cart,16
+user_1,1562914849.0,https://www.googlestore.com/product/nest,Google Home,,view_item,17
+user_1,1636703217.0,https://www.googlestore.com/search?q=phone,Checkout,,page_view,18
+user_1,1718091855.0,https://www.googlestore.com/product/pixel,Checkout,,add_to_cart,19
+user_1,1747548012.0,https://www.googlestore.com/product/home,Google Home,,add_to_cart,20
+user_1,1796122149.0,https://www.googlestore.com/product/home,Shopping Cart,,view_item,21
+user_1,1814421404.0,https://www.googlestore.com/product/pixel,Nest Hub - Google Store,,page_view,22
+user_1,1816104845.0,https://www.googlestore.com/checkout,Pixel Phone - Google Store,,add_to_cart,23
+user_1,1840698688.0,https://www.googlestore.com/help,Nest Hub - Google Store,,purchase,24
+user_1,1867929552.0,https://www.googlestore.com/product/home,Pixel Phone - Google Store,,page_view,25
+user_104,1048986802.0,https://www.googlestore.com/help,Google Home,,add_to_cart,0
+user_104,1123387688.0,https://www.googlestore.com/product/home,Checkout,,purchase,1
+user_104,1241670319.0,https://www.googlestore.com/cart,Pixel Phone - Google Store,,view_item,2
+user_104,1293704847.0,https://www.googlestore.com/search?q=phone,Nest Hub - Google Store,,purchase,3
+user_104,1310601498.0,https://www.googlestore.com/product/home,Checkout,,purchase,4
+user_104,1369057860.0,https://www.googlestore.com/product/nest,Google Home,,view_item,5
+user_104,1384354486.0,https://www.googlestore.com/search?q=phone,Shopping Cart,,add_to_cart,6
+user_104,1392132873.0,https://www.googlestore.com/product/home,Pixel Phone - Google Store,,view_item,7
+user_104,1392922085.0,https://www.googlestore.com/search?q=phone,Checkout,,purchase,8
+user_104,1494838944.0,https://www.googlestore.com/help,Pixel Phone - Google Store,,view_item,9
+user_104,1563502643.0,https://www.googlestore.com/product/nest,Nest Hub - Google Store,,add_to_cart,10
+user_104,1762431983.0,https://www.googlestore.com/product/nest,Nest Hub - Google Store,,page_view,11
+user_104,1779216777.0,https://www.googlestore.com/product/nest,Pixel Phone - Google Store,,page_view,12
+user_104,1815810114.0,https://www.googlestore.com/checkout,Shopping Cart,,add_to_cart,13
+user_104,1945584549.0,https://www.googlestore.com/cart,Checkout,,page_view,14
+user_106,1004921860.0,https://www.googlestore.com/product/home,Checkout,,view_item,0
+user_106,1015792607.0,https://www.googlestore.com/help,Checkout,,view_item,1
+user_106,1082662963.0,https://www.googlestore.com/product/home,Checkout,,purchase,2
+user_106,1090746193.0,https://www.googlestore.com/checkout,Pixel Phone - Google Store,,view_item,3
+user_106,1096746384.0,https://www.googlestore.com/help,Checkout,,page_view,4
+user_106,1111888250.0,https://www.googlestore.com/product/nest,Google Home,,add_to_cart,5
+user_106,1117958124.0,https://www.googlestore.com/search?q=phone,Nest Hub - Google Store,,purchase,6
+user_106,1141820645.0,https://www.googlestore.com/help,Pixel Phone - Google Store,,page_view,7
+user_106,1205930722.0,https://www.googlestore.com/help,Pixel Phone - Google Store,,add_to_cart,8
+user_106,1233132890.0,https://www.googlestore.com/product/pixel,Nest Hub - Google Store,,add_to_cart,9
+user_106,1269179153.0,https://www.googlestore.com/product/nest,Nest Hub - Google Store,,page_view,10
+user_106,1296966973.0,https://www.googlestore.com/product/nest,Shopping Cart,,view_item,11
+user_106,1349546243.0,https://www.googlestore.com/help,Checkout,,view_item,12
+user_106,1430869425.0,https://www.googlestore.com/product/home,Pixel Phone - Google Store,,view_item,13
+user_106,1463062508.0,https://www.googlestore.com/help,Checkout,,purchase,14
+user_106,1471819840.0,https://www.googlestore.com/product/pixel,Checkout,,view_item,15
+user_106,1507661453.0,https://www.googlestore.com/product/nest,Google Home,,add_to_cart,16
+user_106,1538845506.0,https://www.googlestore.com/product/pixel,Pixel Phone - Google Store,,purchase,17
+user_106,1579460381.0,https://www.googlestore.com/cart,Nest Hub - Google Store,,view_item,18
+user_106,1623856254.0,https://www.googlestore.com/search?q=phone,Google Home,,purchase,19
+user_106,1688326083.0,https://www.googlestore.com/help,Pixel Phone - Google Store,,view_item,20
+user_106,1691874033.0,https://www.googlestore.com/product/nest,Checkout,,add_to_cart,21
+user_106,1725048181.0,https://www.googlestore.com/checkout,Google Home,,add_to_cart,22
+user_106,1802016620.0,https://www.googlestore.com/cart,Pixel Phone - Google Store,,add_to_cart,23
+user_106,1812105736.0,https://www.googlestore.com/help,Google Home,,page_view,24
+user_106,1840557292.0,https://www.googlestore.com/product/home,Shopping Cart,,page_view,25
+user_106,1854450689.0,https://www.googlestore.com/checkout,Checkout,,add_to_cart,26
+user_106,1929523768.0,https://www.googlestore.com/product/nest,Checkout,,purchase,27
+user_106,1950175128.0,https://www.googlestore.com/checkout,Google Home,,add_to_cart,28
+user_106,1988554688.0,https://www.googlestore.com/product/nest,Pixel Phone - Google Store,,purchase,29
+user_106,1999539725.0,https://www.googlestore.com/help,Pixel Phone - Google Store,,add_to_cart,30
+user_122,1035714675.0,https://www.googlestore.com/help,Checkout,,purchase,0
+user_122,1056403596.0,https://www.googlestore.com/search?q=phone,Checkout,,page_view,1
+user_122,1097267708.0,https://www.googlestore.com/cart,Pixel Phone - Google Store,,purchase,2
+user_122,1179137754.0,https://www.googlestore.com/cart,Google Home,,purchase,3
+user_122,1192747651.0,https://www.googlestore.com/search?q=phone,Checkout,,page_view,4
+user_122,1205153284.0,https://www.googlestore.com/product/pixel,Checkout,,view_item,5
+user_122,1211895073.0,https://www.googlestore.com/cart,Nest Hub - Google Store,,view_item,6
+user_122,1225065366.0,https://www.googlestore.com/product/pixel,Shopping Cart,,view_item,7
+user_122,1243473083.0,https://www.googlestore.com/cart,Nest Hub - Google Store,,purchase,8
+user_122,1334828505.0,https://www.googlestore.com/cart,Nest Hub - Google Store,,purchase,9
+user_122,1382237887.0,https://www.googlestore.com/search?q=phone,Google Home,,purchase,10
+user_122,1406963354.0,https://www.googlestore.com/cart,Shopping Cart,,add_to_cart,11
+user_122,1408582891.0,https://www.googlestore.com/checkout,Google Home,,add_to_cart,12
+user_122,1436237654.0,https://www.googlestore.com/product/pixel,Nest Hub - Google Store,,view_item,13
+user_122,1448734207.0,https://www.googlestore.com/cart,Google Home,,add_to_cart,14
+user_122,1524066421.0,https://www.googlestore.com/product/nest,Shopping Cart,,page_view,15
+user_122,1547853409.0,https://www.googlestore.com/checkout,Nest Hub - Google Store,,page_view,16
+user_122,1571984424.0,https://www.googlestore.com/search?q=phone,Checkout,,page_view,17
+user_122,1585001769.0,https://www.googlestore.com/cart,Google Home,,view_item,18
+user_122,1626403412.0,https://www.googlestore.com/product/nest,Google Home,,view_item,19
+user_122,1651039372.0,https://www.googlestore.com/product/pixel,Pixel Phone - Google Store,,page_view,20
+user_122,1651152657.0,https://www.googlestore.com/checkout,Checkout,,purchase,21
+user_122,1677389930.0,https://www.googlestore.com/search?q=phone,Checkout,,page_view,22
+user_122,1685886790.0,https://www.googlestore.com/search?q=phone,Google Home,,view_item,23
+user_122,1690317583.0,https://www.googlestore.com/checkout,Shopping Cart,,add_to_cart,24
+user_122,1692367854.0,https://www.googlestore.com/search?q=phone,Nest Hub - Google Store,,add_to_cart,25
+user_122,1762250692.0,https://www.googlestore.com/product/nest,Google Home,,purchase,26
+user_122,1793604366.0,https://www.googlestore.com/help,Shopping Cart,,page_view,27
+user_122,1861646927.0,https://www.googlestore.com/search?q=phone,Nest Hub - Google Store,,page_view,28
+user_122,1884632515.0,https://www.googlestore.com/search?q=phone,Shopping Cart,,view_item,29
+user_122,1888113204.0,https://www.googlestore.com/search?q=phone,Google Home,,purchase,30
+user_122,1898684904.0,https://www.googlestore.com/cart,Shopping Cart,,page_view,31
+user_122,1900412936.0,https://www.googlestore.com/search?q=phone,Checkout,,page_view,32
+user_122,1920198846.0,https://www.googlestore.com/product/nest,Nest Hub - Google Store,,add_to_cart,33
+user_122,1951252248.0,https://www.googlestore.com/help,Checkout,,add_to_cart,34
+user_122,1990619637.0,https://www.googlestore.com/help,Google Home,,purchase,35
+user_125,1090234791.0,https://www.googlestore.com/search?q=phone,Shopping Cart,,purchase,0
+user_125,1093220633.0,https://www.googlestore.com/product/home,Checkout,,add_to_cart,1
+user_125,1105238216.0,https://www.googlestore.com/checkout,Pixel Phone - Google Store,,view_item,2
+user_125,1126030117.0,https://www.googlestore.com/search?q=phone,Nest Hub - Google Store,,page_view,3
+user_125,1133915315.0,https://www.googlestore.com/search?q=phone,Checkout,,add_to_cart,4
+user_125,1134948864.0,https://www.googlestore.com/product/pixel,Checkout,,purchase,5
+user_125,1205237717.0,https://www.googlestore.com/product/pixel,Nest Hub - Google Store,,add_to_cart,6
+user_125,1227919586.0,https://www.googlestore.com/product/home,Pixel Phone - Google Store,,add_to_cart,7
+user_125,1228438611.0,https://www.googlestore.com/checkout,Pixel Phone - Google Store,,add_to_cart,8
+user_125,1289485325.0,https://www.googlestore.com/search?q=phone,Nest Hub - Google Store,,purchase,9
+user_125,1314345999.0,https://www.googlestore.com/search?q=phone,Pixel Phone - Google Store,,add_to_cart,10
+user_125,1314362131.0,https://www.googlestore.com/help,Google Home,,purchase,11
+user_125,1332934196.0,https://www.googlestore.com/checkout,Google Home,,add_to_cart,12
+user_125,1402366996.0,https://www.googlestore.com/checkout,Google Home,,page_view,13
+user_125,1463811460.0,https://www.googlestore.com/cart,Google Home,,add_to_cart,14
+user_125,1501717981.0,https://www.googlestore.com/search?q=phone,Checkout,,view_item,15
+user_125,1532204761.0,https://www.googlestore.com/product/pixel,Nest Hub - Google Store,,add_to_cart,16
+user_125,1536494518.0,https://www.googlestore.com/help,Shopping Cart,,purchase,17
+user_125,1558262586.0,https://www.googlestore.com/checkout,Google Home,,view_item,18
+user_125,1561950725.0,https://www.googlestore.com/product/nest,Nest Hub - Google Store,,page_view,19
+user_125,1565558348.0,https://www.googlestore.com/product/nest,Shopping Cart,,page_view,20
+user_125,1591881678.0,https://www.googlestore.com/search?q=phone,Checkout,,add_to_cart,21
+user_125,1646238718.0,https://www.googlestore.com/product/pixel,Shopping Cart,,page_view,22
+user_125,1681226462.0,https://www.googlestore.com/search?q=phone,Nest Hub - Google Store,,page_view,23
+user_125,1699949327.0,https://www.googlestore.com/product/pixel,Pixel Phone - Google Store,,view_item,24
+user_125,1758725400.0,https://www.googlestore.com/cart,Google Home,,page_view,25
+user_125,1769648712.0,https://www.googlestore.com/search?q=phone,Pixel Phone - Google Store,,page_view,26
+user_125,1772202368.0,https://www.googlestore.com/help,Shopping Cart,,purchase,27
+user_125,1803144757.0,https://www.googlestore.com/product/home,Checkout,,view_item,28
+user_125,1848212156.0,https://www.googlestore.com/cart,Pixel Phone - Google Store,,add_to_cart,29
+user_125,1859810968.0,https://www.googlestore.com/product/nest,Checkout,,view_item,30
+user_125,1859989162.0,https://www.googlestore.com/product/home,Google Home,,add_to_cart,31
+user_125,1894403419.0,https://www.googlestore.com/search?q=phone,Checkout,,add_to_cart,32
+user_125,1907649691.0,https://www.googlestore.com/product/home,Checkout,,view_item,33
+user_125,1917621908.0,https://www.googlestore.com/search?q=phone,Shopping Cart,,add_to_cart,34
+user_125,1922616673.0,https://www.googlestore.com/product/pixel,Checkout,,add_to_cart,35
+user_125,1975420748.0,https://www.googlestore.com/product/home,Checkout,,purchase,36
+user_125,1982009612.0,https://www.googlestore.com/product/nest,Checkout,,add_to_cart,37
+user_130,1001748704.0,https://www.googlestore.com/product/pixel,Nest Hub - Google Store,,page_view,0
+user_130,1032247101.0,https://www.googlestore.com/product/pixel,Shopping Cart,,view_item,1
+user_130,1036786126.0,https://www.googlestore.com/product/home,Google Home,,purchase,2
+user_130,1043100067.0,https://www.googlestore.com/product/home,Nest Hub - Google Store,,page_view,3
+user_130,1074268863.0,https://www.googlestore.com/checkout,Checkout,,view_item,4
+user_130,1092503342.0,https://www.googlestore.com/help,Google Home,,purchase,5
+user_130,1096424000.0,https://www.googlestore.com/product/nest,Google Home,,view_item,6
+user_130,1111670386.0,https://www.googlestore.com/checkout,Google Home,,page_view,7
+user_130,1127088019.0,https://www.googlestore.com/checkout,Checkout,,page_view,8
+user_130,1128658604.0,https://www.googlestore.com/cart,Nest Hub - Google Store,,page_view,9
+user_130,1227056872.0,https://www.googlestore.com/help,Google Home,,purchase,10
+user_130,1243783389.0,https://www.googlestore.com/product/nest,Nest Hub - Google Store,,purchase,11
+user_130,1282449345.0,https://www.googlestore.com/help,Shopping Cart,,view_item,12
+user_130,1296474701.0,https://www.googlestore.com/search?q=phone,Google Home,,add_to_cart,13
+user_130,1297745132.0,https://www.googlestore.com/search?q=phone,Google Home,,purchase,14
+user_130,1312824336.0,https://www.googlestore.com/search?q=phone,Nest Hub - Google Store,,view_item,15
+user_130,1315135107.0,https://www.googlestore.com/help,Google Home,,purchase,16
+user_130,1339159592.0,https://www.googlestore.com/product/pixel,Checkout,,view_item,17
+user_130,1365692672.0,https://www.googlestore.com/help,Shopping Cart,,add_to_cart,18
+user_130,1421865376.0,https://www.googlestore.com/help,Pixel Phone - Google Store,,purchase,19
+user_130,1491706054.0,https://www.googlestore.com/checkout,Pixel Phone - Google Store,,purchase,20
+user_130,1511220972.0,https://www.googlestore.com/search?q=phone,Pixel Phone - Google Store,,purchase,21
+user_130,1566924908.0,https://www.googlestore.com/cart,Google Home,,purchase,22
+user_130,1588783962.0,https://www.googlestore.com/checkout,Nest Hub - Google Store,,view_item,23
+user_130,1593570409.0,https://www.googlestore.com/product/pixel,Google Home,,view_item,24
+user_130,1598950407.0,https://www.googlestore.com/cart,Google Home,,page_view,25
+user_130,1624209000.0,https://www.googlestore.com/product/pixel,Nest Hub - Google Store,,add_to_cart,26
+user_130,1658025929.0,https://www.googlestore.com/product/pixel,Nest Hub - Google Store,,add_to_cart,27
+user_130,1703229929.0,https://www.googlestore.com/checkout,Shopping Cart,,purchase,28
+user_130,1722544342.0,https://www.googlestore.com/cart,Google Home,,view_item,29
+user_130,1730118188.0,https://www.googlestore.com/product/nest,Checkout,,purchase,30
+user_130,1762628572.0,https://www.googlestore.com/product/nest,Checkout,,page_view,31
+user_130,1778262891.0,https://www.googlestore.com/cart,Google Home,,view_item,32
+user_130,1828045100.0,https://www.googlestore.com/product/home,Shopping Cart,,purchase,33
+user_130,1835113379.0,https://www.googlestore.com/cart,Nest Hub - Google Store,,view_item,34
+user_130,1956748700.0,https://www.googlestore.com/search?q=phone,Pixel Phone - Google Store,,page_view,35
+user_130,1975928013.0,https://www.googlestore.com/product/home,Google Home,,view_item,36
+user_147,1009460238.0,https://www.googlestore.com/product/nest,Checkout,,view_item,0
+user_147,1067080102.0,https://www.googlestore.com/checkout,Pixel Phone - Google Store,,add_to_cart,1
+user_147,1165195765.0,https://www.googlestore.com/product/home,Nest Hub - Google Store,,page_view,2
+user_147,1194674911.0,https://www.googlestore.com/product/home,Pixel Phone - Google Store,,add_to_cart,3
+user_147,1201032664.0,https://www.googlestore.com/search?q=phone,Pixel Phone - Google Store,,view_item,4
+user_147,1215804824.0,https://www.googlestore.com/help,Nest Hub - Google Store,,view_item,5
+user_147,1253438041.0,https://www.googlestore.com/help,Google Home,,add_to_cart,6
+user_147,1256558825.0,https://www.googlestore.com/product/nest,Shopping Cart,,purchase,7
+user_147,1279378136.0,https://www.googlestore.com/product/nest,Nest Hub - Google Store,,page_view,8
+user_147,1288413776.0,https://www.googlestore.com/checkout,Shopping Cart,,purchase,9
+user_147,1301943725.0,https://www.googlestore.com/product/home,Shopping Cart,,purchase,10
+user_147,1318997589.0,https://www.googlestore.com/product/pixel,Google Home,,view_item,11
+user_147,1321512213.0,https://www.googlestore.com/product/home,Nest Hub - Google Store,,view_item,12
+user_147,1374994968.0,https://www.googlestore.com/help,Checkout,,view_item,13
+user_147,1382169788.0,https://www.googlestore.com/product/home,Google Home,,add_to_cart,14
+user_147,1393916083.0,https://www.googlestore.com/search?q=phone,Shopping Cart,,purchase,15
+user_147,1403562076.0,https://www.googlestore.com/help,Shopping Cart,,add_to_cart,16
+user_147,1444191426.0,https://www.googlestore.com/cart,Google Home,,purchase,17
+user_147,1447027858.0,https://www.googlestore.com/search?q=phone,Nest Hub - Google Store,,purchase,18
+user_147,1465693919.0,https://www.googlestore.com/product/pixel,Shopping Cart,,purchase,19
+user_147,1545340128.0,https://www.googlestore.com/product/pixel,Shopping Cart,,page_view,20
+user_147,1552639189.0,https://www.googlestore.com/help,Shopping Cart,,view_item,21
+user_147,1612958991.0,https://www.googlestore.com/help,Nest Hub - Google Store,,page_view,22
+user_147,1615412100.0,https://www.googlestore.com/search?q=phone,Google Home,,purchase,23
+user_147,1635130378.0,https://www.googlestore.com/product/nest,Shopping Cart,,page_view,24
+user_147,1635399179.0,https://www.googlestore.com/cart,Shopping Cart,,add_to_cart,25
+user_147,1682169487.0,https://www.googlestore.com/product/pixel,Shopping Cart,,add_to_cart,26
+user_147,1707026742.0,https://www.googlestore.com/help,Checkout,,add_to_cart,27
+user_147,1710685815.0,https://www.googlestore.com/cart,Shopping Cart,,purchase,28
+user_147,1719562739.0,https://www.googlestore.com/search?q=phone,Google Home,,view_item,29
+user_147,1748756532.0,https://www.googlestore.com/help,Google Home,,page_view,30
+user_147,1759718466.0,https://www.googlestore.com/product/pixel,Shopping Cart,,view_item,31
+user_147,1786858101.0,https://www.googlestore.com/product/home,Shopping Cart,,page_view,32
+user_147,1793459866.0,https://www.googlestore.com/cart,Google Home,,page_view,33
+user_147,1847272220.0,https://www.googlestore.com/product/nest,Checkout,,add_to_cart,34
+user_147,1895409057.0,https://www.googlestore.com/product/nest,Nest Hub - Google Store,,page_view,35
+user_147,1906180667.0,https://www.googlestore.com/product/home,Nest Hub - Google Store,,page_view,36
+user_147,1951486896.0,https://www.googlestore.com/cart,Pixel Phone - Google Store,,page_view,37
+user_147,1977955572.0,https://www.googlestore.com/product/nest,Checkout,,page_view,38
+user_15,1040731291.0,https://www.googlestore.com/help,Pixel Phone - Google Store,,page_view,0
+user_15,1074217760.0,https://www.googlestore.com/product/pixel,Nest Hub - Google Store,,add_to_cart,1
+user_15,1119500370.0,https://www.googlestore.com/cart,Checkout,,add_to_cart,2
+user_15,1129790074.0,https://www.googlestore.com/product/nest,Checkout,,add_to_cart,3
+user_15,1143523636.0,https://www.googlestore.com/product/nest,Checkout,,page_view,4
+user_15,1281846662.0,https://www.googlestore.com/search?q=phone,Checkout,,purchase,5
+user_15,1312078934.0,https://www.googlestore.com/product/pixel,Google Home,,page_view,6
+user_15,1341242711.0,https://www.googlestore.com/help,Pixel Phone - Google Store,,page_view,7
+user_15,1361322650.0,https://www.googlestore.com/search?q=phone,Pixel Phone - Google Store,,page_view,8
+user_15,1365868119.0,https://www.googlestore.com/cart,Shopping Cart,,page_view,9
+user_15,1373183577.0,https://www.googlestore.com/cart,Google Home,,purchase,10
+user_15,1403072105.0,https://www.googlestore.com/product/pixel,Pixel Phone - Google Store,,purchase,11
+user_15,1481679844.0,https://www.googlestore.com/cart,Google Home,,page_view,12
+user_15,1515852150.0,https://www.googlestore.com/search?q=phone,Pixel Phone - Google Store,,purchase,13
+user_15,1524093973.0,https://www.googlestore.com/product/home,Checkout,,page_view,14
+user_15,1545494490.0,https://www.googlestore.com/product/nest,Nest Hub - Google Store,,page_view,15
+user_15,1580571913.0,https://www.googlestore.com/cart,Checkout,,view_item,16
+user_15,1583045298.0,https://www.googlestore.com/product/pixel,Checkout,,purchase,17
+user_15,1593346519.0,https://www.googlestore.com/product/pixel,Google Home,,page_view,18
+user_15,1626860497.0,https://www.googlestore.com/checkout,Nest Hub - Google Store,,page_view,19
+user_15,1653700420.0,https://www.googlestore.com/cart,Google Home,,page_view,20
+user_15,1658258799.0,https://www.googlestore.com/product/nest,Nest Hub - Google Store,,add_to_cart,21
+user_15,1680971883.0,https://www.googlestore.com/product/home,Checkout,,purchase,22
+user_15,1690304358.0,https://www.googlestore.com/help,Pixel Phone - Google Store,,view_item,23
+user_15,1700765220.0,https://www.googlestore.com/help,Checkout,,page_view,24
+user_15,1726486938.0,https://www.googlestore.com/help,Nest Hub - Google Store,,view_item,25
+user_15,1732133053.0,https://www.googlestore.com/product/pixel,Checkout,,page_view,26
+user_15,1777731980.0,https://www.googlestore.com/search?q=phone,Nest Hub - Google Store,,purchase,27
+user_15,1821771791.0,https://www.googlestore.com/cart,Checkout,,view_item,28
+user_15,1824137458.0,https://www.googlestore.com/search?q=phone,Shopping Cart,,purchase,29
+user_15,1858272146.0,https://www.googlestore.com/product/pixel,Checkout,,view_item,30
+user_15,1885379509.0,https://www.googlestore.com/product/home,Pixel Phone - Google Store,,view_item,31
+user_15,1903249813.0,https://www.googlestore.com/product/home,Google Home,,view_item,32
+user_15,1914630514.0,https://www.googlestore.com/product/nest,Checkout,,view_item,33
+user_15,1939230114.0,https://www.googlestore.com/product/home,Shopping Cart,,view_item,34
+user_15,1942456345.0,https://www.googlestore.com/search?q=phone,Checkout,,add_to_cart,35
+user_15,1972685285.0,https://www.googlestore.com/checkout,Pixel Phone - Google Store,,view_item,36
+user_15,1995787032.0,https://www.googlestore.com/search?q=phone,Checkout,,purchase,37
+user_153,1070060278.0,https://www.googlestore.com/help,Checkout,,add_to_cart,0
+user_153,1081827532.0,https://www.googlestore.com/product/pixel,Pixel Phone - Google Store,,add_to_cart,1
+user_153,1093779599.0,https://www.googlestore.com/checkout,Google Home,,page_view,2
+user_153,1117856052.0,https://www.googlestore.com/search?q=phone,Pixel Phone - Google Store,,view_item,3
+user_153,1164675013.0,https://www.googlestore.com/product/nest,Google Home,,add_to_cart,4
+user_153,1182975066.0,https://www.googlestore.com/search?q=phone,Google Home,,purchase,5
+user_153,1190527867.0,https://www.googlestore.com/cart,Nest Hub - Google Store,,view_item,6
+user_153,1202779849.0,https://www.googlestore.com/checkout,Shopping Cart,,add_to_cart,7
+user_153,1203521934.0,https://www.googlestore.com/product/pixel,Google Home,,purchase,8
+user_153,1218346712.0,https://www.googlestore.com/help,Nest Hub - Google Store,,add_to_cart,9
+user_153,1239615838.0,https://www.googlestore.com/product/home,Pixel Phone - Google Store,,purchase,10
+user_153,1301513145.0,https://www.googlestore.com/search?q=phone,Checkout,,add_to_cart,11
+user_153,1316581953.0,https://www.googlestore.com/product/nest,Shopping Cart,,add_to_cart,12
+user_153,1359598896.0,https://www.googlestore.com/checkout,Google Home,,purchase,13
+user_153,1362536027.0,https://www.googlestore.com/product/nest,Google Home,,page_view,14
+user_153,1362898737.0,https://www.googlestore.com/checkout,Nest Hub - Google Store,,page_view,15
+user_153,1374608118.0,https://www.googlestore.com/search?q=phone,Google Home,,purchase,16
+user_153,1407643732.0,https://www.googlestore.com/cart,Checkout,,view_item,17
+user_153,1413460230.0,https://www.googlestore.com/cart,Google Home,,purchase,18
+user_153,1420357924.0,https://www.googlestore.com/help,Nest Hub - Google Store,,purchase,19
+user_153,1455948298.0,https://www.googlestore.com/product/nest,Shopping Cart,,add_to_cart,20
+user_153,1464977466.0,https://www.googlestore.com/checkout,Google Home,,add_to_cart,21
+user_153,1492848856.0,https://www.googlestore.com/checkout,Shopping Cart,,purchase,22
+user_153,1499770262.0,https://www.googlestore.com/product/nest,Shopping Cart,,view_item,23
+user_153,1563402233.0,https://www.googlestore.com/product/nest,Checkout,,page_view,24
+user_153,1580424367.0,https://www.googlestore.com/help,Pixel Phone - Google Store,,page_view,25
+user_153,1597552060.0,https://www.googlestore.com/help,Checkout,,purchase,26
+user_153,1598655945.0,https://www.googlestore.com/product/pixel,Shopping Cart,,purchase,27
+user_153,1609688505.0,https://www.googlestore.com/product/home,Google Home,,page_view,28
+user_153,1682167909.0,https://www.googlestore.com/help,Checkout,,add_to_cart,29
+user_153,1697727152.0,https://www.googlestore.com/product/pixel,Shopping Cart,,view_item,30
+user_153,1793528962.0,https://www.googlestore.com/cart,Pixel Phone - Google Store,,view_item,31
+user_153,1834903126.0,https://www.googlestore.com/search?q=phone,Checkout,,add_to_cart,32
+user_153,1841737733.0,https://www.googlestore.com/search?q=phone,Nest Hub - Google Store,,view_item,33
+user_153,1916579944.0,https://www.googlestore.com/product/nest,Google Home,,view_item,34
+user_153,1920280128.0,https://www.googlestore.com/help,Pixel Phone - Google Store,,add_to_cart,35
+user_153,1932165521.0,https://www.googlestore.com/product/home,Nest Hub - Google Store,,add_to_cart,36
+user_153,1934263581.0,https://www.googlestore.com/search?q=phone,Google Home,,add_to_cart,37
+user_153,1980199184.0,https://www.googlestore.com/search?q=phone,Nest Hub - Google Store,,view_item,38
+user_153,1983053403.0,https://www.googlestore.com/product/pixel,Pixel Phone - Google Store,,add_to_cart,39
+user_162,1013030251.0,https://www.googlestore.com/product/home,Google Home,,page_view,0
+user_162,1046093970.0,https://www.googlestore.com/product/home,Nest Hub - Google Store,,view_item,1
+user_162,1053593142.0,https://www.googlestore.com/cart,Checkout,,view_item,2
+user_162,1089901430.0,https://www.googlestore.com/product/home,Nest Hub - Google Store,,page_view,3
+user_162,1100957193.0,https://www.googlestore.com/product/pixel,Google Home,,purchase,4
+user_162,1109036954.0,https://www.googlestore.com/cart,Nest Hub - Google Store,,add_to_cart,5
+user_162,1147009091.0,https://www.googlestore.com/search?q=phone,Shopping Cart,,view_item,6
+user_162,1276033158.0,https://www.googlestore.com/help,Google Home,,page_view,7
+user_162,1285573817.0,https://www.googlestore.com/search?q=phone,Checkout,,add_to_cart,8
+user_162,1287924842.0,https://www.googlestore.com/checkout,Google Home,,page_view,9
+user_162,1300299748.0,https://www.googlestore.com/product/nest,Google Home,,view_item,10
+user_162,1356559874.0,https://www.googlestore.com/search?q=phone,Shopping Cart,,purchase,11
+user_162,1378577405.0,https://www.googlestore.com/product/pixel,Google Home,,purchase,12
+user_162,1382143565.0,https://www.googlestore.com/product/home,Google Home,,add_to_cart,13
+user_162,1395957814.0,https://www.googlestore.com/product/pixel,Shopping Cart,,purchase,14
+user_162,1488450573.0,https://www.googlestore.com/help,Google Home,,purchase,15
+user_162,1564421629.0,https://www.googlestore.com/help,Pixel Phone - Google Store,,view_item,16
+user_162,1609773998.0,https://www.googlestore.com/product/home,Google Home,,purchase,17
+user_162,1663535181.0,https://www.googlestore.com/checkout,Pixel Phone - Google Store,,add_to_cart,18
+user_162,1689887795.0,https://www.googlestore.com/product/pixel,Nest Hub - Google Store,,add_to_cart,19
+user_162,1691755737.0,https://www.googlestore.com/cart,Checkout,,add_to_cart,20
+user_162,1728427071.0,https://www.googlestore.com/product/pixel,Nest Hub - Google Store,,view_item,21
+user_162,1872756834.0,https://www.googlestore.com/product/nest,Pixel Phone - Google Store,,page_view,22
+user_162,1878391581.0,https://www.googlestore.com/search?q=phone,Google Home,,view_item,23
+user_162,1881227363.0,https://www.googlestore.com/help,Google Home,,add_to_cart,24
+user_162,1976644613.0,https://www.googlestore.com/product/pixel,Checkout,,add_to_cart,25
+user_162,1982009132.0,https://www.googlestore.com/product/home,Shopping Cart,,page_view,26
+user_172,1172748779.0,https://www.googlestore.com/product/home,Pixel Phone - Google Store,,page_view,0
+user_172,1268891149.0,https://www.googlestore.com/product/home,Nest Hub - Google Store,,page_view,1
+user_172,1352866908.0,https://www.googlestore.com/cart,Pixel Phone - Google Store,,purchase,2
+user_172,1372319734.0,https://www.googlestore.com/product/pixel,Google Home,,page_view,3
+user_172,1394614648.0,https://www.googlestore.com/product/nest,Nest Hub - Google Store,,purchase,4
+user_172,1467908422.0,https://www.googlestore.com/checkout,Google Home,,purchase,5
+user_172,1694652549.0,https://www.googlestore.com/search?q=phone,Google Home,,add_to_cart,6
+user_172,1787298868.0,https://www.googlestore.com/product/home,Shopping Cart,,page_view,7
+user_179,1265025500.0,https://www.googlestore.com/product/nest,Nest Hub - Google Store,,add_to_cart,0
+user_179,1311961367.0,https://www.googlestore.com/help,Checkout,,page_view,1
+user_179,1433411945.0,https://www.googlestore.com/product/home,Google Home,,add_to_cart,2
+user_179,1524698917.0,https://www.googlestore.com/checkout,Checkout,,purchase,3
+user_179,1550714698.0,https://www.googlestore.com/checkout,Pixel Phone - Google Store,,add_to_cart,4
+user_179,1727164680.0,https://www.googlestore.com/product/nest,Checkout,,purchase,5
+user_194,1153286926.0,https://www.googlestore.com/product/pixel,Google Home,,view_item,0
+user_194,1194589475.0,https://www.googlestore.com/product/home,Shopping Cart,,view_item,1
+user_194,1198621195.0,https://www.googlestore.com/product/home,Checkout,,page_view,2
+user_194,1275476815.0,https://www.googlestore.com/product/nest,Google Home,,purchase,3
+user_194,1335710793.0,https://www.googlestore.com/help,Nest Hub - Google Store,,view_item,4
+user_194,1337716808.0,https://www.googlestore.com/product/pixel,Pixel Phone - Google Store,,page_view,5
+user_194,1359811021.0,https://www.googlestore.com/product/nest,Nest Hub - Google Store,,page_view,6
+user_194,1427120057.0,https://www.googlestore.com/help,Google Home,,purchase,7
+user_194,1435506323.0,https://www.googlestore.com/product/nest,Nest Hub - Google Store,,page_view,8
+user_194,1590643551.0,https://www.googlestore.com/product/pixel,Checkout,,purchase,9
+user_194,1590698348.0,https://www.googlestore.com/product/home,Checkout,,purchase,10
+user_194,1655602044.0,https://www.googlestore.com/product/nest,Checkout,,view_item,11
+user_194,1672493286.0,https://www.googlestore.com/checkout,Pixel Phone - Google Store,,add_to_cart,12
+user_194,1698314476.0,https://www.googlestore.com/product/pixel,Google Home,,page_view,13
+user_194,1710350145.0,https://www.googlestore.com/product/home,Nest Hub - Google Store,,purchase,14
+user_194,1724945716.0,https://www.googlestore.com/search?q=phone,Checkout,,page_view,15
+user_194,1777619196.0,https://www.googlestore.com/product/pixel,Pixel Phone - Google Store,,view_item,16
+user_194,1790138160.0,https://www.googlestore.com/product/nest,Nest Hub - Google Store,,view_item,17
+user_194,1834109513.0,https://www.googlestore.com/product/home,Shopping Cart,,purchase,18
+user_194,1859785211.0,https://www.googlestore.com/product/home,Nest Hub - Google Store,,purchase,19
+user_20,1053319224.0,https://www.googlestore.com/checkout,Shopping Cart,,view_item,0
+user_20,1070752046.0,https://www.googlestore.com/cart,Google Home,,purchase,1
+user_20,1100930975.0,https://www.googlestore.com/cart,Shopping Cart,,add_to_cart,2
+user_20,1238884825.0,https://www.googlestore.com/help,Shopping Cart,,add_to_cart,3
+user_20,1268444430.0,https://www.googlestore.com/cart,Google Home,,purchase,4
+user_20,1272287568.0,https://www.googlestore.com/cart,Nest Hub - Google Store,,page_view,5
+user_20,1276341842.0,https://www.googlestore.com/help,Checkout,,page_view,6
+user_20,1344227968.0,https://www.googlestore.com/product/home,Shopping Cart,,purchase,7
+user_20,1366074272.0,https://www.googlestore.com/cart,Shopping Cart,,add_to_cart,8
+user_20,1368786950.0,https://www.googlestore.com/product/home,Nest Hub - Google Store,,purchase,9
+user_20,1390493943.0,https://www.googlestore.com/product/nest,Nest Hub - Google Store,,page_view,10
+user_20,1435753267.0,https://www.googlestore.com/cart,Checkout,,view_item,11
+user_20,1437224718.0,https://www.googlestore.com/product/home,Google Home,,view_item,12
+user_20,1524252086.0,https://www.googlestore.com/cart,Checkout,,page_view,13
+user_20,1618901505.0,https://www.googlestore.com/search?q=phone,Shopping Cart,,page_view,14
+user_20,1717171281.0,https://www.googlestore.com/product/pixel,Nest Hub - Google Store,,page_view,15
+user_20,1746234520.0,https://www.googlestore.com/search?q=phone,Checkout,,view_item,16
+user_20,1836981379.0,https://www.googlestore.com/product/home,Nest Hub - Google Store,,purchase,17
+user_20,1952620482.0,https://www.googlestore.com/product/nest,Google Home,,page_view,18
+user_203,1258330438.0,https://www.googlestore.com/search?q=phone,Shopping Cart,,purchase,0
+user_203,1448205813.0,https://www.googlestore.com/product/nest,Pixel Phone - Google Store,,purchase,1
+user_203,1630986710.0,https://www.googlestore.com/product/nest,Pixel Phone - Google Store,,page_view,2
+user_203,1792322385.0,https://www.googlestore.com/help,Checkout,,view_item,3
+user_203,1846741920.0,https://www.googlestore.com/search?q=phone,Pixel Phone - Google Store,,page_view,4
+user_208,1000880200.0,https://www.googlestore.com/checkout,Google Home,,purchase,0
+user_208,1026631724.0,https://www.googlestore.com/help,Checkout,,purchase,1
+user_208,1054956397.0,https://www.googlestore.com/product/pixel,Nest Hub - Google Store,,purchase,2
+user_208,1144800172.0,https://www.googlestore.com/product/home,Nest Hub - Google Store,,page_view,3
+user_208,1176202568.0,https://www.googlestore.com/search?q=phone,Google Home,,add_to_cart,4
+user_208,1188276474.0,https://www.googlestore.com/product/pixel,Shopping Cart,,add_to_cart,5
+user_208,1251221745.0,https://www.googlestore.com/checkout,Pixel Phone - Google Store,,purchase,6
+user_208,1283144668.0,https://www.googlestore.com/checkout,Nest Hub - Google Store,,view_item,7
+user_208,1297386380.0,https://www.googlestore.com/product/pixel,Google Home,,add_to_cart,8
+user_208,1305630264.0,https://www.googlestore.com/help,Pixel Phone - Google Store,,page_view,9
+user_208,1324931995.0,https://www.googlestore.com/product/home,Google Home,,add_to_cart,10
+user_208,1349214170.0,https://www.googlestore.com/product/pixel,Pixel Phone - Google Store,,view_item,11
+user_208,1394034619.0,https://www.googlestore.com/search?q=phone,Shopping Cart,,view_item,12
+user_208,1411975851.0,https://www.googlestore.com/checkout,Checkout,,purchase,13
+user_208,1472847109.0,https://www.googlestore.com/product/nest,Shopping Cart,,view_item,14
+user_208,1511637872.0,https://www.googlestore.com/product/home,Google Home,,view_item,15
+user_208,1532002821.0,https://www.googlestore.com/help,Nest Hub - Google Store,,add_to_cart,16
+user_208,1533039821.0,https://www.googlestore.com/checkout,Nest Hub - Google Store,,view_item,17
+user_208,1550221771.0,https://www.googlestore.com/product/home,Nest Hub - Google Store,,page_view,18
+user_208,1560501417.0,https://www.googlestore.com/product/nest,Pixel Phone - Google Store,,purchase,19
+user_208,1563539747.0,https://www.googlestore.com/help,Checkout,,view_item,20
+user_208,1565700176.0,https://www.googlestore.com/search?q=phone,Google Home,,view_item,21
+user_208,1592794045.0,https://www.googlestore.com/help,Shopping Cart,,purchase,22
+user_208,1693923016.0,https://www.googlestore.com/checkout,Pixel Phone - Google Store,,view_item,23
+user_208,1705372011.0,https://www.googlestore.com/product/nest,Pixel Phone - Google Store,,page_view,24
+user_208,1731320544.0,https://www.googlestore.com/cart,Checkout,,add_to_cart,25
+user_208,1858402687.0,https://www.googlestore.com/checkout,Shopping Cart,,view_item,26
+user_208,1873508432.0,https://www.googlestore.com/search?q=phone,Checkout,,page_view,27
+user_208,1930686433.0,https://www.googlestore.com/checkout,Google Home,,view_item,28
+user_208,1948774450.0,https://www.googlestore.com/cart,Pixel Phone - Google Store,,view_item,29
+user_208,1965936640.0,https://www.googlestore.com/product/home,Nest Hub - Google Store,,view_item,30
+user_208,1984744053.0,https://www.googlestore.com/checkout,Pixel Phone - Google Store,,purchase,31
+user_208,1988792004.0,https://www.googlestore.com/product/nest,Nest Hub - Google Store,,view_item,32
+user_208,1993034645.0,https://www.googlestore.com/help,Nest Hub - Google Store,,add_to_cart,33
+user_233,1009780336.0,https://www.googlestore.com/cart,Nest Hub - Google Store,,page_view,0
+user_233,1153069593.0,https://www.googlestore.com/cart,Pixel Phone - Google Store,,add_to_cart,1
+user_233,1159763089.0,https://www.googlestore.com/product/home,Checkout,,purchase,2
+user_233,1218255468.0,https://www.googlestore.com/help,Nest Hub - Google Store,,add_to_cart,3
+user_233,1237847284.0,https://www.googlestore.com/product/pixel,Shopping Cart,,add_to_cart,4
+user_233,1260583312.0,https://www.googlestore.com/search?q=phone,Checkout,,view_item,5
+user_233,1306986708.0,https://www.googlestore.com/product/home,Shopping Cart,,view_item,6
+user_233,1316952218.0,https://www.googlestore.com/product/nest,Nest Hub - Google Store,,add_to_cart,7
+user_233,1317657266.0,https://www.googlestore.com/search?q=phone,Google Home,,page_view,8
+user_233,1407956481.0,https://www.googlestore.com/product/nest,Shopping Cart,,page_view,9
+user_233,1429445049.0,https://www.googlestore.com/product/home,Google Home,,add_to_cart,10
+user_233,1438769010.0,https://www.googlestore.com/cart,Google Home,,purchase,11
+user_233,1485438565.0,https://www.googlestore.com/product/nest,Checkout,,page_view,12
+user_233,1583859412.0,https://www.googlestore.com/cart,Nest Hub - Google Store,,purchase,13
+user_233,1627133253.0,https://www.googlestore.com/product/pixel,Pixel Phone - Google Store,,purchase,14
+user_233,1647189688.0,https://www.googlestore.com/product/home,Checkout,,view_item,15
+user_233,1662860692.0,https://www.googlestore.com/product/home,Checkout,,purchase,16
+user_233,1689011116.0,https://www.googlestore.com/checkout,Shopping Cart,,add_to_cart,17
+user_233,1693881199.0,https://www.googlestore.com/search?q=phone,Shopping Cart,,add_to_cart,18
+user_233,1700785415.0,https://www.googlestore.com/cart,Google Home,,view_item,19
+user_233,1710184946.0,https://www.googlestore.com/checkout,Pixel Phone - Google Store,,add_to_cart,20
+user_233,1735403586.0,https://www.googlestore.com/product/nest,Nest Hub - Google Store,,view_item,21
+user_233,1754314435.0,https://www.googlestore.com/product/nest,Shopping Cart,,page_view,22
+user_233,1766544084.0,https://www.googlestore.com/cart,Nest Hub - Google Store,,add_to_cart,23
+user_233,1785612006.0,https://www.googlestore.com/help,Shopping Cart,,add_to_cart,24
+user_233,1807535827.0,https://www.googlestore.com/product/nest,Checkout,,page_view,25
+user_233,1853775311.0,https://www.googlestore.com/product/home,Google Home,,purchase,26
+user_233,1881796440.0,https://www.googlestore.com/search?q=phone,Pixel Phone - Google Store,,add_to_cart,27
+user_233,1884657538.0,https://www.googlestore.com/cart,Google Home,,add_to_cart,28
+user_233,1953327528.0,https://www.googlestore.com/help,Checkout,,page_view,29
+user_233,1961976358.0,https://www.googlestore.com/checkout,Shopping Cart,,view_item,30
+user_233,1984140872.0,https://www.googlestore.com/product/pixel,Shopping Cart,,purchase,31
+user_233,1996392338.0,https://www.googlestore.com/help,Nest Hub - Google Store,,add_to_cart,32
+user_241,1018158213.0,https://www.googlestore.com/product/nest,Google Home,,purchase,0
+user_241,1074601599.0,https://www.googlestore.com/checkout,Shopping Cart,,page_view,1
+user_241,1118285693.0,https://www.googlestore.com/product/nest,Checkout,,view_item,2
+user_241,1239186703.0,https://www.googlestore.com/checkout,Pixel Phone - Google Store,,add_to_cart,3
+user_241,1272344538.0,https://www.googlestore.com/product/home,Pixel Phone - Google Store,,add_to_cart,4
+user_241,1308676177.0,https://www.googlestore.com/product/pixel,Checkout,,view_item,5
+user_241,1359888248.0,https://www.googlestore.com/product/nest,Pixel Phone - Google Store,,purchase,6
+user_241,1373676175.0,https://www.googlestore.com/cart,Nest Hub - Google Store,,add_to_cart,7
+user_241,1379278070.0,https://www.googlestore.com/help,Nest Hub - Google Store,,add_to_cart,8
+user_241,1500806961.0,https://www.googlestore.com/search?q=phone,Pixel Phone - Google Store,,purchase,9
+user_241,1592769765.0,https://www.googlestore.com/product/home,Nest Hub - Google Store,,page_view,10
+user_241,1627942169.0,https://www.googlestore.com/product/home,Shopping Cart,,purchase,11
+user_241,1685892624.0,https://www.googlestore.com/product/home,Nest Hub - Google Store,,page_view,12
+user_241,1830343267.0,https://www.googlestore.com/search?q=phone,Nest Hub - Google Store,,add_to_cart,13
+user_241,1921590132.0,https://www.googlestore.com/product/pixel,Nest Hub - Google Store,,page_view,14
+user_241,1941426850.0,https://www.googlestore.com/help,Checkout,,view_item,15
+user_241,1954662559.0,https://www.googlestore.com/product/home,Pixel Phone - Google Store,,page_view,16
+user_241,1979139101.0,https://www.googlestore.com/help,Google Home,,view_item,17
+user_241,1992145231.0,https://www.googlestore.com/cart,Pixel Phone - Google Store,,purchase,18
+user_245,1072555147.0,https://www.googlestore.com/search?q=phone,Checkout,,page_view,0
+user_245,1083563157.0,https://www.googlestore.com/product/nest,Google Home,,add_to_cart,1
+user_245,1202991277.0,https://www.googlestore.com/cart,Checkout,,view_item,2
+user_245,1443919018.0,https://www.googlestore.com/search?q=phone,Google Home,,purchase,3
+user_245,1639777542.0,https://www.googlestore.com/product/nest,Google Home,,view_item,4
+user_245,1710538986.0,https://www.googlestore.com/product/pixel,Checkout,,purchase,5
+user_245,1712305205.0,https://www.googlestore.com/product/nest,Checkout,,purchase,6
+user_245,1754228979.0,https://www.googlestore.com/cart,Pixel Phone - Google Store,,page_view,7
+user_245,1812707082.0,https://www.googlestore.com/search?q=phone,Google Home,,purchase,8
+user_245,1812909496.0,https://www.googlestore.com/product/nest,Pixel Phone - Google Store,,view_item,9
+user_245,1946799535.0,https://www.googlestore.com/product/pixel,Google Home,,add_to_cart,10
+user_248,1033196480.0,https://www.googlestore.com/product/pixel,Google Home,,purchase,0
+user_248,1112307712.0,https://www.googlestore.com/cart,Pixel Phone - Google Store,,page_view,1
+user_248,1143560925.0,https://www.googlestore.com/checkout,Checkout,,view_item,2
+user_248,1150347604.0,https://www.googlestore.com/help,Google Home,,purchase,3
+user_248,1156351577.0,https://www.googlestore.com/checkout,Checkout,,add_to_cart,4
+user_248,1158723122.0,https://www.googlestore.com/checkout,Pixel Phone - Google Store,,view_item,5
+user_248,1163986314.0,https://www.googlestore.com/cart,Checkout,,purchase,6
+user_248,1215247587.0,https://www.googlestore.com/help,Google Home,,view_item,7
+user_248,1220481671.0,https://www.googlestore.com/checkout,Nest Hub - Google Store,,add_to_cart,8
+user_248,1228045889.0,https://www.googlestore.com/help,Pixel Phone - Google Store,,page_view,9
+user_248,1240735423.0,https://www.googlestore.com/product/home,Google Home,,view_item,10
+user_248,1260036878.0,https://www.googlestore.com/product/nest,Checkout,,add_to_cart,11
+user_248,1268269659.0,https://www.googlestore.com/help,Shopping Cart,,add_to_cart,12
+user_248,1269488700.0,https://www.googlestore.com/product/nest,Nest Hub - Google Store,,add_to_cart,13
+user_248,1294820751.0,https://www.googlestore.com/product/nest,Google Home,,purchase,14
+user_248,1335172040.0,https://www.googlestore.com/product/home,Google Home,,purchase,15
+user_248,1357788197.0,https://www.googlestore.com/product/pixel,Pixel Phone - Google Store,,add_to_cart,16
+user_248,1404563397.0,https://www.googlestore.com/search?q=phone,Checkout,,view_item,17
+user_248,1417335497.0,https://www.googlestore.com/help,Google Home,,add_to_cart,18
+user_248,1422238197.0,https://www.googlestore.com/product/nest,Shopping Cart,,add_to_cart,19
+user_248,1441362795.0,https://www.googlestore.com/product/pixel,Nest Hub - Google Store,,view_item,20
+user_248,1497347761.0,https://www.googlestore.com/checkout,Google Home,,add_to_cart,21
+user_248,1534078867.0,https://www.googlestore.com/search?q=phone,Pixel Phone - Google Store,,add_to_cart,22
+user_248,1578591574.0,https://www.googlestore.com/product/home,Google Home,,purchase,23
+user_248,1591152147.0,https://www.googlestore.com/product/pixel,Checkout,,view_item,24
+user_248,1599904733.0,https://www.googlestore.com/checkout,Nest Hub - Google Store,,purchase,25
+user_248,1660391499.0,https://www.googlestore.com/cart,Google Home,,page_view,26
+user_248,1672952845.0,https://www.googlestore.com/checkout,Pixel Phone - Google Store,,page_view,27
+user_248,1686981309.0,https://www.googlestore.com/cart,Nest Hub - Google Store,,purchase,28
+user_248,1762069403.0,https://www.googlestore.com/search?q=phone,Shopping Cart,,page_view,29
+user_248,1806211312.0,https://www.googlestore.com/product/pixel,Shopping Cart,,view_item,30
+user_248,1809384991.0,https://www.googlestore.com/product/pixel,Google Home,,purchase,31
+user_248,1831305627.0,https://www.googlestore.com/checkout,Pixel Phone - Google Store,,purchase,32
+user_248,1831907953.0,https://www.googlestore.com/search?q=phone,Pixel Phone - Google Store,,view_item,33
+user_248,1838802437.0,https://www.googlestore.com/product/nest,Checkout,,page_view,34
+user_248,1849027154.0,https://www.googlestore.com/product/pixel,Checkout,,purchase,35
+user_248,1858950312.0,https://www.googlestore.com/product/pixel,Checkout,,page_view,36
+user_248,1876901506.0,https://www.googlestore.com/product/pixel,Checkout,,purchase,37
+user_248,1903376490.0,https://www.googlestore.com/checkout,Nest Hub - Google Store,,page_view,38
+user_248,1905914760.0,https://www.googlestore.com/product/home,Shopping Cart,,add_to_cart,39
+user_248,1910763760.0,https://www.googlestore.com/product/home,Checkout,,purchase,40
+user_248,1914980956.0,https://www.googlestore.com/product/pixel,Google Home,,view_item,41
+user_248,1940185573.0,https://www.googlestore.com/search?q=phone,Checkout,,add_to_cart,42
+user_248,1946267880.0,https://www.googlestore.com/product/pixel,Google Home,,add_to_cart,43
+user_263,1005206464.0,https://www.googlestore.com/cart,Checkout,,purchase,0
+user_263,1051608556.0,https://www.googlestore.com/checkout,Checkout,,purchase,1
+user_263,1104203686.0,https://www.googlestore.com/cart,Shopping Cart,,page_view,2
+user_263,1114346215.0,https://www.googlestore.com/help,Shopping Cart,,view_item,3
+user_263,1115730919.0,https://www.googlestore.com/product/nest,Shopping Cart,,add_to_cart,4
+user_263,1197553303.0,https://www.googlestore.com/product/home,Nest Hub - Google Store,,page_view,5
+user_263,1229788185.0,https://www.googlestore.com/product/home,Shopping Cart,,add_to_cart,6
+user_263,1233382137.0,https://www.googlestore.com/product/home,Google Home,,purchase,7
+user_263,1245209821.0,https://www.googlestore.com/product/home,Checkout,,purchase,8
+user_263,1335715033.0,https://www.googlestore.com/product/nest,Pixel Phone - Google Store,,purchase,9
+user_263,1353757488.0,https://www.googlestore.com/help,Checkout,,view_item,10
+user_263,1395703953.0,https://www.googlestore.com/product/home,Shopping Cart,,add_to_cart,11
+user_263,1408449271.0,https://www.googlestore.com/help,Shopping Cart,,purchase,12
+user_263,1454816123.0,https://www.googlestore.com/search?q=phone,Checkout,,purchase,13
+user_263,1491577978.0,https://www.googlestore.com/search?q=phone,Checkout,,view_item,14
+user_263,1542493960.0,https://www.googlestore.com/product/nest,Shopping Cart,,view_item,15
+user_263,1563127201.0,https://www.googlestore.com/product/home,Checkout,,page_view,16
+user_263,1605121214.0,https://www.googlestore.com/checkout,Pixel Phone - Google Store,,add_to_cart,17
+user_263,1667730615.0,https://www.googlestore.com/cart,Checkout,,view_item,18
+user_263,1670449828.0,https://www.googlestore.com/help,Shopping Cart,,add_to_cart,19
+user_263,1689462976.0,https://www.googlestore.com/product/nest,Google Home,,view_item,20
+user_263,1691491447.0,https://www.googlestore.com/product/home,Pixel Phone - Google Store,,purchase,21
+user_263,1692217961.0,https://www.googlestore.com/product/pixel,Google Home,,add_to_cart,22
+user_263,1736474369.0,https://www.googlestore.com/search?q=phone,Checkout,,page_view,23
+user_263,1741533091.0,https://www.googlestore.com/product/pixel,Nest Hub - Google Store,,page_view,24
+user_263,1754298967.0,https://www.googlestore.com/search?q=phone,Nest Hub - Google Store,,page_view,25
+user_263,1816758714.0,https://www.googlestore.com/cart,Nest Hub - Google Store,,view_item,26
+user_263,1900263497.0,https://www.googlestore.com/product/home,Google Home,,view_item,27
+user_263,1906715144.0,https://www.googlestore.com/search?q=phone,Checkout,,view_item,28
+user_263,1918431231.0,https://www.googlestore.com/cart,Checkout,,purchase,29
+user_263,1921348902.0,https://www.googlestore.com/product/pixel,Checkout,,view_item,30
+user_263,1944075870.0,https://www.googlestore.com/help,Nest Hub - Google Store,,add_to_cart,31
+user_263,1978632123.0,https://www.googlestore.com/cart,Google Home,,add_to_cart,32
+user_264,1019075986.0,https://www.googlestore.com/product/pixel,Pixel Phone - Google Store,,view_item,0
+user_264,1020348375.0,https://www.googlestore.com/product/nest,Checkout,,view_item,1
+user_264,1023675409.0,https://www.googlestore.com/checkout,Shopping Cart,,page_view,2
+user_264,1091398274.0,https://www.googlestore.com/search?q=phone,Nest Hub - Google Store,,add_to_cart,3
+user_264,1119095192.0,https://www.googlestore.com/product/home,Shopping Cart,,view_item,4
+user_264,1128062117.0,https://www.googlestore.com/checkout,Pixel Phone - Google Store,,view_item,5
+user_264,1153969574.0,https://www.googlestore.com/cart,Pixel Phone - Google Store,,view_item,6
+user_264,1181445238.0,https://www.googlestore.com/checkout,Pixel Phone - Google Store,,add_to_cart,7
+user_264,1231823717.0,https://www.googlestore.com/product/pixel,Pixel Phone - Google Store,,add_to_cart,8
+user_264,1265267986.0,https://www.googlestore.com/help,Pixel Phone - Google Store,,page_view,9
+user_264,1284571446.0,https://www.googlestore.com/product/nest,Google Home,,purchase,10
+user_264,1356289108.0,https://www.googlestore.com/product/home,Nest Hub - Google Store,,page_view,11
+user_264,1368441827.0,https://www.googlestore.com/cart,Pixel Phone - Google Store,,view_item,12
+user_264,1427211480.0,https://www.googlestore.com/help,Pixel Phone - Google Store,,purchase,13
+user_264,1506597987.0,https://www.googlestore.com/search?q=phone,Checkout,,add_to_cart,14
+user_264,1507669668.0,https://www.googlestore.com/product/pixel,Shopping Cart,,page_view,15
+user_264,1508773880.0,https://www.googlestore.com/product/nest,Checkout,,view_item,16
+user_264,1617768112.0,https://www.googlestore.com/help,Nest Hub - Google Store,,add_to_cart,17
+user_264,1618229282.0,https://www.googlestore.com/help,Shopping Cart,,page_view,18
+user_264,1643303175.0,https://www.googlestore.com/product/home,Pixel Phone - Google Store,,purchase,19
+user_264,1659158526.0,https://www.googlestore.com/product/nest,Pixel Phone - Google Store,,page_view,20
+user_264,1659476781.0,https://www.googlestore.com/product/pixel,Google Home,,page_view,21
+user_264,1685045634.0,https://www.googlestore.com/checkout,Nest Hub - Google Store,,purchase,22
+user_264,1694664474.0,https://www.googlestore.com/search?q=phone,Pixel Phone - Google Store,,add_to_cart,23
+user_264,1706853508.0,https://www.googlestore.com/cart,Pixel Phone - Google Store,,add_to_cart,24
+user_264,1721056393.0,https://www.googlestore.com/product/nest,Checkout,,add_to_cart,25
+user_264,1740094656.0,https://www.googlestore.com/product/home,Google Home,,add_to_cart,26
+user_264,1771160586.0,https://www.googlestore.com/product/home,Shopping Cart,,view_item,27
+user_264,1772481920.0,https://www.googlestore.com/help,Checkout,,page_view,28
+user_264,1806143246.0,https://www.googlestore.com/search?q=phone,Google Home,,add_to_cart,29
+user_264,1865994155.0,https://www.googlestore.com/help,Nest Hub - Google Store,,purchase,30
+user_264,1886505641.0,https://www.googlestore.com/help,Shopping Cart,,add_to_cart,31
+user_264,1928555973.0,https://www.googlestore.com/search?q=phone,Shopping Cart,,purchase,32
+user_264,1943922865.0,https://www.googlestore.com/product/nest,Pixel Phone - Google Store,,page_view,33
+user_27,1004403933.0,https://www.googlestore.com/product/home,Shopping Cart,,view_item,0
+user_27,1042663120.0,https://www.googlestore.com/product/home,Checkout,,page_view,1
+user_27,1190881051.0,https://www.googlestore.com/cart,Checkout,,add_to_cart,2
+user_27,1260564480.0,https://www.googlestore.com/help,Shopping Cart,,view_item,3
+user_27,1265156058.0,https://www.googlestore.com/product/home,Nest Hub - Google Store,,view_item,4
+user_27,1274936101.0,https://www.googlestore.com/product/home,Nest Hub - Google Store,,page_view,5
+user_27,1376611712.0,https://www.googlestore.com/help,Shopping Cart,,view_item,6
+user_27,1489893413.0,https://www.googlestore.com/product/pixel,Checkout,,add_to_cart,7
+user_27,1492242659.0,https://www.googlestore.com/search?q=phone,Google Home,,purchase,8
+user_27,1518644021.0,https://www.googlestore.com/search?q=phone,Nest Hub - Google Store,,view_item,9
+user_27,1534701539.0,https://www.googlestore.com/checkout,Checkout,,purchase,10
+user_27,1568791314.0,https://www.googlestore.com/product/home,Checkout,,purchase,11
+user_27,1568841897.0,https://www.googlestore.com/product/nest,Checkout,,add_to_cart,12
+user_27,1569934515.0,https://www.googlestore.com/cart,Checkout,,view_item,13
+user_27,1635475781.0,https://www.googlestore.com/product/nest,Pixel Phone - Google Store,,view_item,14
+user_27,1647111234.0,https://www.googlestore.com/product/nest,Shopping Cart,,purchase,15
+user_27,1648672263.0,https://www.googlestore.com/checkout,Pixel Phone - Google Store,,add_to_cart,16
+user_27,1699286463.0,https://www.googlestore.com/cart,Checkout,,page_view,17
+user_27,1711822257.0,https://www.googlestore.com/product/nest,Checkout,,view_item,18
+user_27,1785763350.0,https://www.googlestore.com/search?q=phone,Google Home,,view_item,19
+user_27,1816550318.0,https://www.googlestore.com/search?q=phone,Google Home,,page_view,20
+user_27,1825588163.0,https://www.googlestore.com/product/home,Nest Hub - Google Store,,purchase,21
+user_27,1873494215.0,https://www.googlestore.com/search?q=phone,Pixel Phone - Google Store,,add_to_cart,22
+user_27,1904547177.0,https://www.googlestore.com/product/home,Nest Hub - Google Store,,page_view,23
+user_27,1985142892.0,https://www.googlestore.com/search?q=phone,Pixel Phone - Google Store,,view_item,24
+user_272,1023614844.0,https://www.googlestore.com/product/home,Shopping Cart,,page_view,0
+user_272,1061808421.0,https://www.googlestore.com/checkout,Shopping Cart,,add_to_cart,1
+user_272,1085470908.0,https://www.googlestore.com/cart,Shopping Cart,,page_view,2
+user_272,1161890360.0,https://www.googlestore.com/product/pixel,Shopping Cart,,add_to_cart,3
+user_272,1171562124.0,https://www.googlestore.com/product/home,Shopping Cart,,purchase,4
+user_272,1175826972.0,https://www.googlestore.com/cart,Nest Hub - Google Store,,purchase,5
+user_272,1176302934.0,https://www.googlestore.com/product/nest,Checkout,,page_view,6
+user_272,1195200168.0,https://www.googlestore.com/search?q=phone,Shopping Cart,,view_item,7
+user_272,1211610027.0,https://www.googlestore.com/cart,Nest Hub - Google Store,,page_view,8
+user_272,1217433616.0,https://www.googlestore.com/product/home,Checkout,,page_view,9
+user_272,1231621262.0,https://www.googlestore.com/search?q=phone,Nest Hub - Google Store,,add_to_cart,10
+user_272,1249748303.0,https://www.googlestore.com/checkout,Pixel Phone - Google Store,,page_view,11
+user_272,1263567339.0,https://www.googlestore.com/search?q=phone,Checkout,,page_view,12
+user_272,1274380756.0,https://www.googlestore.com/help,Nest Hub - Google Store,,purchase,13
+user_272,1281462008.0,https://www.googlestore.com/help,Pixel Phone - Google Store,,add_to_cart,14
+user_272,1295462364.0,https://www.googlestore.com/help,Checkout,,purchase,15
+user_272,1307111757.0,https://www.googlestore.com/cart,Pixel Phone - Google Store,,add_to_cart,16
+user_272,1331704355.0,https://www.googlestore.com/help,Shopping Cart,,view_item,17
+user_272,1364790292.0,https://www.googlestore.com/product/nest,Checkout,,page_view,18
+user_272,1376926249.0,https://www.googlestore.com/product/pixel,Google Home,,add_to_cart,19
+user_272,1388584345.0,https://www.googlestore.com/checkout,Google Home,,purchase,20
+user_272,1479510498.0,https://www.googlestore.com/cart,Pixel Phone - Google Store,,page_view,21
+user_272,1480036761.0,https://www.googlestore.com/checkout,Pixel Phone - Google Store,,purchase,22
+user_272,1542495920.0,https://www.googlestore.com/product/pixel,Shopping Cart,,purchase,23
+user_272,1555022963.0,https://www.googlestore.com/search?q=phone,Pixel Phone - Google Store,,add_to_cart,24
+user_272,1564382185.0,https://www.googlestore.com/product/nest,Shopping Cart,,view_item,25
+user_272,1585036838.0,https://www.googlestore.com/product/home,Checkout,,purchase,26
+user_272,1621870301.0,https://www.googlestore.com/product/pixel,Google Home,,add_to_cart,27
+user_272,1665776622.0,https://www.googlestore.com/product/pixel,Checkout,,purchase,28
+user_272,1693305888.0,https://www.googlestore.com/help,Shopping Cart,,page_view,29
+user_272,1702920051.0,https://www.googlestore.com/checkout,Checkout,,view_item,30
+user_272,1730005648.0,https://www.googlestore.com/cart,Google Home,,purchase,31
+user_272,1744516552.0,https://www.googlestore.com/product/pixel,Pixel Phone - Google Store,,add_to_cart,32
+user_272,1779453868.0,https://www.googlestore.com/product/nest,Nest Hub - Google Store,,view_item,33
+user_272,1785914760.0,https://www.googlestore.com/product/nest,Shopping Cart,,page_view,34
+user_272,1814671588.0,https://www.googlestore.com/search?q=phone,Checkout,,add_to_cart,35
+user_272,1817330096.0,https://www.googlestore.com/checkout,Checkout,,add_to_cart,36
+user_272,1854573664.0,https://www.googlestore.com/cart,Google Home,,purchase,37
+user_272,1867092120.0,https://www.googlestore.com/cart,Shopping Cart,,purchase,38
+user_272,1874953888.0,https://www.googlestore.com/product/pixel,Shopping Cart,,purchase,39
+user_272,1881478109.0,https://www.googlestore.com/cart,Checkout,,view_item,40
+user_272,1894882224.0,https://www.googlestore.com/product/pixel,Google Home,,view_item,41
+user_272,1920910467.0,https://www.googlestore.com/product/home,Google Home,,view_item,42
+user_272,1921848760.0,https://www.googlestore.com/search?q=phone,Google Home,,purchase,43
+user_272,1975841833.0,https://www.googlestore.com/cart,Google Home,,view_item,44
+user_272,1989441193.0,https://www.googlestore.com/product/home,Shopping Cart,,add_to_cart,45
+user_274,1056900037.0,https://www.googlestore.com/product/home,Checkout,,purchase,0
+user_274,1089282032.0,https://www.googlestore.com/cart,Nest Hub - Google Store,,page_view,1
+user_274,1102729330.0,https://www.googlestore.com/cart,Shopping Cart,,page_view,2
+user_274,1109194301.0,https://www.googlestore.com/product/home,Google Home,,page_view,3
+user_274,1120826099.0,https://www.googlestore.com/product/pixel,Nest Hub - Google Store,,add_to_cart,4
+user_274,1129777799.0,https://www.googlestore.com/cart,Google Home,,add_to_cart,5
+user_274,1139709818.0,https://www.googlestore.com/product/nest,Shopping Cart,,view_item,6
+user_274,1141207759.0,https://www.googlestore.com/checkout,Nest Hub - Google Store,,purchase,7
+user_274,1141492933.0,https://www.googlestore.com/checkout,Google Home,,page_view,8
+user_274,1153260525.0,https://www.googlestore.com/help,Google Home,,purchase,9
+user_274,1165874846.0,https://www.googlestore.com/help,Shopping Cart,,add_to_cart,10
+user_274,1173680925.0,https://www.googlestore.com/search?q=phone,Checkout,,page_view,11
+user_274,1225078798.0,https://www.googlestore.com/product/nest,Shopping Cart,,page_view,12
+user_274,1257610138.0,https://www.googlestore.com/checkout,Google Home,,add_to_cart,13
+user_274,1266501852.0,https://www.googlestore.com/search?q=phone,Shopping Cart,,add_to_cart,14
+user_274,1276555048.0,https://www.googlestore.com/product/nest,Nest Hub - Google Store,,add_to_cart,15
+user_274,1311182744.0,https://www.googlestore.com/product/home,Pixel Phone - Google Store,,view_item,16
+user_274,1352710420.0,https://www.googlestore.com/product/pixel,Checkout,,view_item,17
+user_274,1415949076.0,https://www.googlestore.com/product/pixel,Checkout,,view_item,18
+user_274,1421597942.0,https://www.googlestore.com/product/nest,Nest Hub - Google Store,,add_to_cart,19
+user_274,1445646762.0,https://www.googlestore.com/product/home,Nest Hub - Google Store,,page_view,20
+user_274,1459225587.0,https://www.googlestore.com/product/home,Nest Hub - Google Store,,view_item,21
+user_274,1513421374.0,https://www.googlestore.com/product/home,Pixel Phone - Google Store,,page_view,22
+user_274,1538598885.0,https://www.googlestore.com/search?q=phone,Checkout,,add_to_cart,23
+user_274,1581608106.0,https://www.googlestore.com/product/nest,Shopping Cart,,view_item,24
+user_274,1587049975.0,https://www.googlestore.com/checkout,Nest Hub - Google Store,,purchase,25
+user_274,1590230028.0,https://www.googlestore.com/product/home,Pixel Phone - Google Store,,page_view,26
+user_274,1592424893.0,https://www.googlestore.com/checkout,Google Home,,purchase,27
+user_274,1690946324.0,https://www.googlestore.com/product/pixel,Checkout,,view_item,28
+user_274,1693955843.0,https://www.googlestore.com/product/home,Pixel Phone - Google Store,,add_to_cart,29
+user_274,1721298360.0,https://www.googlestore.com/product/home,Google Home,,page_view,30
+user_274,1724509325.0,https://www.googlestore.com/help,Pixel Phone - Google Store,,purchase,31
+user_274,1727796618.0,https://www.googlestore.com/product/pixel,Pixel Phone - Google Store,,view_item,32
+user_274,1729533895.0,https://www.googlestore.com/product/home,Shopping Cart,,add_to_cart,33
+user_274,1751027205.0,https://www.googlestore.com/product/pixel,Google Home,,add_to_cart,34
+user_274,1759215471.0,https://www.googlestore.com/checkout,Google Home,,page_view,35
+user_274,1772917624.0,https://www.googlestore.com/checkout,Shopping Cart,,add_to_cart,36
+user_274,1806199055.0,https://www.googlestore.com/product/home,Shopping Cart,,purchase,37
+user_274,1826195476.0,https://www.googlestore.com/product/pixel,Pixel Phone - Google Store,,view_item,38
+user_274,1842013276.0,https://www.googlestore.com/help,Checkout,,add_to_cart,39
+user_274,1856280187.0,https://www.googlestore.com/checkout,Google Home,,page_view,40
+user_274,1860951089.0,https://www.googlestore.com/product/home,Checkout,,add_to_cart,41
+user_274,1948280525.0,https://www.googlestore.com/help,Shopping Cart,,purchase,42
+user_274,1951902188.0,https://www.googlestore.com/search?q=phone,Nest Hub - Google Store,,page_view,43
+user_274,1971663721.0,https://www.googlestore.com/product/nest,Checkout,,page_view,44
+user_274,1974401346.0,https://www.googlestore.com/product/nest,Checkout,,view_item,45
+user_274,1976701247.0,https://www.googlestore.com/checkout,Shopping Cart,,view_item,46
+user_274,1992801371.0,https://www.googlestore.com/search?q=phone,Nest Hub - Google Store,,page_view,47
+user_301,1022796017.0,https://www.googlestore.com/product/home,Shopping Cart,,add_to_cart,0
+user_301,1042622296.0,https://www.googlestore.com/checkout,Checkout,,purchase,1
+user_301,1047355249.0,https://www.googlestore.com/search?q=phone,Pixel Phone - Google Store,,purchase,2
+user_301,1056772544.0,https://www.googlestore.com/product/home,Google Home,,view_item,3
+user_301,1202469980.0,https://www.googlestore.com/help,Shopping Cart,,add_to_cart,4
+user_301,1228111473.0,https://www.googlestore.com/product/pixel,Shopping Cart,,purchase,5
+user_301,1265118173.0,https://www.googlestore.com/product/pixel,Nest Hub - Google Store,,page_view,6
+user_301,1289819492.0,https://www.googlestore.com/product/pixel,Pixel Phone - Google Store,,add_to_cart,7
+user_301,1309786929.0,https://www.googlestore.com/product/nest,Checkout,,purchase,8
+user_301,1318620165.0,https://www.googlestore.com/help,Google Home,,view_item,9
+user_301,1336723361.0,https://www.googlestore.com/product/nest,Google Home,,purchase,10
+user_301,1357259154.0,https://www.googlestore.com/product/home,Checkout,,view_item,11
+user_301,1390497828.0,https://www.googlestore.com/cart,Google Home,,purchase,12
+user_301,1402902706.0,https://www.googlestore.com/product/home,Checkout,,view_item,13
+user_301,1410251374.0,https://www.googlestore.com/product/nest,Nest Hub - Google Store,,add_to_cart,14
+user_301,1438484802.0,https://www.googlestore.com/search?q=phone,Nest Hub - Google Store,,view_item,15
+user_301,1537568836.0,https://www.googlestore.com/product/pixel,Google Home,,purchase,16
+user_301,1550845978.0,https://www.googlestore.com/product/pixel,Pixel Phone - Google Store,,add_to_cart,17
+user_301,1576098460.0,https://www.googlestore.com/product/home,Google Home,,purchase,18
+user_301,1629744364.0,https://www.googlestore.com/product/nest,Pixel Phone - Google Store,,add_to_cart,19
+user_301,1654613824.0,https://www.googlestore.com/product/home,Nest Hub - Google Store,,add_to_cart,20
+user_301,1720326897.0,https://www.googlestore.com/product/nest,Shopping Cart,,purchase,21
+user_301,1723520646.0,https://www.googlestore.com/help,Pixel Phone - Google Store,,add_to_cart,22
+user_301,1738799822.0,https://www.googlestore.com/product/nest,Google Home,,purchase,23
+user_301,1762926094.0,https://www.googlestore.com/cart,Checkout,,page_view,24
+user_301,1791230680.0,https://www.googlestore.com/product/home,Pixel Phone - Google Store,,add_to_cart,25
+user_301,1817767340.0,https://www.googlestore.com/search?q=phone,Shopping Cart,,page_view,26
+user_301,1847555339.0,https://www.googlestore.com/help,Shopping Cart,,page_view,27
+user_301,1854436199.0,https://www.googlestore.com/product/home,Nest Hub - Google Store,,purchase,28
+user_301,1868440586.0,https://www.googlestore.com/product/pixel,Pixel Phone - Google Store,,page_view,29
+user_301,1997555942.0,https://www.googlestore.com/product/nest,Checkout,,view_item,30
+user_302,1015551209.0,https://www.googlestore.com/checkout,Shopping Cart,,purchase,0
+user_302,1026140514.0,https://www.googlestore.com/product/pixel,Google Home,,add_to_cart,1
+user_302,1093697980.0,https://www.googlestore.com/help,Shopping Cart,,add_to_cart,2
+user_302,1098250450.0,https://www.googlestore.com/product/nest,Pixel Phone - Google Store,,view_item,3
+user_302,1146803052.0,https://www.googlestore.com/search?q=phone,Pixel Phone - Google Store,,add_to_cart,4
+user_302,1155402591.0,https://www.googlestore.com/product/nest,Checkout,,add_to_cart,5
+user_302,1178485510.0,https://www.googlestore.com/search?q=phone,Checkout,,add_to_cart,6
+user_302,1181789144.0,https://www.googlestore.com/product/nest,Shopping Cart,,view_item,7
+user_302,1217516535.0,https://www.googlestore.com/product/pixel,Shopping Cart,,purchase,8
+user_302,1293155433.0,https://www.googlestore.com/checkout,Google Home,,page_view,9
+user_302,1300842111.0,https://www.googlestore.com/help,Checkout,,page_view,10
+user_302,1370915905.0,https://www.googlestore.com/cart,Google Home,,page_view,11
+user_302,1399895014.0,https://www.googlestore.com/product/home,Pixel Phone - Google Store,,purchase,12
+user_302,1431542070.0,https://www.googlestore.com/product/nest,Shopping Cart,,add_to_cart,13
+user_302,1457059679.0,https://www.googlestore.com/checkout,Pixel Phone - Google Store,,page_view,14
+user_302,1472415070.0,https://www.googlestore.com/checkout,Shopping Cart,,add_to_cart,15
+user_302,1519956725.0,https://www.googlestore.com/search?q=phone,Shopping Cart,,page_view,16
+user_302,1576139717.0,https://www.googlestore.com/product/nest,Nest Hub - Google Store,,page_view,17
+user_302,1583496509.0,https://www.googlestore.com/product/pixel,Shopping Cart,,page_view,18
+user_302,1591304856.0,https://www.googlestore.com/search?q=phone,Google Home,,page_view,19
+user_302,1593181046.0,https://www.googlestore.com/product/pixel,Checkout,,add_to_cart,20
+user_302,1608374478.0,https://www.googlestore.com/product/home,Google Home,,purchase,21
+user_302,1639968277.0,https://www.googlestore.com/search?q=phone,Checkout,,page_view,22
+user_302,1642951624.0,https://www.googlestore.com/cart,Pixel Phone - Google Store,,view_item,23
+user_302,1676418613.0,https://www.googlestore.com/product/pixel,Nest Hub - Google Store,,page_view,24
+user_302,1690319585.0,https://www.googlestore.com/product/nest,Checkout,,purchase,25
+user_302,1705836827.0,https://www.googlestore.com/product/pixel,Pixel Phone - Google Store,,page_view,26
+user_302,1712193664.0,https://www.googlestore.com/product/pixel,Google Home,,add_to_cart,27
+user_302,1787202750.0,https://www.googlestore.com/cart,Google Home,,view_item,28
+user_302,1859411113.0,https://www.googlestore.com/search?q=phone,Google Home,,page_view,29
+user_302,1878762083.0,https://www.googlestore.com/search?q=phone,Shopping Cart,,add_to_cart,30
+user_302,1893477392.0,https://www.googlestore.com/product/home,Shopping Cart,,page_view,31
+user_302,1907993808.0,https://www.googlestore.com/product/pixel,Checkout,,purchase,32
+user_302,1910449975.0,https://www.googlestore.com/product/home,Google Home,,purchase,33
+user_302,1930516669.0,https://www.googlestore.com/cart,Google Home,,purchase,34
+user_302,1952232441.0,https://www.googlestore.com/product/home,Checkout,,add_to_cart,35
+user_302,1979091620.0,https://www.googlestore.com/product/nest,Pixel Phone - Google Store,,page_view,36
+user_303,1014674629.0,https://www.googlestore.com/checkout,Pixel Phone - Google Store,,view_item,0
+user_303,1035459353.0,https://www.googlestore.com/product/home,Shopping Cart,,purchase,1
+user_303,1049368193.0,https://www.googlestore.com/product/pixel,Google Home,,view_item,2
+user_303,1069353024.0,https://www.googlestore.com/product/pixel,Pixel Phone - Google Store,,purchase,3
+user_303,1096405214.0,https://www.googlestore.com/checkout,Checkout,,page_view,4
+user_303,1158218141.0,https://www.googlestore.com/help,Checkout,,add_to_cart,5
+user_303,1163963603.0,https://www.googlestore.com/cart,Google Home,,page_view,6
+user_303,1175726976.0,https://www.googlestore.com/search?q=phone,Nest Hub - Google Store,,add_to_cart,7
+user_303,1286331461.0,https://www.googlestore.com/search?q=phone,Pixel Phone - Google Store,,page_view,8
+user_303,1293367996.0,https://www.googlestore.com/product/nest,Shopping Cart,,purchase,9
+user_303,1349992714.0,https://www.googlestore.com/checkout,Google Home,,view_item,10
+user_303,1407938667.0,https://www.googlestore.com/help,Pixel Phone - Google Store,,purchase,11
+user_303,1418504940.0,https://www.googlestore.com/help,Shopping Cart,,view_item,12
+user_303,1428925523.0,https://www.googlestore.com/product/nest,Google Home,,add_to_cart,13
+user_303,1463223505.0,https://www.googlestore.com/checkout,Shopping Cart,,view_item,14
+user_303,1470144778.0,https://www.googlestore.com/search?q=phone,Nest Hub - Google Store,,add_to_cart,15
+user_303,1495902165.0,https://www.googlestore.com/product/home,Shopping Cart,,add_to_cart,16
+user_303,1601658592.0,https://www.googlestore.com/product/pixel,Pixel Phone - Google Store,,view_item,17
+user_303,1624638292.0,https://www.googlestore.com/product/pixel,Pixel Phone - Google Store,,purchase,18
+user_303,1639450207.0,https://www.googlestore.com/checkout,Pixel Phone - Google Store,,page_view,19
+user_303,1678900096.0,https://www.googlestore.com/product/nest,Google Home,,page_view,20
+user_303,1699036200.0,https://www.googlestore.com/product/home,Pixel Phone - Google Store,,view_item,21
+user_303,1705029629.0,https://www.googlestore.com/product/nest,Google Home,,purchase,22
+user_303,1719479078.0,https://www.googlestore.com/product/home,Shopping Cart,,purchase,23
+user_303,1750337025.0,https://www.googlestore.com/product/home,Google Home,,purchase,24
+user_303,1787234192.0,https://www.googlestore.com/product/pixel,Nest Hub - Google Store,,page_view,25
+user_303,1827068172.0,https://www.googlestore.com/product/nest,Nest Hub - Google Store,,add_to_cart,26
+user_303,1870001279.0,https://www.googlestore.com/cart,Nest Hub - Google Store,,purchase,27
+user_303,1912524640.0,https://www.googlestore.com/product/nest,Google Home,,purchase,28
+user_303,1945817004.0,https://www.googlestore.com/cart,Checkout,,view_item,29
+user_309,1016095004.0,https://www.googlestore.com/product/nest,Checkout,,purchase,0
+user_309,1026608643.0,https://www.googlestore.com/help,Google Home,,purchase,1
+user_309,1086132377.0,https://www.googlestore.com/cart,Checkout,,purchase,2
+user_309,1104447683.0,https://www.googlestore.com/search?q=phone,Nest Hub - Google Store,,add_to_cart,3
+user_309,1127797407.0,https://www.googlestore.com/cart,Checkout,,add_to_cart,4
+user_309,1146535223.0,https://www.googlestore.com/product/home,Checkout,,page_view,5
+user_309,1294481694.0,https://www.googlestore.com/product/pixel,Checkout,,add_to_cart,6
+user_309,1421145868.0,https://www.googlestore.com/product/home,Shopping Cart,,purchase,7
+user_309,1421663598.0,https://www.googlestore.com/search?q=phone,Checkout,,page_view,8
+user_309,1441069983.0,https://www.googlestore.com/search?q=phone,Checkout,,page_view,9
+user_309,1454371680.0,https://www.googlestore.com/checkout,Pixel Phone - Google Store,,page_view,10
+user_309,1572762459.0,https://www.googlestore.com/help,Nest Hub - Google Store,,view_item,11
+user_309,1750700340.0,https://www.googlestore.com/cart,Nest Hub - Google Store,,add_to_cart,12
+user_309,1761589273.0,https://www.googlestore.com/checkout,Shopping Cart,,page_view,13
+user_309,1775493982.0,https://www.googlestore.com/product/nest,Google Home,,page_view,14
+user_309,1795748961.0,https://www.googlestore.com/product/pixel,Google Home,,add_to_cart,15
+user_309,1797490172.0,https://www.googlestore.com/checkout,Pixel Phone - Google Store,,view_item,16
+user_309,1811769090.0,https://www.googlestore.com/checkout,Nest Hub - Google Store,,page_view,17
+user_309,1818408115.0,https://www.googlestore.com/checkout,Google Home,,purchase,18
+user_309,1904895103.0,https://www.googlestore.com/help,Google Home,,purchase,19
+user_309,1920631871.0,https://www.googlestore.com/checkout,Checkout,,purchase,20
+user_311,1183076432.0,https://www.googlestore.com/product/nest,Checkout,,add_to_cart,0
+user_311,1205474925.0,https://www.googlestore.com/search?q=phone,Nest Hub - Google Store,,purchase,1
+user_311,1364100431.0,https://www.googlestore.com/search?q=phone,Nest Hub - Google Store,,page_view,2
+user_311,1369505410.0,https://www.googlestore.com/search?q=phone,Shopping Cart,,purchase,3
+user_311,1376303726.0,https://www.googlestore.com/checkout,Pixel Phone - Google Store,,view_item,4
+user_311,1636200273.0,https://www.googlestore.com/cart,Checkout,,page_view,5
+user_311,1807380881.0,https://www.googlestore.com/product/nest,Nest Hub - Google Store,,page_view,6
+user_311,1949329786.0,https://www.googlestore.com/help,Nest Hub - Google Store,,purchase,7
+user_311,1955976522.0,https://www.googlestore.com/product/home,Pixel Phone - Google Store,,purchase,8
+user_315,1007357412.0,https://www.googlestore.com/product/pixel,Nest Hub - Google Store,,add_to_cart,0
+user_315,1016289999.0,https://www.googlestore.com/cart,Checkout,,purchase,1
+user_315,1034815525.0,https://www.googlestore.com/product/pixel,Checkout,,purchase,2
+user_315,1051997263.0,https://www.googlestore.com/product/pixel,Shopping Cart,,purchase,3
+user_315,1063866406.0,https://www.googlestore.com/search?q=phone,Pixel Phone - Google Store,,view_item,4
+user_315,1079172193.0,https://www.googlestore.com/product/home,Google Home,,view_item,5
+user_315,1105910013.0,https://www.googlestore.com/product/nest,Pixel Phone - Google Store,,add_to_cart,6
+user_315,1108194480.0,https://www.googlestore.com/cart,Nest Hub - Google Store,,view_item,7
+user_315,1140663566.0,https://www.googlestore.com/product/home,Shopping Cart,,view_item,8
+user_315,1194971735.0,https://www.googlestore.com/product/pixel,Checkout,,view_item,9
+user_315,1220266531.0,https://www.googlestore.com/product/pixel,Google Home,,view_item,10
+user_315,1227231829.0,https://www.googlestore.com/product/pixel,Google Home,,add_to_cart,11
+user_315,1250620661.0,https://www.googlestore.com/cart,Google Home,,view_item,12
+user_315,1252468689.0,https://www.googlestore.com/product/nest,Nest Hub - Google Store,,add_to_cart,13
+user_315,1270459272.0,https://www.googlestore.com/help,Checkout,,view_item,14
+user_315,1335734716.0,https://www.googlestore.com/help,Checkout,,purchase,15
+user_315,1353920765.0,https://www.googlestore.com/cart,Google Home,,purchase,16
+user_315,1434314129.0,https://www.googlestore.com/help,Shopping Cart,,purchase,17
+user_315,1481433076.0,https://www.googlestore.com/cart,Shopping Cart,,add_to_cart,18
+user_315,1483628165.0,https://www.googlestore.com/checkout,Pixel Phone - Google Store,,page_view,19
+user_315,1485413442.0,https://www.googlestore.com/search?q=phone,Google Home,,view_item,20
+user_315,1502357339.0,https://www.googlestore.com/help,Nest Hub - Google Store,,purchase,21
+user_315,1504867623.0,https://www.googlestore.com/product/home,Shopping Cart,,page_view,22
+user_315,1507519705.0,https://www.googlestore.com/product/pixel,Shopping Cart,,purchase,23
+user_315,1565285586.0,https://www.googlestore.com/product/pixel,Google Home,,add_to_cart,24
+user_315,1566519721.0,https://www.googlestore.com/product/pixel,Shopping Cart,,purchase,25
+user_315,1611367647.0,https://www.googlestore.com/product/nest,Shopping Cart,,view_item,26
+user_315,1628370060.0,https://www.googlestore.com/product/pixel,Pixel Phone - Google Store,,add_to_cart,27
+user_315,1652161261.0,https://www.googlestore.com/product/nest,Google Home,,add_to_cart,28
+user_315,1657995074.0,https://www.googlestore.com/checkout,Checkout,,purchase,29
+user_315,1703577241.0,https://www.googlestore.com/product/home,Nest Hub - Google Store,,view_item,30
+user_315,1714289175.0,https://www.googlestore.com/checkout,Checkout,,view_item,31
+user_315,1724283717.0,https://www.googlestore.com/checkout,Google Home,,page_view,32
+user_315,1760849941.0,https://www.googlestore.com/product/pixel,Shopping Cart,,page_view,33
+user_315,1777731288.0,https://www.googlestore.com/checkout,Shopping Cart,,page_view,34
+user_315,1923143168.0,https://www.googlestore.com/help,Pixel Phone - Google Store,,view_item,35
+user_315,1954336001.0,https://www.googlestore.com/product/nest,Checkout,,page_view,36
+user_316,1018162976.0,https://www.googlestore.com/search?q=phone,Shopping Cart,,add_to_cart,0
+user_316,1068724629.0,https://www.googlestore.com/cart,Pixel Phone - Google Store,,page_view,1
+user_316,1081523856.0,https://www.googlestore.com/product/home,Checkout,,view_item,2
+user_316,1097119952.0,https://www.googlestore.com/help,Nest Hub - Google Store,,add_to_cart,3
+user_316,1112380329.0,https://www.googlestore.com/product/nest,Google Home,,page_view,4
+user_316,1113679810.0,https://www.googlestore.com/cart,Google Home,,purchase,5
+user_316,1158272385.0,https://www.googlestore.com/cart,Pixel Phone - Google Store,,page_view,6
+user_316,1185576097.0,https://www.googlestore.com/product/pixel,Shopping Cart,,purchase,7
+user_316,1194638576.0,https://www.googlestore.com/checkout,Shopping Cart,,page_view,8
+user_316,1202737241.0,https://www.googlestore.com/product/nest,Shopping Cart,,view_item,9
+user_316,1212625053.0,https://www.googlestore.com/checkout,Pixel Phone - Google Store,,add_to_cart,10
+user_316,1230813335.0,https://www.googlestore.com/product/pixel,Google Home,,purchase,11
+user_316,1236361543.0,https://www.googlestore.com/product/pixel,Checkout,,add_to_cart,12
+user_316,1253774715.0,https://www.googlestore.com/search?q=phone,Google Home,,purchase,13
+user_316,1255449763.0,https://www.googlestore.com/cart,Google Home,,purchase,14
+user_316,1264806656.0,https://www.googlestore.com/product/pixel,Checkout,,page_view,15
+user_316,1285268492.0,https://www.googlestore.com/product/pixel,Nest Hub - Google Store,,purchase,16
+user_316,1349312927.0,https://www.googlestore.com/product/nest,Google Home,,view_item,17
+user_316,1382072978.0,https://www.googlestore.com/checkout,Pixel Phone - Google Store,,add_to_cart,18
+user_316,1386310850.0,https://www.googlestore.com/product/pixel,Shopping Cart,,purchase,19
+user_316,1415419024.0,https://www.googlestore.com/product/pixel,Google Home,,page_view,20
+user_316,1415531838.0,https://www.googlestore.com/product/nest,Pixel Phone - Google Store,,purchase,21
+user_316,1510855659.0,https://www.googlestore.com/checkout,Google Home,,view_item,22
+user_316,1512018310.0,https://www.googlestore.com/product/nest,Google Home,,purchase,23
+user_316,1518738483.0,https://www.googlestore.com/checkout,Google Home,,purchase,24
+user_316,1524759969.0,https://www.googlestore.com/product/nest,Pixel Phone - Google Store,,add_to_cart,25
+user_316,1535863895.0,https://www.googlestore.com/product/pixel,Google Home,,view_item,26
+user_316,1546079427.0,https://www.googlestore.com/product/pixel,Pixel Phone - Google Store,,purchase,27
+user_316,1589590830.0,https://www.googlestore.com/product/pixel,Nest Hub - Google Store,,add_to_cart,28
+user_316,1593336284.0,https://www.googlestore.com/cart,Checkout,,page_view,29
+user_316,1615193761.0,https://www.googlestore.com/checkout,Pixel Phone - Google Store,,purchase,30
+user_316,1615857103.0,https://www.googlestore.com/product/nest,Nest Hub - Google Store,,purchase,31
+user_316,1708519854.0,https://www.googlestore.com/search?q=phone,Shopping Cart,,page_view,32
+user_316,1737770105.0,https://www.googlestore.com/product/home,Pixel Phone - Google Store,,view_item,33
+user_316,1777625283.0,https://www.googlestore.com/search?q=phone,Pixel Phone - Google Store,,add_to_cart,34
+user_316,1810402257.0,https://www.googlestore.com/product/home,Nest Hub - Google Store,,add_to_cart,35
+user_316,1878185491.0,https://www.googlestore.com/product/home,Pixel Phone - Google Store,,add_to_cart,36
+user_316,1939637060.0,https://www.googlestore.com/product/nest,Nest Hub - Google Store,,purchase,37
+user_316,1965687202.0,https://www.googlestore.com/help,Google Home,,add_to_cart,38
+user_316,1974127832.0,https://www.googlestore.com/product/pixel,Checkout,,view_item,39
+user_317,1029898496.0,https://www.googlestore.com/product/home,Pixel Phone - Google Store,,purchase,0
+user_317,1053573444.0,https://www.googlestore.com/product/nest,Checkout,,purchase,1
+user_317,1071940399.0,https://www.googlestore.com/product/pixel,Checkout,,purchase,2
+user_317,1160527540.0,https://www.googlestore.com/product/nest,Nest Hub - Google Store,,add_to_cart,3
+user_317,1395363455.0,https://www.googlestore.com/product/pixel,Google Home,,page_view,4
+user_317,1411085473.0,https://www.googlestore.com/help,Shopping Cart,,purchase,5
+user_317,1539890367.0,https://www.googlestore.com/product/home,Google Home,,add_to_cart,6
+user_317,1540226435.0,https://www.googlestore.com/product/pixel,Nest Hub - Google Store,,add_to_cart,7
+user_317,1555776622.0,https://www.googlestore.com/search?q=phone,Shopping Cart,,page_view,8
+user_317,1690618189.0,https://www.googlestore.com/checkout,Google Home,,add_to_cart,9
+user_317,1744408163.0,https://www.googlestore.com/help,Nest Hub - Google Store,,page_view,10
+user_317,1810198837.0,https://www.googlestore.com/checkout,Nest Hub - Google Store,,purchase,11
+user_317,1811996928.0,https://www.googlestore.com/search?q=phone,Pixel Phone - Google Store,,view_item,12
+user_317,1820439251.0,https://www.googlestore.com/product/home,Pixel Phone - Google Store,,add_to_cart,13
+user_317,1937320921.0,https://www.googlestore.com/search?q=phone,Shopping Cart,,page_view,14
+user_318,1013849251.0,https://www.googlestore.com/product/pixel,Shopping Cart,,purchase,0
+user_318,1055025215.0,https://www.googlestore.com/checkout,Google Home,,add_to_cart,1
+user_318,1060990260.0,https://www.googlestore.com/checkout,Google Home,,view_item,2
+user_318,1123795132.0,https://www.googlestore.com/checkout,Shopping Cart,,view_item,3
+user_318,1153972268.0,https://www.googlestore.com/help,Nest Hub - Google Store,,add_to_cart,4
+user_318,1160161422.0,https://www.googlestore.com/product/nest,Shopping Cart,,purchase,5
+user_318,1203579940.0,https://www.googlestore.com/help,Google Home,,page_view,6
+user_318,1249155303.0,https://www.googlestore.com/search?q=phone,Google Home,,view_item,7
+user_318,1295398280.0,https://www.googlestore.com/product/home,Google Home,,view_item,8
+user_318,1304872023.0,https://www.googlestore.com/product/pixel,Google Home,,purchase,9
+user_318,1305486102.0,https://www.googlestore.com/product/home,Nest Hub - Google Store,,page_view,10
+user_318,1332690491.0,https://www.googlestore.com/search?q=phone,Pixel Phone - Google Store,,add_to_cart,11
+user_318,1339303667.0,https://www.googlestore.com/checkout,Checkout,,add_to_cart,12
+user_318,1342144090.0,https://www.googlestore.com/product/pixel,Nest Hub - Google Store,,purchase,13
+user_318,1379685251.0,https://www.googlestore.com/help,Nest Hub - Google Store,,view_item,14
+user_318,1379855820.0,https://www.googlestore.com/checkout,Nest Hub - Google Store,,purchase,15
+user_318,1387047351.0,https://www.googlestore.com/product/nest,Pixel Phone - Google Store,,add_to_cart,16
+user_318,1389730136.0,https://www.googlestore.com/help,Shopping Cart,,purchase,17
+user_318,1396185389.0,https://www.googlestore.com/product/home,Shopping Cart,,add_to_cart,18
+user_318,1403928932.0,https://www.googlestore.com/help,Nest Hub - Google Store,,view_item,19
+user_318,1405780920.0,https://www.googlestore.com/product/pixel,Pixel Phone - Google Store,,add_to_cart,20
+user_318,1411999305.0,https://www.googlestore.com/help,Checkout,,view_item,21
+user_318,1412330015.0,https://www.googlestore.com/product/home,Nest Hub - Google Store,,page_view,22
+user_318,1446590649.0,https://www.googlestore.com/search?q=phone,Pixel Phone - Google Store,,view_item,23
+user_318,1457126608.0,https://www.googlestore.com/search?q=phone,Nest Hub - Google Store,,add_to_cart,24
+user_318,1465377253.0,https://www.googlestore.com/product/pixel,Checkout,,view_item,25
+user_318,1507510357.0,https://www.googlestore.com/product/home,Pixel Phone - Google Store,,view_item,26
+user_318,1513467368.0,https://www.googlestore.com/product/nest,Shopping Cart,,view_item,27
+user_318,1536433861.0,https://www.googlestore.com/checkout,Google Home,,add_to_cart,28
+user_318,1551394349.0,https://www.googlestore.com/help,Checkout,,purchase,29
+user_318,1576343486.0,https://www.googlestore.com/help,Checkout,,view_item,30
+user_318,1620679967.0,https://www.googlestore.com/search?q=phone,Pixel Phone - Google Store,,page_view,31
+user_318,1625758553.0,https://www.googlestore.com/search?q=phone,Nest Hub - Google Store,,page_view,32
+user_318,1657999857.0,https://www.googlestore.com/product/home,Pixel Phone - Google Store,,add_to_cart,33
+user_318,1676011367.0,https://www.googlestore.com/product/nest,Checkout,,page_view,34
+user_318,1679957773.0,https://www.googlestore.com/help,Shopping Cart,,page_view,35
+user_318,1699702464.0,https://www.googlestore.com/checkout,Nest Hub - Google Store,,page_view,36
+user_318,1739027364.0,https://www.googlestore.com/cart,Google Home,,add_to_cart,37
+user_318,1746892840.0,https://www.googlestore.com/product/nest,Pixel Phone - Google Store,,purchase,38
+user_318,1781624932.0,https://www.googlestore.com/search?q=phone,Nest Hub - Google Store,,add_to_cart,39
+user_318,1808225797.0,https://www.googlestore.com/product/nest,Nest Hub - Google Store,,view_item,40
+user_318,1813640724.0,https://www.googlestore.com/help,Checkout,,add_to_cart,41
+user_318,1892222134.0,https://www.googlestore.com/product/pixel,Nest Hub - Google Store,,add_to_cart,42
+user_318,1925261305.0,https://www.googlestore.com/product/home,Google Home,,page_view,43
+user_318,1948370243.0,https://www.googlestore.com/checkout,Nest Hub - Google Store,,page_view,44
+user_318,1973360282.0,https://www.googlestore.com/checkout,Google Home,,view_item,45
+user_318,1984548646.0,https://www.googlestore.com/cart,Nest Hub - Google Store,,page_view,46
+user_322,1036253116.0,https://www.googlestore.com/checkout,Nest Hub - Google Store,,page_view,0
+user_322,1038563379.0,https://www.googlestore.com/product/nest,Pixel Phone - Google Store,,view_item,1
+user_322,1068774592.0,https://www.googlestore.com/cart,Checkout,,view_item,2
+user_322,1127520501.0,https://www.googlestore.com/product/pixel,Nest Hub - Google Store,,add_to_cart,3
+user_322,1150112823.0,https://www.googlestore.com/search?q=phone,Checkout,,view_item,4
+user_322,1164965711.0,https://www.googlestore.com/product/nest,Shopping Cart,,purchase,5
+user_322,1187350476.0,https://www.googlestore.com/cart,Pixel Phone - Google Store,,view_item,6
+user_322,1225392100.0,https://www.googlestore.com/product/pixel,Google Home,,add_to_cart,7
+user_322,1226129365.0,https://www.googlestore.com/product/nest,Nest Hub - Google Store,,add_to_cart,8
+user_322,1226360795.0,https://www.googlestore.com/product/nest,Google Home,,view_item,9
+user_322,1269763766.0,https://www.googlestore.com/search?q=phone,Shopping Cart,,purchase,10
+user_322,1290405838.0,https://www.googlestore.com/checkout,Pixel Phone - Google Store,,purchase,11
+user_322,1311104287.0,https://www.googlestore.com/product/nest,Google Home,,add_to_cart,12
+user_322,1339721065.0,https://www.googlestore.com/search?q=phone,Nest Hub - Google Store,,view_item,13
+user_322,1372734938.0,https://www.googlestore.com/product/nest,Google Home,,purchase,14
+user_322,1375420323.0,https://www.googlestore.com/product/pixel,Nest Hub - Google Store,,add_to_cart,15
+user_322,1378803434.0,https://www.googlestore.com/help,Nest Hub - Google Store,,purchase,16
+user_322,1392613146.0,https://www.googlestore.com/product/pixel,Shopping Cart,,view_item,17
+user_322,1402262032.0,https://www.googlestore.com/product/home,Shopping Cart,,view_item,18
+user_322,1422083647.0,https://www.googlestore.com/product/nest,Shopping Cart,,add_to_cart,19
+user_322,1424308039.0,https://www.googlestore.com/checkout,Shopping Cart,,page_view,20
+user_322,1431438291.0,https://www.googlestore.com/search?q=phone,Pixel Phone - Google Store,,page_view,21
+user_322,1449858760.0,https://www.googlestore.com/product/nest,Shopping Cart,,view_item,22
+user_322,1459600096.0,https://www.googlestore.com/product/pixel,Google Home,,add_to_cart,23
+user_322,1541926427.0,https://www.googlestore.com/product/nest,Checkout,,add_to_cart,24
+user_322,1549476850.0,https://www.googlestore.com/product/home,Shopping Cart,,purchase,25
+user_322,1550323440.0,https://www.googlestore.com/checkout,Shopping Cart,,page_view,26
+user_322,1557547968.0,https://www.googlestore.com/cart,Pixel Phone - Google Store,,page_view,27
+user_322,1594825894.0,https://www.googlestore.com/product/pixel,Nest Hub - Google Store,,add_to_cart,28
+user_322,1646189098.0,https://www.googlestore.com/cart,Google Home,,add_to_cart,29
+user_322,1667271995.0,https://www.googlestore.com/help,Pixel Phone - Google Store,,page_view,30
+user_322,1680072170.0,https://www.googlestore.com/product/nest,Pixel Phone - Google Store,,purchase,31
+user_322,1681176715.0,https://www.googlestore.com/help,Google Home,,view_item,32
+user_322,1748971017.0,https://www.googlestore.com/product/home,Pixel Phone - Google Store,,view_item,33
+user_322,1782872157.0,https://www.googlestore.com/search?q=phone,Pixel Phone - Google Store,,purchase,34
+user_322,1814993011.0,https://www.googlestore.com/search?q=phone,Google Home,,view_item,35
+user_322,1871335946.0,https://www.googlestore.com/product/home,Checkout,,view_item,36
+user_322,1909771816.0,https://www.googlestore.com/product/pixel,Checkout,,purchase,37
+user_322,1994641323.0,https://www.googlestore.com/cart,Checkout,,add_to_cart,38
+user_324,1060181371.0,https://www.googlestore.com/product/nest,Nest Hub - Google Store,,view_item,0
+user_324,1226006925.0,https://www.googlestore.com/product/home,Pixel Phone - Google Store,,purchase,1
+user_324,1242522936.0,https://www.googlestore.com/checkout,Pixel Phone - Google Store,,view_item,2
+user_324,1417915178.0,https://www.googlestore.com/search?q=phone,Shopping Cart,,page_view,3
+user_324,1593432331.0,https://www.googlestore.com/product/nest,Pixel Phone - Google Store,,add_to_cart,4
+user_324,1648119154.0,https://www.googlestore.com/product/home,Nest Hub - Google Store,,view_item,5
+user_324,1715246396.0,https://www.googlestore.com/help,Nest Hub - Google Store,,view_item,6
+user_324,1741098090.0,https://www.googlestore.com/help,Shopping Cart,,purchase,7
+user_324,1759560028.0,https://www.googlestore.com/product/home,Pixel Phone - Google Store,,view_item,8
+user_324,1760060290.0,https://www.googlestore.com/help,Checkout,,purchase,9
+user_324,1771263679.0,https://www.googlestore.com/help,Nest Hub - Google Store,,purchase,10
+user_324,1790893045.0,https://www.googlestore.com/product/pixel,Shopping Cart,,purchase,11
+user_324,1849288484.0,https://www.googlestore.com/product/home,Shopping Cart,,add_to_cart,12
+user_324,1991752135.0,https://www.googlestore.com/cart,Checkout,,page_view,13
+user_325,1152083070.0,https://www.googlestore.com/help,Google Home,,view_item,0
+user_325,1316125483.0,https://www.googlestore.com/product/pixel,Shopping Cart,,purchase,1
+user_325,1512947635.0,https://www.googlestore.com/help,Nest Hub - Google Store,,purchase,2
+user_325,1617452690.0,https://www.googlestore.com/cart,Nest Hub - Google Store,,page_view,3
+user_325,1660528009.0,https://www.googlestore.com/product/home,Google Home,,view_item,4
+user_325,1765886793.0,https://www.googlestore.com/checkout,Google Home,,view_item,5
+user_325,1955953431.0,https://www.googlestore.com/cart,Checkout,,page_view,6
+user_330,1110100961.0,https://www.googlestore.com/help,Google Home,,add_to_cart,0
+user_330,1376112761.0,https://www.googlestore.com/help,Pixel Phone - Google Store,,view_item,1
+user_330,1508706160.0,https://www.googlestore.com/cart,Nest Hub - Google Store,,page_view,2
+user_330,1544274514.0,https://www.googlestore.com/checkout,Nest Hub - Google Store,,view_item,3
+user_330,1690508043.0,https://www.googlestore.com/product/pixel,Pixel Phone - Google Store,,view_item,4
+user_330,1692209812.0,https://www.googlestore.com/help,Nest Hub - Google Store,,view_item,5
+user_330,1739590181.0,https://www.googlestore.com/product/pixel,Pixel Phone - Google Store,,page_view,6
+user_330,1991038666.0,https://www.googlestore.com/cart,Nest Hub - Google Store,,page_view,7
+user_34,1080863179.0,https://www.googlestore.com/product/home,Pixel Phone - Google Store,,add_to_cart,0
+user_34,1081135810.0,https://www.googlestore.com/search?q=phone,Google Home,,page_view,1
+user_34,1090844900.0,https://www.googlestore.com/product/home,Pixel Phone - Google Store,,view_item,2
+user_34,1105256259.0,https://www.googlestore.com/product/home,Google Home,,purchase,3
+user_34,1168938263.0,https://www.googlestore.com/product/home,Google Home,,page_view,4
+user_34,1191301707.0,https://www.googlestore.com/product/pixel,Pixel Phone - Google Store,,page_view,5
+user_34,1206534464.0,https://www.googlestore.com/search?q=phone,Shopping Cart,,purchase,6
+user_34,1230687188.0,https://www.googlestore.com/product/nest,Google Home,,add_to_cart,7
+user_34,1314245110.0,https://www.googlestore.com/product/pixel,Shopping Cart,,page_view,8
+user_34,1319500948.0,https://www.googlestore.com/cart,Pixel Phone - Google Store,,view_item,9
+user_34,1324546089.0,https://www.googlestore.com/product/nest,Nest Hub - Google Store,,page_view,10
+user_34,1338243045.0,https://www.googlestore.com/product/pixel,Google Home,,add_to_cart,11
+user_34,1381357041.0,https://www.googlestore.com/checkout,Google Home,,page_view,12
+user_34,1402263261.0,https://www.googlestore.com/checkout,Pixel Phone - Google Store,,page_view,13
+user_34,1465474470.0,https://www.googlestore.com/cart,Shopping Cart,,purchase,14
+user_34,1490177256.0,https://www.googlestore.com/product/nest,Checkout,,page_view,15
+user_34,1695173625.0,https://www.googlestore.com/product/home,Nest Hub - Google Store,,add_to_cart,16
+user_34,1732709466.0,https://www.googlestore.com/product/home,Nest Hub - Google Store,,add_to_cart,17
+user_34,1758364082.0,https://www.googlestore.com/checkout,Shopping Cart,,purchase,18
+user_34,1771997375.0,https://www.googlestore.com/search?q=phone,Google Home,,page_view,19
+user_34,1827054939.0,https://www.googlestore.com/product/nest,Shopping Cart,,add_to_cart,20
+user_34,1833778113.0,https://www.googlestore.com/help,Nest Hub - Google Store,,view_item,21
+user_34,1861881786.0,https://www.googlestore.com/help,Google Home,,purchase,22
+user_34,1889427506.0,https://www.googlestore.com/product/home,Pixel Phone - Google Store,,purchase,23
+user_34,1928264597.0,https://www.googlestore.com/product/home,Shopping Cart,,purchase,24
+user_34,1944708499.0,https://www.googlestore.com/product/pixel,Shopping Cart,,view_item,25
+user_35,1024817483.0,https://www.googlestore.com/search?q=phone,Pixel Phone - Google Store,,purchase,0
+user_35,1295021026.0,https://www.googlestore.com/checkout,Google Home,,purchase,1
+user_35,1400845147.0,https://www.googlestore.com/product/pixel,Checkout,,view_item,2
+user_35,1502926023.0,https://www.googlestore.com/checkout,Google Home,,view_item,3
+user_35,1600373680.0,https://www.googlestore.com/product/pixel,Google Home,,view_item,4
+user_35,1828736125.0,https://www.googlestore.com/product/home,Google Home,,add_to_cart,5
+user_355,1141867865.0,https://www.googlestore.com/product/nest,Google Home,,purchase,0
+user_355,1171513747.0,https://www.googlestore.com/product/nest,Checkout,,view_item,1
+user_355,1205616400.0,https://www.googlestore.com/checkout,Checkout,,purchase,2
+user_355,1256413620.0,https://www.googlestore.com/cart,Pixel Phone - Google Store,,purchase,3
+user_355,1346660199.0,https://www.googlestore.com/product/pixel,Shopping Cart,,add_to_cart,4
+user_355,1346948788.0,https://www.googlestore.com/cart,Pixel Phone - Google Store,,purchase,5
+user_355,1371899890.0,https://www.googlestore.com/checkout,Checkout,,add_to_cart,6
+user_355,1387171857.0,https://www.googlestore.com/search?q=phone,Nest Hub - Google Store,,view_item,7
+user_355,1462092799.0,https://www.googlestore.com/search?q=phone,Shopping Cart,,page_view,8
+user_355,1503539263.0,https://www.googlestore.com/checkout,Google Home,,purchase,9
+user_355,1549059501.0,https://www.googlestore.com/search?q=phone,Pixel Phone - Google Store,,page_view,10
+user_355,1566401221.0,https://www.googlestore.com/product/nest,Nest Hub - Google Store,,page_view,11
+user_355,1597180504.0,https://www.googlestore.com/help,Pixel Phone - Google Store,,add_to_cart,12
+user_355,1617020010.0,https://www.googlestore.com/product/nest,Shopping Cart,,page_view,13
+user_355,1679458104.0,https://www.googlestore.com/product/pixel,Checkout,,view_item,14
+user_355,1691392193.0,https://www.googlestore.com/product/pixel,Checkout,,view_item,15
+user_355,1692159971.0,https://www.googlestore.com/product/pixel,Shopping Cart,,purchase,16
+user_355,1705450639.0,https://www.googlestore.com/product/nest,Pixel Phone - Google Store,,add_to_cart,17
+user_355,1728717141.0,https://www.googlestore.com/product/pixel,Google Home,,page_view,18
+user_355,1775980966.0,https://www.googlestore.com/product/home,Pixel Phone - Google Store,,purchase,19
+user_355,1788071555.0,https://www.googlestore.com/product/nest,Pixel Phone - Google Store,,add_to_cart,20
+user_355,1799131173.0,https://www.googlestore.com/search?q=phone,Nest Hub - Google Store,,purchase,21
+user_355,1800475930.0,https://www.googlestore.com/help,Google Home,,add_to_cart,22
+user_355,1831479591.0,https://www.googlestore.com/product/pixel,Checkout,,page_view,23
+user_355,1916079883.0,https://www.googlestore.com/checkout,Shopping Cart,,page_view,24
+user_364,1022164113.0,https://www.googlestore.com/product/nest,Nest Hub - Google Store,,page_view,0
+user_364,1055665473.0,https://www.googlestore.com/product/home,Checkout,,page_view,1
+user_364,1081347232.0,https://www.googlestore.com/search?q=phone,Google Home,,view_item,2
+user_364,1149705784.0,https://www.googlestore.com/product/nest,Checkout,,add_to_cart,3
+user_364,1186650498.0,https://www.googlestore.com/checkout,Shopping Cart,,purchase,4
+user_364,1221819883.0,https://www.googlestore.com/product/pixel,Pixel Phone - Google Store,,purchase,5
+user_364,1230561755.0,https://www.googlestore.com/product/pixel,Checkout,,view_item,6
+user_364,1249504745.0,https://www.googlestore.com/product/pixel,Shopping Cart,,add_to_cart,7
+user_364,1279023490.0,https://www.googlestore.com/cart,Nest Hub - Google Store,,page_view,8
+user_364,1279926094.0,https://www.googlestore.com/search?q=phone,Google Home,,view_item,9
+user_364,1419892384.0,https://www.googlestore.com/help,Google Home,,page_view,10
+user_364,1452004822.0,https://www.googlestore.com/product/nest,Pixel Phone - Google Store,,page_view,11
+user_364,1453367453.0,https://www.googlestore.com/product/pixel,Nest Hub - Google Store,,add_to_cart,12
+user_364,1471250081.0,https://www.googlestore.com/help,Checkout,,purchase,13
+user_364,1590358738.0,https://www.googlestore.com/cart,Pixel Phone - Google Store,,add_to_cart,14
+user_364,1652345699.0,https://www.googlestore.com/product/home,Checkout,,page_view,15
+user_364,1662722820.0,https://www.googlestore.com/search?q=phone,Nest Hub - Google Store,,purchase,16
+user_364,1727947920.0,https://www.googlestore.com/product/nest,Pixel Phone - Google Store,,purchase,17
+user_364,1747974704.0,https://www.googlestore.com/product/nest,Checkout,,view_item,18
+user_364,1748749762.0,https://www.googlestore.com/product/home,Shopping Cart,,add_to_cart,19
+user_364,1810906808.0,https://www.googlestore.com/search?q=phone,Shopping Cart,,purchase,20
+user_364,1848370985.0,https://www.googlestore.com/product/home,Google Home,,purchase,21
+user_364,1905313421.0,https://www.googlestore.com/product/nest,Shopping Cart,,page_view,22
+user_364,1999186864.0,https://www.googlestore.com/help,Shopping Cart,,view_item,23
+user_366,1059926698.0,https://www.googlestore.com/product/nest,Pixel Phone - Google Store,,add_to_cart,0
+user_366,1091962630.0,https://www.googlestore.com/cart,Pixel Phone - Google Store,,page_view,1
+user_366,1092089938.0,https://www.googlestore.com/product/nest,Nest Hub - Google Store,,view_item,2
+user_366,1102606194.0,https://www.googlestore.com/product/pixel,Google Home,,page_view,3
+user_366,1141663216.0,https://www.googlestore.com/help,Google Home,,page_view,4
+user_366,1179411167.0,https://www.googlestore.com/search?q=phone,Nest Hub - Google Store,,view_item,5
+user_366,1196800005.0,https://www.googlestore.com/search?q=phone,Pixel Phone - Google Store,,page_view,6
+user_366,1246204228.0,https://www.googlestore.com/search?q=phone,Nest Hub - Google Store,,add_to_cart,7
+user_366,1249562848.0,https://www.googlestore.com/help,Checkout,,page_view,8
+user_366,1264842830.0,https://www.googlestore.com/search?q=phone,Google Home,,add_to_cart,9
+user_366,1301426351.0,https://www.googlestore.com/product/pixel,Checkout,,page_view,10
+user_366,1307173970.0,https://www.googlestore.com/product/home,Checkout,,purchase,11
+user_366,1310357435.0,https://www.googlestore.com/checkout,Pixel Phone - Google Store,,purchase,12
+user_366,1315042754.0,https://www.googlestore.com/cart,Shopping Cart,,page_view,13
+user_366,1315406191.0,https://www.googlestore.com/cart,Pixel Phone - Google Store,,purchase,14
+user_366,1328473679.0,https://www.googlestore.com/search?q=phone,Pixel Phone - Google Store,,page_view,15
+user_366,1375163864.0,https://www.googlestore.com/product/nest,Google Home,,purchase,16
+user_366,1399756690.0,https://www.googlestore.com/help,Google Home,,add_to_cart,17
+user_366,1403016451.0,https://www.googlestore.com/product/pixel,Checkout,,add_to_cart,18
+user_366,1486841926.0,https://www.googlestore.com/cart,Shopping Cart,,page_view,19
+user_366,1487725575.0,https://www.googlestore.com/product/pixel,Google Home,,purchase,20
+user_366,1491412803.0,https://www.googlestore.com/product/pixel,Shopping Cart,,add_to_cart,21
+user_366,1514869149.0,https://www.googlestore.com/cart,Nest Hub - Google Store,,page_view,22
+user_366,1522216496.0,https://www.googlestore.com/search?q=phone,Google Home,,purchase,23
+user_366,1551608006.0,https://www.googlestore.com/product/pixel,Shopping Cart,,add_to_cart,24
+user_366,1595736998.0,https://www.googlestore.com/search?q=phone,Google Home,,purchase,25
+user_366,1658216255.0,https://www.googlestore.com/product/nest,Shopping Cart,,add_to_cart,26
+user_366,1702018918.0,https://www.googlestore.com/product/home,Pixel Phone - Google Store,,page_view,27
+user_366,1742859975.0,https://www.googlestore.com/product/nest,Nest Hub - Google Store,,purchase,28
+user_366,1746101042.0,https://www.googlestore.com/help,Google Home,,add_to_cart,29
+user_366,1765819508.0,https://www.googlestore.com/checkout,Nest Hub - Google Store,,page_view,30
+user_366,1802513875.0,https://www.googlestore.com/checkout,Google Home,,page_view,31
+user_366,1811323167.0,https://www.googlestore.com/search?q=phone,Google Home,,add_to_cart,32
+user_366,1869716189.0,https://www.googlestore.com/product/pixel,Checkout,,view_item,33
+user_366,1916475331.0,https://www.googlestore.com/product/pixel,Nest Hub - Google Store,,view_item,34
+user_366,1922027620.0,https://www.googlestore.com/search?q=phone,Google Home,,purchase,35
+user_366,1949807658.0,https://www.googlestore.com/product/home,Checkout,,view_item,36
+user_366,1966347942.0,https://www.googlestore.com/search?q=phone,Checkout,,page_view,37
+user_372,1074154492.0,https://www.googlestore.com/product/pixel,Checkout,,add_to_cart,0
+user_372,1099817445.0,https://www.googlestore.com/checkout,Pixel Phone - Google Store,,page_view,1
+user_372,1120702338.0,https://www.googlestore.com/checkout,Shopping Cart,,purchase,2
+user_372,1126093946.0,https://www.googlestore.com/product/home,Google Home,,view_item,3
+user_372,1163215670.0,https://www.googlestore.com/product/home,Pixel Phone - Google Store,,page_view,4
+user_372,1192744077.0,https://www.googlestore.com/product/nest,Shopping Cart,,purchase,5
+user_372,1199069431.0,https://www.googlestore.com/search?q=phone,Google Home,,purchase,6
+user_372,1201499107.0,https://www.googlestore.com/search?q=phone,Checkout,,page_view,7
+user_372,1207771746.0,https://www.googlestore.com/product/nest,Pixel Phone - Google Store,,view_item,8
+user_372,1239099986.0,https://www.googlestore.com/cart,Shopping Cart,,add_to_cart,9
+user_372,1254196978.0,https://www.googlestore.com/product/pixel,Nest Hub - Google Store,,page_view,10
+user_372,1274848600.0,https://www.googlestore.com/help,Checkout,,add_to_cart,11
+user_372,1275787625.0,https://www.googlestore.com/product/home,Checkout,,purchase,12
+user_372,1299609487.0,https://www.googlestore.com/cart,Shopping Cart,,purchase,13
+user_372,1327337130.0,https://www.googlestore.com/help,Shopping Cart,,view_item,14
+user_372,1327954157.0,https://www.googlestore.com/cart,Nest Hub - Google Store,,view_item,15
+user_372,1389844142.0,https://www.googlestore.com/search?q=phone,Nest Hub - Google Store,,page_view,16
+user_372,1422569121.0,https://www.googlestore.com/product/home,Nest Hub - Google Store,,page_view,17
+user_372,1433756706.0,https://www.googlestore.com/search?q=phone,Nest Hub - Google Store,,view_item,18
+user_372,1451701155.0,https://www.googlestore.com/cart,Pixel Phone - Google Store,,page_view,19
+user_372,1507421358.0,https://www.googlestore.com/checkout,Nest Hub - Google Store,,purchase,20
+user_372,1510313267.0,https://www.googlestore.com/product/nest,Pixel Phone - Google Store,,purchase,21
+user_372,1532589294.0,https://www.googlestore.com/cart,Pixel Phone - Google Store,,purchase,22
+user_372,1548611720.0,https://www.googlestore.com/product/pixel,Shopping Cart,,purchase,23
+user_372,1550646093.0,https://www.googlestore.com/product/nest,Shopping Cart,,add_to_cart,24
+user_372,1569031057.0,https://www.googlestore.com/checkout,Checkout,,add_to_cart,25
+user_372,1579028043.0,https://www.googlestore.com/checkout,Shopping Cart,,add_to_cart,26
+user_372,1603263928.0,https://www.googlestore.com/help,Pixel Phone - Google Store,,purchase,27
+user_372,1624849513.0,https://www.googlestore.com/product/pixel,Google Home,,purchase,28
+user_372,1627582072.0,https://www.googlestore.com/search?q=phone,Pixel Phone - Google Store,,page_view,29
+user_372,1651459481.0,https://www.googlestore.com/product/nest,Shopping Cart,,add_to_cart,30
+user_372,1651717617.0,https://www.googlestore.com/product/home,Shopping Cart,,view_item,31
+user_372,1672564611.0,https://www.googlestore.com/product/home,Pixel Phone - Google Store,,purchase,32
+user_372,1697305145.0,https://www.googlestore.com/cart,Nest Hub - Google Store,,view_item,33
+user_372,1771285760.0,https://www.googlestore.com/checkout,Nest Hub - Google Store,,page_view,34
+user_372,1790202775.0,https://www.googlestore.com/cart,Shopping Cart,,page_view,35
+user_372,1794480435.0,https://www.googlestore.com/product/pixel,Google Home,,view_item,36
+user_372,1826530284.0,https://www.googlestore.com/checkout,Pixel Phone - Google Store,,purchase,37
+user_372,1852450351.0,https://www.googlestore.com/checkout,Pixel Phone - Google Store,,add_to_cart,38
+user_372,1871425375.0,https://www.googlestore.com/product/nest,Checkout,,page_view,39
+user_372,1878617551.0,https://www.googlestore.com/product/home,Checkout,,page_view,40
+user_372,1890209789.0,https://www.googlestore.com/product/home,Nest Hub - Google Store,,add_to_cart,41
+user_372,1919933162.0,https://www.googlestore.com/search?q=phone,Nest Hub - Google Store,,add_to_cart,42
+user_381,1018055844.0,https://www.googlestore.com/help,Checkout,,purchase,0
+user_381,1036257372.0,https://www.googlestore.com/product/nest,Nest Hub - Google Store,,view_item,1
+user_381,1101101959.0,https://www.googlestore.com/search?q=phone,Google Home,,view_item,2
+user_381,1129207112.0,https://www.googlestore.com/product/pixel,Checkout,,view_item,3
+user_381,1156333797.0,https://www.googlestore.com/product/home,Google Home,,page_view,4
+user_381,1178670621.0,https://www.googlestore.com/help,Shopping Cart,,add_to_cart,5
+user_381,1231471555.0,https://www.googlestore.com/product/nest,Pixel Phone - Google Store,,page_view,6
+user_381,1249464574.0,https://www.googlestore.com/cart,Nest Hub - Google Store,,purchase,7
+user_381,1252835744.0,https://www.googlestore.com/product/pixel,Nest Hub - Google Store,,purchase,8
+user_381,1269081778.0,https://www.googlestore.com/product/nest,Shopping Cart,,purchase,9
+user_381,1396079046.0,https://www.googlestore.com/search?q=phone,Checkout,,add_to_cart,10
+user_381,1444065781.0,https://www.googlestore.com/product/home,Pixel Phone - Google Store,,add_to_cart,11
+user_381,1461629015.0,https://www.googlestore.com/cart,Google Home,,purchase,12
+user_381,1467788747.0,https://www.googlestore.com/checkout,Nest Hub - Google Store,,purchase,13
+user_381,1484698408.0,https://www.googlestore.com/checkout,Checkout,,add_to_cart,14
+user_381,1505446218.0,https://www.googlestore.com/product/home,Pixel Phone - Google Store,,purchase,15
+user_381,1507651639.0,https://www.googlestore.com/checkout,Nest Hub - Google Store,,add_to_cart,16
+user_381,1523680808.0,https://www.googlestore.com/cart,Pixel Phone - Google Store,,page_view,17
+user_381,1533957754.0,https://www.googlestore.com/product/home,Pixel Phone - Google Store,,purchase,18
+user_381,1561361881.0,https://www.googlestore.com/product/pixel,Nest Hub - Google Store,,page_view,19
+user_381,1634788331.0,https://www.googlestore.com/product/home,Nest Hub - Google Store,,add_to_cart,20
+user_381,1663943149.0,https://www.googlestore.com/product/nest,Shopping Cart,,page_view,21
+user_381,1679597648.0,https://www.googlestore.com/product/home,Shopping Cart,,view_item,22
+user_381,1711197488.0,https://www.googlestore.com/product/home,Pixel Phone - Google Store,,add_to_cart,23
+user_381,1756135221.0,https://www.googlestore.com/product/home,Checkout,,purchase,24
+user_381,1759946557.0,https://www.googlestore.com/product/nest,Pixel Phone - Google Store,,purchase,25
+user_381,1843630936.0,https://www.googlestore.com/product/home,Checkout,,view_item,26
+user_381,1894601755.0,https://www.googlestore.com/product/home,Pixel Phone - Google Store,,purchase,27
+user_381,1928588364.0,https://www.googlestore.com/product/pixel,Google Home,,purchase,28
+user_381,1944411199.0,https://www.googlestore.com/search?q=phone,Pixel Phone - Google Store,,page_view,29
+user_381,1951332052.0,https://www.googlestore.com/checkout,Nest Hub - Google Store,,page_view,30
+user_381,1970686756.0,https://www.googlestore.com/product/nest,Shopping Cart,,page_view,31
+user_387,1001900434.0,https://www.googlestore.com/search?q=phone,Shopping Cart,,view_item,0
+user_387,1475845400.0,https://www.googlestore.com/product/pixel,Nest Hub - Google Store,,purchase,1
+user_387,1662641144.0,https://www.googlestore.com/checkout,Pixel Phone - Google Store,,add_to_cart,2
+user_387,1754488815.0,https://www.googlestore.com/search?q=phone,Checkout,,add_to_cart,3
+user_387,1790159092.0,https://www.googlestore.com/product/home,Nest Hub - Google Store,,add_to_cart,4
+user_390,1013180118.0,https://www.googlestore.com/product/home,Google Home,,purchase,0
+user_390,1018312608.0,https://www.googlestore.com/product/pixel,Shopping Cart,,add_to_cart,1
+user_390,1027660804.0,https://www.googlestore.com/product/pixel,Checkout,,view_item,2
+user_390,1048726035.0,https://www.googlestore.com/product/pixel,Pixel Phone - Google Store,,purchase,3
+user_390,1066192530.0,https://www.googlestore.com/product/pixel,Pixel Phone - Google Store,,page_view,4
+user_390,1077969811.0,https://www.googlestore.com/product/nest,Checkout,,purchase,5
+user_390,1096562367.0,https://www.googlestore.com/product/nest,Nest Hub - Google Store,,page_view,6
+user_390,1103451610.0,https://www.googlestore.com/product/nest,Shopping Cart,,view_item,7
+user_390,1127809776.0,https://www.googlestore.com/checkout,Nest Hub - Google Store,,add_to_cart,8
+user_390,1130857466.0,https://www.googlestore.com/cart,Checkout,,purchase,9
+user_390,1198112205.0,https://www.googlestore.com/checkout,Google Home,,purchase,10
+user_390,1199341945.0,https://www.googlestore.com/product/pixel,Shopping Cart,,add_to_cart,11
+user_390,1212254444.0,https://www.googlestore.com/search?q=phone,Google Home,,add_to_cart,12
+user_390,1224268491.0,https://www.googlestore.com/product/pixel,Pixel Phone - Google Store,,view_item,13
+user_390,1258027431.0,https://www.googlestore.com/product/pixel,Pixel Phone - Google Store,,view_item,14
+user_390,1268161591.0,https://www.googlestore.com/checkout,Pixel Phone - Google Store,,page_view,15
+user_390,1275013614.0,https://www.googlestore.com/search?q=phone,Shopping Cart,,view_item,16
+user_390,1275603833.0,https://www.googlestore.com/cart,Nest Hub - Google Store,,purchase,17
+user_390,1303690020.0,https://www.googlestore.com/search?q=phone,Checkout,,purchase,18
+user_390,1412647195.0,https://www.googlestore.com/product/nest,Shopping Cart,,purchase,19
+user_390,1434521239.0,https://www.googlestore.com/checkout,Checkout,,view_item,20
+user_390,1435495693.0,https://www.googlestore.com/help,Pixel Phone - Google Store,,add_to_cart,21
+user_390,1440917152.0,https://www.googlestore.com/help,Pixel Phone - Google Store,,page_view,22
+user_390,1443326413.0,https://www.googlestore.com/product/nest,Pixel Phone - Google Store,,add_to_cart,23
+user_390,1532186677.0,https://www.googlestore.com/product/pixel,Google Home,,page_view,24
+user_390,1535307015.0,https://www.googlestore.com/product/nest,Google Home,,purchase,25
+user_390,1536979141.0,https://www.googlestore.com/checkout,Google Home,,purchase,26
+user_390,1553220064.0,https://www.googlestore.com/product/home,Pixel Phone - Google Store,,view_item,27
+user_390,1560258318.0,https://www.googlestore.com/cart,Checkout,,page_view,28
+user_390,1597960023.0,https://www.googlestore.com/checkout,Checkout,,add_to_cart,29
+user_390,1619769520.0,https://www.googlestore.com/product/home,Checkout,,page_view,30
+user_390,1652552887.0,https://www.googlestore.com/help,Nest Hub - Google Store,,view_item,31
+user_390,1657762693.0,https://www.googlestore.com/cart,Checkout,,page_view,32
+user_390,1673762821.0,https://www.googlestore.com/checkout,Nest Hub - Google Store,,page_view,33
+user_390,1698683869.0,https://www.googlestore.com/product/nest,Shopping Cart,,add_to_cart,34
+user_390,1750270085.0,https://www.googlestore.com/product/home,Checkout,,page_view,35
+user_390,1774980794.0,https://www.googlestore.com/product/pixel,Nest Hub - Google Store,,page_view,36
+user_390,1787351903.0,https://www.googlestore.com/product/home,Shopping Cart,,add_to_cart,37
+user_390,1818181873.0,https://www.googlestore.com/search?q=phone,Shopping Cart,,page_view,38
+user_390,1822279302.0,https://www.googlestore.com/help,Shopping Cart,,add_to_cart,39
+user_390,1839956229.0,https://www.googlestore.com/search?q=phone,Pixel Phone - Google Store,,add_to_cart,40
+user_390,1864320800.0,https://www.googlestore.com/checkout,Pixel Phone - Google Store,,view_item,41
+user_390,1892141054.0,https://www.googlestore.com/checkout,Shopping Cart,,view_item,42
+user_390,1893537082.0,https://www.googlestore.com/product/pixel,Nest Hub - Google Store,,view_item,43
+user_390,1912978152.0,https://www.googlestore.com/checkout,Google Home,,view_item,44
+user_390,1993911463.0,https://www.googlestore.com/product/pixel,Google Home,,purchase,45
+user_392,1145012237.0,https://www.googlestore.com/checkout,Nest Hub - Google Store,,purchase,0
+user_392,1147617926.0,https://www.googlestore.com/product/nest,Checkout,,page_view,1
+user_392,1157195649.0,https://www.googlestore.com/cart,Nest Hub - Google Store,,page_view,2
+user_392,1235838355.0,https://www.googlestore.com/cart,Shopping Cart,,page_view,3
+user_392,1287109408.0,https://www.googlestore.com/cart,Nest Hub - Google Store,,page_view,4
+user_392,1318281568.0,https://www.googlestore.com/help,Checkout,,view_item,5
+user_392,1378485261.0,https://www.googlestore.com/search?q=phone,Google Home,,page_view,6
+user_392,1388531706.0,https://www.googlestore.com/checkout,Nest Hub - Google Store,,page_view,7
+user_392,1445644829.0,https://www.googlestore.com/product/home,Pixel Phone - Google Store,,page_view,8
+user_392,1464865679.0,https://www.googlestore.com/search?q=phone,Pixel Phone - Google Store,,purchase,9
+user_392,1478133034.0,https://www.googlestore.com/product/nest,Shopping Cart,,add_to_cart,10
+user_392,1515737608.0,https://www.googlestore.com/search?q=phone,Pixel Phone - Google Store,,view_item,11
+user_392,1527343707.0,https://www.googlestore.com/checkout,Google Home,,page_view,12
+user_392,1532623743.0,https://www.googlestore.com/product/home,Checkout,,purchase,13
+user_392,1543259901.0,https://www.googlestore.com/cart,Shopping Cart,,page_view,14
+user_392,1572326613.0,https://www.googlestore.com/product/nest,Nest Hub - Google Store,,view_item,15
+user_392,1574596640.0,https://www.googlestore.com/product/nest,Pixel Phone - Google Store,,add_to_cart,16
+user_392,1608039593.0,https://www.googlestore.com/product/nest,Checkout,,add_to_cart,17
+user_392,1640594951.0,https://www.googlestore.com/product/home,Nest Hub - Google Store,,add_to_cart,18
+user_392,1771276103.0,https://www.googlestore.com/product/pixel,Checkout,,purchase,19
+user_392,1977599140.0,https://www.googlestore.com/product/home,Google Home,,purchase,20
+user_392,1979964578.0,https://www.googlestore.com/cart,Shopping Cart,,purchase,21
+user_392,1989503502.0,https://www.googlestore.com/product/home,Google Home,,add_to_cart,22
+user_4,1182888716.0,https://www.googlestore.com/checkout,Checkout,,add_to_cart,0
+user_4,1185581679.0,https://www.googlestore.com/cart,Nest Hub - Google Store,,purchase,1
+user_4,1216900363.0,https://www.googlestore.com/product/nest,Google Home,,add_to_cart,2
+user_4,1256968093.0,https://www.googlestore.com/search?q=phone,Pixel Phone - Google Store,,add_to_cart,3
+user_4,1360714474.0,https://www.googlestore.com/product/pixel,Shopping Cart,,purchase,4
+user_4,1462175573.0,https://www.googlestore.com/help,Nest Hub - Google Store,,view_item,5
+user_4,1481912262.0,https://www.googlestore.com/product/pixel,Shopping Cart,,view_item,6
+user_4,1500025299.0,https://www.googlestore.com/product/pixel,Nest Hub - Google Store,,view_item,7
+user_4,1505204750.0,https://www.googlestore.com/checkout,Pixel Phone - Google Store,,view_item,8
+user_4,1524723885.0,https://www.googlestore.com/product/nest,Nest Hub - Google Store,,purchase,9
+user_4,1528761420.0,https://www.googlestore.com/product/home,Nest Hub - Google Store,,page_view,10
+user_4,1548868677.0,https://www.googlestore.com/product/home,Nest Hub - Google Store,,page_view,11
+user_4,1563581398.0,https://www.googlestore.com/help,Nest Hub - Google Store,,page_view,12
+user_4,1572185450.0,https://www.googlestore.com/product/nest,Checkout,,add_to_cart,13
+user_4,1587219555.0,https://www.googlestore.com/help,Checkout,,purchase,14
+user_4,1597946664.0,https://www.googlestore.com/product/nest,Pixel Phone - Google Store,,purchase,15
+user_4,1605814650.0,https://www.googlestore.com/cart,Nest Hub - Google Store,,add_to_cart,16
+user_4,1641287754.0,https://www.googlestore.com/product/nest,Nest Hub - Google Store,,page_view,17
+user_4,1644213235.0,https://www.googlestore.com/product/home,Pixel Phone - Google Store,,purchase,18
+user_4,1644486823.0,https://www.googlestore.com/cart,Checkout,,view_item,19
+user_4,1679535888.0,https://www.googlestore.com/search?q=phone,Google Home,,view_item,20
+user_4,1683690481.0,https://www.googlestore.com/help,Google Home,,view_item,21
+user_4,1689463079.0,https://www.googlestore.com/search?q=phone,Nest Hub - Google Store,,view_item,22
+user_4,1703887842.0,https://www.googlestore.com/checkout,Pixel Phone - Google Store,,purchase,23
+user_4,1735762553.0,https://www.googlestore.com/help,Shopping Cart,,page_view,24
+user_4,1743139811.0,https://www.googlestore.com/search?q=phone,Google Home,,purchase,25
+user_4,1744093739.0,https://www.googlestore.com/cart,Pixel Phone - Google Store,,view_item,26
+user_4,1785341399.0,https://www.googlestore.com/help,Checkout,,page_view,27
+user_4,1803278559.0,https://www.googlestore.com/product/pixel,Shopping Cart,,view_item,28
+user_4,1838623528.0,https://www.googlestore.com/product/pixel,Checkout,,view_item,29
+user_4,1850338556.0,https://www.googlestore.com/search?q=phone,Pixel Phone - Google Store,,add_to_cart,30
+user_4,1878849968.0,https://www.googlestore.com/product/nest,Shopping Cart,,page_view,31
+user_4,1889090224.0,https://www.googlestore.com/cart,Shopping Cart,,purchase,32
+user_4,1893206450.0,https://www.googlestore.com/product/pixel,Pixel Phone - Google Store,,purchase,33
+user_4,1903948672.0,https://www.googlestore.com/cart,Pixel Phone - Google Store,,view_item,34
+user_4,1920526511.0,https://www.googlestore.com/checkout,Nest Hub - Google Store,,page_view,35
+user_4,1922327862.0,https://www.googlestore.com/product/pixel,Google Home,,add_to_cart,36
+user_4,1924748613.0,https://www.googlestore.com/product/home,Pixel Phone - Google Store,,view_item,37
+user_4,1961185153.0,https://www.googlestore.com/help,Nest Hub - Google Store,,add_to_cart,38
+user_4,1990390829.0,https://www.googlestore.com/cart,Google Home,,add_to_cart,39
+user_4,1993015874.0,https://www.googlestore.com/product/nest,Nest Hub - Google Store,,page_view,40
+user_4,1997154456.0,https://www.googlestore.com/cart,Nest Hub - Google Store,,page_view,41
+user_413,1016032068.0,https://www.googlestore.com/help,Checkout,,add_to_cart,0
+user_413,1024055898.0,https://www.googlestore.com/help,Pixel Phone - Google Store,,view_item,1
+user_413,1027445420.0,https://www.googlestore.com/checkout,Google Home,,page_view,2
+user_413,1120564589.0,https://www.googlestore.com/search?q=phone,Pixel Phone - Google Store,,page_view,3
+user_413,1204700535.0,https://www.googlestore.com/search?q=phone,Pixel Phone - Google Store,,purchase,4
+user_413,1230203456.0,https://www.googlestore.com/search?q=phone,Pixel Phone - Google Store,,add_to_cart,5
+user_413,1277133783.0,https://www.googlestore.com/product/nest,Shopping Cart,,page_view,6
+user_413,1282799848.0,https://www.googlestore.com/cart,Checkout,,purchase,7
+user_413,1318523959.0,https://www.googlestore.com/cart,Pixel Phone - Google Store,,page_view,8
+user_413,1366109832.0,https://www.googlestore.com/help,Pixel Phone - Google Store,,add_to_cart,9
+user_413,1369218065.0,https://www.googlestore.com/product/home,Google Home,,page_view,10
+user_413,1385290868.0,https://www.googlestore.com/cart,Shopping Cart,,purchase,11
+user_413,1467416886.0,https://www.googlestore.com/cart,Checkout,,page_view,12
+user_413,1497493207.0,https://www.googlestore.com/checkout,Shopping Cart,,add_to_cart,13
+user_413,1513191976.0,https://www.googlestore.com/product/home,Checkout,,view_item,14
+user_413,1554029798.0,https://www.googlestore.com/product/home,Google Home,,purchase,15
+user_413,1617220900.0,https://www.googlestore.com/checkout,Google Home,,purchase,16
+user_413,1702610421.0,https://www.googlestore.com/help,Nest Hub - Google Store,,add_to_cart,17
+user_413,1706747832.0,https://www.googlestore.com/cart,Pixel Phone - Google Store,,page_view,18
+user_413,1752613155.0,https://www.googlestore.com/product/home,Google Home,,add_to_cart,19
+user_413,1760254842.0,https://www.googlestore.com/help,Google Home,,add_to_cart,20
+user_413,1780063878.0,https://www.googlestore.com/cart,Pixel Phone - Google Store,,add_to_cart,21
+user_413,1807179187.0,https://www.googlestore.com/product/pixel,Checkout,,purchase,22
+user_413,1808587709.0,https://www.googlestore.com/product/home,Shopping Cart,,page_view,23
+user_413,1810555887.0,https://www.googlestore.com/checkout,Google Home,,add_to_cart,24
+user_413,1848310846.0,https://www.googlestore.com/cart,Shopping Cart,,add_to_cart,25
+user_413,1866230716.0,https://www.googlestore.com/help,Pixel Phone - Google Store,,add_to_cart,26
+user_413,1979416911.0,https://www.googlestore.com/checkout,Pixel Phone - Google Store,,purchase,27
+user_413,1981676714.0,https://www.googlestore.com/checkout,Pixel Phone - Google Store,,add_to_cart,28
+user_413,1983585526.0,https://www.googlestore.com/cart,Nest Hub - Google Store,,page_view,29
+user_417,1016891883.0,https://www.googlestore.com/product/pixel,Shopping Cart,,page_view,0
+user_417,1045477310.0,https://www.googlestore.com/product/nest,Google Home,,purchase,1
+user_417,1063857002.0,https://www.googlestore.com/search?q=phone,Nest Hub - Google Store,,view_item,2
+user_417,1075572256.0,https://www.googlestore.com/help,Google Home,,add_to_cart,3
+user_417,1075873831.0,https://www.googlestore.com/product/home,Shopping Cart,,view_item,4
+user_417,1136603873.0,https://www.googlestore.com/checkout,Checkout,,purchase,5
+user_417,1139967578.0,https://www.googlestore.com/product/pixel,Shopping Cart,,view_item,6
+user_417,1142644443.0,https://www.googlestore.com/help,Shopping Cart,,purchase,7
+user_417,1184709975.0,https://www.googlestore.com/search?q=phone,Pixel Phone - Google Store,,purchase,8
+user_417,1188614999.0,https://www.googlestore.com/product/nest,Shopping Cart,,page_view,9
+user_417,1199418052.0,https://www.googlestore.com/product/home,Checkout,,purchase,10
+user_417,1217397262.0,https://www.googlestore.com/help,Nest Hub - Google Store,,page_view,11
+user_417,1353473560.0,https://www.googlestore.com/search?q=phone,Checkout,,view_item,12
+user_417,1390975121.0,https://www.googlestore.com/help,Google Home,,purchase,13
+user_417,1407534319.0,https://www.googlestore.com/cart,Shopping Cart,,purchase,14
+user_417,1462615443.0,https://www.googlestore.com/product/nest,Pixel Phone - Google Store,,purchase,15
+user_417,1463048571.0,https://www.googlestore.com/product/nest,Shopping Cart,,view_item,16
+user_417,1468540170.0,https://www.googlestore.com/product/home,Nest Hub - Google Store,,page_view,17
+user_417,1470365686.0,https://www.googlestore.com/cart,Google Home,,add_to_cart,18
+user_417,1480641641.0,https://www.googlestore.com/product/home,Checkout,,page_view,19
+user_417,1520133515.0,https://www.googlestore.com/product/home,Checkout,,page_view,20
+user_417,1527629115.0,https://www.googlestore.com/cart,Shopping Cart,,view_item,21
+user_417,1529839396.0,https://www.googlestore.com/checkout,Google Home,,purchase,22
+user_417,1537634267.0,https://www.googlestore.com/product/nest,Checkout,,page_view,23
+user_417,1570157196.0,https://www.googlestore.com/product/nest,Google Home,,add_to_cart,24
+user_417,1594561388.0,https://www.googlestore.com/product/pixel,Checkout,,add_to_cart,25
+user_417,1608592759.0,https://www.googlestore.com/product/nest,Pixel Phone - Google Store,,add_to_cart,26
+user_417,1658030564.0,https://www.googlestore.com/product/nest,Checkout,,purchase,27
+user_417,1658788668.0,https://www.googlestore.com/product/home,Google Home,,add_to_cart,28
+user_417,1707575153.0,https://www.googlestore.com/checkout,Nest Hub - Google Store,,purchase,29
+user_417,1733589989.0,https://www.googlestore.com/cart,Pixel Phone - Google Store,,view_item,30
+user_417,1735052952.0,https://www.googlestore.com/product/nest,Pixel Phone - Google Store,,page_view,31
+user_417,1746822437.0,https://www.googlestore.com/product/home,Google Home,,page_view,32
+user_417,1750010648.0,https://www.googlestore.com/cart,Google Home,,view_item,33
+user_417,1780769268.0,https://www.googlestore.com/checkout,Pixel Phone - Google Store,,view_item,34
+user_417,1804675646.0,https://www.googlestore.com/product/home,Nest Hub - Google Store,,view_item,35
+user_417,1815606702.0,https://www.googlestore.com/search?q=phone,Checkout,,purchase,36
+user_417,1822843563.0,https://www.googlestore.com/checkout,Shopping Cart,,add_to_cart,37
+user_417,1845347334.0,https://www.googlestore.com/product/home,Pixel Phone - Google Store,,view_item,38
+user_417,1856669673.0,https://www.googlestore.com/cart,Nest Hub - Google Store,,page_view,39
+user_417,1875948642.0,https://www.googlestore.com/product/pixel,Nest Hub - Google Store,,page_view,40
+user_417,1898533949.0,https://www.googlestore.com/checkout,Google Home,,add_to_cart,41
+user_417,1915287729.0,https://www.googlestore.com/product/home,Shopping Cart,,purchase,42
+user_417,1976651716.0,https://www.googlestore.com/checkout,Checkout,,view_item,43
+user_419,1005804169.0,https://www.googlestore.com/help,Pixel Phone - Google Store,,view_item,0
+user_419,1086840756.0,https://www.googlestore.com/product/home,Google Home,,purchase,1
+user_419,1132834240.0,https://www.googlestore.com/cart,Google Home,,view_item,2
+user_419,1193567048.0,https://www.googlestore.com/help,Shopping Cart,,view_item,3
+user_419,1213762697.0,https://www.googlestore.com/cart,Pixel Phone - Google Store,,add_to_cart,4
+user_419,1223514732.0,https://www.googlestore.com/product/home,Nest Hub - Google Store,,page_view,5
+user_419,1241114508.0,https://www.googlestore.com/help,Pixel Phone - Google Store,,view_item,6
+user_419,1284759764.0,https://www.googlestore.com/product/pixel,Checkout,,purchase,7
+user_419,1307893811.0,https://www.googlestore.com/cart,Nest Hub - Google Store,,page_view,8
+user_419,1361759210.0,https://www.googlestore.com/search?q=phone,Nest Hub - Google Store,,view_item,9
+user_419,1398711964.0,https://www.googlestore.com/product/pixel,Google Home,,view_item,10
+user_419,1412702598.0,https://www.googlestore.com/checkout,Checkout,,view_item,11
+user_419,1417476714.0,https://www.googlestore.com/search?q=phone,Pixel Phone - Google Store,,purchase,12
+user_419,1461560169.0,https://www.googlestore.com/product/nest,Google Home,,add_to_cart,13
+user_419,1484754733.0,https://www.googlestore.com/checkout,Shopping Cart,,add_to_cart,14
+user_419,1523825332.0,https://www.googlestore.com/product/nest,Checkout,,view_item,15
+user_419,1528236904.0,https://www.googlestore.com/product/nest,Shopping Cart,,purchase,16
+user_419,1635384061.0,https://www.googlestore.com/checkout,Checkout,,page_view,17
+user_419,1750655231.0,https://www.googlestore.com/product/pixel,Shopping Cart,,view_item,18
+user_419,1754030777.0,https://www.googlestore.com/product/nest,Pixel Phone - Google Store,,view_item,19
+user_419,1754585049.0,https://www.googlestore.com/cart,Shopping Cart,,add_to_cart,20
+user_419,1848157412.0,https://www.googlestore.com/product/nest,Pixel Phone - Google Store,,add_to_cart,21
+user_419,1850417824.0,https://www.googlestore.com/cart,Shopping Cart,,add_to_cart,22
+user_419,1880246676.0,https://www.googlestore.com/checkout,Shopping Cart,,purchase,23
+user_419,1916636754.0,https://www.googlestore.com/search?q=phone,Shopping Cart,,page_view,24
+user_419,1920017166.0,https://www.googlestore.com/product/pixel,Pixel Phone - Google Store,,page_view,25
+user_419,1932025290.0,https://www.googlestore.com/search?q=phone,Nest Hub - Google Store,,purchase,26
+user_419,1982761200.0,https://www.googlestore.com/product/home,Pixel Phone - Google Store,,page_view,27
+user_419,1998433532.0,https://www.googlestore.com/help,Pixel Phone - Google Store,,view_item,28
+user_42,1027932752.0,https://www.googlestore.com/checkout,Shopping Cart,,view_item,0
+user_42,1029189642.0,https://www.googlestore.com/product/home,Google Home,,purchase,1
+user_42,1035500011.0,https://www.googlestore.com/cart,Checkout,,view_item,2
+user_42,1040217263.0,https://www.googlestore.com/cart,Shopping Cart,,purchase,3
+user_42,1064929578.0,https://www.googlestore.com/search?q=phone,Pixel Phone - Google Store,,add_to_cart,4
+user_42,1075325311.0,https://www.googlestore.com/product/pixel,Checkout,,page_view,5
+user_42,1111696315.0,https://www.googlestore.com/search?q=phone,Checkout,,purchase,6
+user_42,1140790104.0,https://www.googlestore.com/search?q=phone,Nest Hub - Google Store,,page_view,7
+user_42,1221687202.0,https://www.googlestore.com/help,Nest Hub - Google Store,,view_item,8
+user_42,1228410204.0,https://www.googlestore.com/product/pixel,Nest Hub - Google Store,,view_item,9
+user_42,1246675017.0,https://www.googlestore.com/cart,Pixel Phone - Google Store,,add_to_cart,10
+user_42,1271413979.0,https://www.googlestore.com/help,Checkout,,add_to_cart,11
+user_42,1300890204.0,https://www.googlestore.com/cart,Nest Hub - Google Store,,purchase,12
+user_42,1304454003.0,https://www.googlestore.com/cart,Pixel Phone - Google Store,,view_item,13
+user_42,1310557705.0,https://www.googlestore.com/product/pixel,Pixel Phone - Google Store,,purchase,14
+user_42,1328743789.0,https://www.googlestore.com/product/nest,Pixel Phone - Google Store,,page_view,15
+user_42,1350354915.0,https://www.googlestore.com/product/home,Shopping Cart,,view_item,16
+user_42,1363659783.0,https://www.googlestore.com/search?q=phone,Pixel Phone - Google Store,,add_to_cart,17
+user_42,1368714520.0,https://www.googlestore.com/help,Nest Hub - Google Store,,page_view,18
+user_42,1397149746.0,https://www.googlestore.com/product/home,Google Home,,page_view,19
+user_42,1418835414.0,https://www.googlestore.com/cart,Google Home,,page_view,20
+user_42,1425891954.0,https://www.googlestore.com/search?q=phone,Pixel Phone - Google Store,,page_view,21
+user_42,1426061463.0,https://www.googlestore.com/product/home,Nest Hub - Google Store,,purchase,22
+user_42,1427754562.0,https://www.googlestore.com/checkout,Pixel Phone - Google Store,,purchase,23
+user_42,1461388260.0,https://www.googlestore.com/product/nest,Checkout,,view_item,24
+user_42,1481814852.0,https://www.googlestore.com/help,Shopping Cart,,add_to_cart,25
+user_42,1506090844.0,https://www.googlestore.com/product/nest,Shopping Cart,,add_to_cart,26
+user_42,1536031122.0,https://www.googlestore.com/help,Checkout,,purchase,27
+user_42,1566483644.0,https://www.googlestore.com/checkout,Checkout,,page_view,28
+user_42,1607430189.0,https://www.googlestore.com/product/home,Pixel Phone - Google Store,,view_item,29
+user_42,1638161186.0,https://www.googlestore.com/help,Nest Hub - Google Store,,view_item,30
+user_42,1695553546.0,https://www.googlestore.com/checkout,Pixel Phone - Google Store,,purchase,31
+user_42,1696518860.0,https://www.googlestore.com/product/pixel,Checkout,,page_view,32
+user_42,1697240631.0,https://www.googlestore.com/product/nest,Checkout,,add_to_cart,33
+user_42,1711776897.0,https://www.googlestore.com/help,Nest Hub - Google Store,,page_view,34
+user_42,1797537505.0,https://www.googlestore.com/product/pixel,Shopping Cart,,add_to_cart,35
+user_42,1826243006.0,https://www.googlestore.com/help,Shopping Cart,,view_item,36
+user_42,1846567735.0,https://www.googlestore.com/product/nest,Checkout,,view_item,37
+user_42,1894385837.0,https://www.googlestore.com/product/home,Shopping Cart,,add_to_cart,38
+user_42,1901945769.0,https://www.googlestore.com/product/home,Nest Hub - Google Store,,page_view,39
+user_42,1924571591.0,https://www.googlestore.com/product/home,Nest Hub - Google Store,,purchase,40
+user_42,1929255033.0,https://www.googlestore.com/search?q=phone,Shopping Cart,,add_to_cart,41
+user_42,1949585196.0,https://www.googlestore.com/product/pixel,Checkout,,view_item,42
+user_42,1975895636.0,https://www.googlestore.com/cart,Pixel Phone - Google Store,,purchase,43
+user_426,1010352499.0,https://www.googlestore.com/cart,Shopping Cart,,purchase,0
+user_426,1057909865.0,https://www.googlestore.com/help,Nest Hub - Google Store,,page_view,1
+user_426,1060550045.0,https://www.googlestore.com/cart,Shopping Cart,,add_to_cart,2
+user_426,1107344589.0,https://www.googlestore.com/search?q=phone,Checkout,,page_view,3
+user_426,1122251403.0,https://www.googlestore.com/help,Checkout,,view_item,4
+user_426,1136856785.0,https://www.googlestore.com/product/home,Nest Hub - Google Store,,view_item,5
+user_426,1137795093.0,https://www.googlestore.com/product/home,Google Home,,page_view,6
+user_426,1162094581.0,https://www.googlestore.com/search?q=phone,Google Home,,add_to_cart,7
+user_426,1174639577.0,https://www.googlestore.com/product/home,Checkout,,purchase,8
+user_426,1331144022.0,https://www.googlestore.com/cart,Shopping Cart,,purchase,9
+user_426,1430932106.0,https://www.googlestore.com/product/pixel,Checkout,,purchase,10
+user_426,1476244974.0,https://www.googlestore.com/product/pixel,Nest Hub - Google Store,,page_view,11
+user_426,1486874374.0,https://www.googlestore.com/product/home,Google Home,,purchase,12
+user_426,1508057292.0,https://www.googlestore.com/product/nest,Checkout,,add_to_cart,13
+user_426,1520259320.0,https://www.googlestore.com/cart,Nest Hub - Google Store,,add_to_cart,14
+user_426,1525125888.0,https://www.googlestore.com/product/home,Checkout,,add_to_cart,15
+user_426,1535944317.0,https://www.googlestore.com/cart,Shopping Cart,,view_item,16
+user_426,1547770846.0,https://www.googlestore.com/product/nest,Google Home,,page_view,17
+user_426,1562782572.0,https://www.googlestore.com/checkout,Google Home,,purchase,18
+user_426,1623989062.0,https://www.googlestore.com/search?q=phone,Google Home,,purchase,19
+user_426,1624246093.0,https://www.googlestore.com/checkout,Pixel Phone - Google Store,,page_view,20
+user_426,1632575246.0,https://www.googlestore.com/product/nest,Google Home,,view_item,21
+user_426,1638654076.0,https://www.googlestore.com/product/home,Shopping Cart,,view_item,22
+user_426,1736048180.0,https://www.googlestore.com/search?q=phone,Nest Hub - Google Store,,view_item,23
+user_426,1753961128.0,https://www.googlestore.com/product/nest,Checkout,,page_view,24
+user_426,1777249905.0,https://www.googlestore.com/checkout,Shopping Cart,,add_to_cart,25
+user_426,1781590300.0,https://www.googlestore.com/product/nest,Pixel Phone - Google Store,,purchase,26
+user_426,1817409599.0,https://www.googlestore.com/product/pixel,Pixel Phone - Google Store,,page_view,27
+user_426,1890887289.0,https://www.googlestore.com/search?q=phone,Nest Hub - Google Store,,add_to_cart,28
+user_426,1915218191.0,https://www.googlestore.com/help,Pixel Phone - Google Store,,add_to_cart,29
+user_426,1915789559.0,https://www.googlestore.com/product/nest,Checkout,,page_view,30
+user_426,1930518033.0,https://www.googlestore.com/product/pixel,Google Home,,view_item,31
+user_426,1949100175.0,https://www.googlestore.com/search?q=phone,Nest Hub - Google Store,,purchase,32
+user_426,1950980753.0,https://www.googlestore.com/product/pixel,Pixel Phone - Google Store,,purchase,33
+user_426,1964518515.0,https://www.googlestore.com/cart,Google Home,,add_to_cart,34
+user_426,1987537917.0,https://www.googlestore.com/product/home,Checkout,,purchase,35
+user_426,1988776042.0,https://www.googlestore.com/product/nest,Google Home,,view_item,36
+user_426,1993807653.0,https://www.googlestore.com/search?q=phone,Pixel Phone - Google Store,,page_view,37
+user_426,1997225154.0,https://www.googlestore.com/product/nest,Checkout,,page_view,38
+user_44,1043341037.0,https://www.googlestore.com/cart,Pixel Phone - Google Store,,view_item,0
+user_44,1063186431.0,https://www.googlestore.com/product/pixel,Checkout,,purchase,1
+user_44,1080473076.0,https://www.googlestore.com/cart,Shopping Cart,,view_item,2
+user_44,1153108133.0,https://www.googlestore.com/checkout,Shopping Cart,,view_item,3
+user_44,1153871551.0,https://www.googlestore.com/product/nest,Google Home,,view_item,4
+user_44,1185008795.0,https://www.googlestore.com/search?q=phone,Google Home,,view_item,5
+user_44,1205237411.0,https://www.googlestore.com/cart,Checkout,,purchase,6
+user_44,1213220260.0,https://www.googlestore.com/product/home,Google Home,,add_to_cart,7
+user_44,1228521333.0,https://www.googlestore.com/help,Nest Hub - Google Store,,view_item,8
+user_44,1248893795.0,https://www.googlestore.com/checkout,Pixel Phone - Google Store,,view_item,9
+user_44,1263450796.0,https://www.googlestore.com/search?q=phone,Checkout,,purchase,10
+user_44,1275268850.0,https://www.googlestore.com/product/pixel,Pixel Phone - Google Store,,purchase,11
+user_44,1288237743.0,https://www.googlestore.com/cart,Checkout,,purchase,12
+user_44,1344521908.0,https://www.googlestore.com/product/home,Checkout,,page_view,13
+user_44,1354907836.0,https://www.googlestore.com/product/home,Google Home,,page_view,14
+user_44,1390327507.0,https://www.googlestore.com/product/nest,Shopping Cart,,purchase,15
+user_44,1402258934.0,https://www.googlestore.com/checkout,Nest Hub - Google Store,,add_to_cart,16
+user_44,1421044418.0,https://www.googlestore.com/checkout,Shopping Cart,,view_item,17
+user_44,1438561228.0,https://www.googlestore.com/product/pixel,Checkout,,page_view,18
+user_44,1443154321.0,https://www.googlestore.com/help,Pixel Phone - Google Store,,purchase,19
+user_44,1450545297.0,https://www.googlestore.com/help,Pixel Phone - Google Store,,purchase,20
+user_44,1457205268.0,https://www.googlestore.com/checkout,Checkout,,view_item,21
+user_44,1460272110.0,https://www.googlestore.com/cart,Shopping Cart,,add_to_cart,22
+user_44,1493068913.0,https://www.googlestore.com/cart,Checkout,,page_view,23
+user_44,1509518810.0,https://www.googlestore.com/search?q=phone,Checkout,,page_view,24
+user_44,1515961852.0,https://www.googlestore.com/product/pixel,Checkout,,purchase,25
+user_44,1534792458.0,https://www.googlestore.com/product/home,Google Home,,page_view,26
+user_44,1545851009.0,https://www.googlestore.com/product/nest,Nest Hub - Google Store,,page_view,27
+user_44,1569530608.0,https://www.googlestore.com/product/nest,Nest Hub - Google Store,,view_item,28
+user_44,1624369753.0,https://www.googlestore.com/cart,Pixel Phone - Google Store,,purchase,29
+user_44,1631029404.0,https://www.googlestore.com/product/home,Checkout,,purchase,30
+user_44,1646323878.0,https://www.googlestore.com/product/pixel,Checkout,,add_to_cart,31
+user_44,1652875122.0,https://www.googlestore.com/product/home,Nest Hub - Google Store,,add_to_cart,32
+user_44,1720255623.0,https://www.googlestore.com/cart,Shopping Cart,,purchase,33
+user_44,1807335699.0,https://www.googlestore.com/search?q=phone,Google Home,,purchase,34
+user_44,1847513733.0,https://www.googlestore.com/help,Shopping Cart,,page_view,35
+user_44,1861884821.0,https://www.googlestore.com/cart,Checkout,,purchase,36
+user_44,1889515358.0,https://www.googlestore.com/cart,Nest Hub - Google Store,,purchase,37
+user_44,1997404748.0,https://www.googlestore.com/product/pixel,Google Home,,add_to_cart,38
+user_443,1011724953.0,https://www.googlestore.com/product/nest,Nest Hub - Google Store,,add_to_cart,0
+user_443,1017384096.0,https://www.googlestore.com/cart,Google Home,,page_view,1
+user_443,1053790214.0,https://www.googlestore.com/search?q=phone,Checkout,,purchase,2
+user_443,1083465485.0,https://www.googlestore.com/product/nest,Pixel Phone - Google Store,,purchase,3
+user_443,1098429089.0,https://www.googlestore.com/product/nest,Nest Hub - Google Store,,page_view,4
+user_443,1107123916.0,https://www.googlestore.com/cart,Shopping Cart,,page_view,5
+user_443,1113218630.0,https://www.googlestore.com/cart,Shopping Cart,,page_view,6
+user_443,1179930808.0,https://www.googlestore.com/search?q=phone,Shopping Cart,,page_view,7
+user_443,1248669455.0,https://www.googlestore.com/product/home,Checkout,,purchase,8
+user_443,1251132067.0,https://www.googlestore.com/cart,Google Home,,add_to_cart,9
+user_443,1264984257.0,https://www.googlestore.com/cart,Checkout,,purchase,10
+user_443,1266320053.0,https://www.googlestore.com/product/home,Nest Hub - Google Store,,page_view,11
+user_443,1297512981.0,https://www.googlestore.com/checkout,Pixel Phone - Google Store,,add_to_cart,12
+user_443,1308858886.0,https://www.googlestore.com/product/home,Nest Hub - Google Store,,page_view,13
+user_443,1333160769.0,https://www.googlestore.com/checkout,Google Home,,add_to_cart,14
+user_443,1354366864.0,https://www.googlestore.com/checkout,Google Home,,purchase,15
+user_443,1363214288.0,https://www.googlestore.com/product/home,Pixel Phone - Google Store,,view_item,16
+user_443,1365490440.0,https://www.googlestore.com/product/nest,Nest Hub - Google Store,,view_item,17
+user_443,1449921012.0,https://www.googlestore.com/product/home,Pixel Phone - Google Store,,page_view,18
+user_443,1459020599.0,https://www.googlestore.com/checkout,Checkout,,purchase,19
+user_443,1496411082.0,https://www.googlestore.com/product/nest,Google Home,,add_to_cart,20
+user_443,1540927857.0,https://www.googlestore.com/cart,Shopping Cart,,view_item,21
+user_443,1558295943.0,https://www.googlestore.com/search?q=phone,Nest Hub - Google Store,,purchase,22
+user_443,1571639842.0,https://www.googlestore.com/checkout,Nest Hub - Google Store,,purchase,23
+user_443,1571877382.0,https://www.googlestore.com/search?q=phone,Nest Hub - Google Store,,page_view,24
+user_443,1581390614.0,https://www.googlestore.com/product/home,Checkout,,page_view,25
+user_443,1582246026.0,https://www.googlestore.com/search?q=phone,Google Home,,view_item,26
+user_443,1590223404.0,https://www.googlestore.com/cart,Shopping Cart,,page_view,27
+user_443,1625059114.0,https://www.googlestore.com/checkout,Checkout,,purchase,28
+user_443,1659217186.0,https://www.googlestore.com/checkout,Pixel Phone - Google Store,,add_to_cart,29
+user_443,1660588107.0,https://www.googlestore.com/search?q=phone,Google Home,,page_view,30
+user_443,1666790823.0,https://www.googlestore.com/search?q=phone,Nest Hub - Google Store,,view_item,31
+user_443,1677729169.0,https://www.googlestore.com/help,Google Home,,view_item,32
+user_443,1694033512.0,https://www.googlestore.com/help,Shopping Cart,,purchase,33
+user_443,1695905972.0,https://www.googlestore.com/cart,Nest Hub - Google Store,,page_view,34
+user_443,1710699907.0,https://www.googlestore.com/checkout,Shopping Cart,,purchase,35
+user_443,1716371505.0,https://www.googlestore.com/search?q=phone,Nest Hub - Google Store,,add_to_cart,36
+user_443,1735096612.0,https://www.googlestore.com/product/home,Google Home,,add_to_cart,37
+user_443,1750408971.0,https://www.googlestore.com/cart,Pixel Phone - Google Store,,purchase,38
+user_443,1779164690.0,https://www.googlestore.com/product/home,Nest Hub - Google Store,,page_view,39
+user_443,1791315539.0,https://www.googlestore.com/product/pixel,Pixel Phone - Google Store,,purchase,40
+user_443,1796222893.0,https://www.googlestore.com/search?q=phone,Nest Hub - Google Store,,purchase,41
+user_443,1814416091.0,https://www.googlestore.com/help,Shopping Cart,,add_to_cart,42
+user_443,1890127323.0,https://www.googlestore.com/help,Google Home,,page_view,43
+user_443,1890545384.0,https://www.googlestore.com/help,Shopping Cart,,purchase,44
+user_443,1987381838.0,https://www.googlestore.com/search?q=phone,Shopping Cart,,page_view,45
+user_448,1167478815.0,https://www.googlestore.com/checkout,Nest Hub - Google Store,,purchase,0
+user_448,1182461534.0,https://www.googlestore.com/product/pixel,Google Home,,purchase,1
+user_448,1202288579.0,https://www.googlestore.com/cart,Checkout,,page_view,2
+user_448,1357389748.0,https://www.googlestore.com/search?q=phone,Nest Hub - Google Store,,add_to_cart,3
+user_448,1470995784.0,https://www.googlestore.com/cart,Pixel Phone - Google Store,,add_to_cart,4
+user_448,1527445046.0,https://www.googlestore.com/search?q=phone,Pixel Phone - Google Store,,purchase,5
+user_448,1542850457.0,https://www.googlestore.com/search?q=phone,Pixel Phone - Google Store,,view_item,6
+user_448,1638925233.0,https://www.googlestore.com/product/pixel,Shopping Cart,,purchase,7
+user_448,1668157621.0,https://www.googlestore.com/product/nest,Shopping Cart,,page_view,8
+user_448,1730433883.0,https://www.googlestore.com/help,Checkout,,view_item,9
+user_448,1855638601.0,https://www.googlestore.com/product/nest,Google Home,,page_view,10
+user_451,1000095329.0,https://www.googlestore.com/product/pixel,Checkout,,page_view,0
+user_451,1015552991.0,https://www.googlestore.com/search?q=phone,Pixel Phone - Google Store,,add_to_cart,1
+user_451,1088399741.0,https://www.googlestore.com/product/home,Nest Hub - Google Store,,add_to_cart,2
+user_451,1123450329.0,https://www.googlestore.com/product/pixel,Pixel Phone - Google Store,,view_item,3
+user_451,1123523180.0,https://www.googlestore.com/product/nest,Shopping Cart,,view_item,4
+user_451,1150254629.0,https://www.googlestore.com/checkout,Shopping Cart,,view_item,5
+user_451,1151717868.0,https://www.googlestore.com/checkout,Google Home,,view_item,6
+user_451,1169801293.0,https://www.googlestore.com/product/nest,Nest Hub - Google Store,,view_item,7
+user_451,1204301110.0,https://www.googlestore.com/product/nest,Nest Hub - Google Store,,purchase,8
+user_451,1267212371.0,https://www.googlestore.com/help,Shopping Cart,,view_item,9
+user_451,1267213897.0,https://www.googlestore.com/search?q=phone,Shopping Cart,,purchase,9
+user_451,1270639642.0,https://www.googlestore.com/checkout,Checkout,,purchase,10
+user_451,1288685296.0,https://www.googlestore.com/cart,Google Home,,view_item,11
+user_451,1301889048.0,https://www.googlestore.com/product/nest,Shopping Cart,,view_item,12
+user_451,1313915664.0,https://www.googlestore.com/product/home,Checkout,,purchase,13
+user_451,1322643566.0,https://www.googlestore.com/search?q=phone,Nest Hub - Google Store,,add_to_cart,14
+user_451,1334557592.0,https://www.googlestore.com/product/pixel,Pixel Phone - Google Store,,view_item,15
+user_451,1343366139.0,https://www.googlestore.com/checkout,Google Home,,add_to_cart,16
+user_451,1354551438.0,https://www.googlestore.com/cart,Google Home,,view_item,17
+user_451,1412319965.0,https://www.googlestore.com/cart,Pixel Phone - Google Store,,view_item,18
+user_451,1412852715.0,https://www.googlestore.com/product/home,Pixel Phone - Google Store,,page_view,19
+user_451,1417445045.0,https://www.googlestore.com/product/nest,Checkout,,purchase,20
+user_451,1418053518.0,https://www.googlestore.com/cart,Pixel Phone - Google Store,,view_item,21
+user_451,1453642749.0,https://www.googlestore.com/help,Pixel Phone - Google Store,,add_to_cart,22
+user_451,1453964359.0,https://www.googlestore.com/cart,Shopping Cart,,view_item,23
+user_451,1464047730.0,https://www.googlestore.com/search?q=phone,Checkout,,view_item,24
+user_451,1518473714.0,https://www.googlestore.com/help,Pixel Phone - Google Store,,add_to_cart,25
+user_451,1547534730.0,https://www.googlestore.com/product/pixel,Nest Hub - Google Store,,add_to_cart,26
+user_451,1554626878.0,https://www.googlestore.com/product/pixel,Pixel Phone - Google Store,,page_view,27
+user_451,1558930422.0,https://www.googlestore.com/cart,Pixel Phone - Google Store,,purchase,28
+user_451,1558986869.0,https://www.googlestore.com/cart,Google Home,,page_view,29
+user_451,1576966195.0,https://www.googlestore.com/product/pixel,Shopping Cart,,purchase,30
+user_451,1596760100.0,https://www.googlestore.com/product/home,Nest Hub - Google Store,,view_item,31
+user_451,1634892915.0,https://www.googlestore.com/product/home,Shopping Cart,,view_item,32
+user_451,1646677778.0,https://www.googlestore.com/product/pixel,Shopping Cart,,add_to_cart,33
+user_451,1652331123.0,https://www.googlestore.com/product/pixel,Nest Hub - Google Store,,page_view,34
+user_451,1660430400.0,https://www.googlestore.com/product/home,Shopping Cart,,view_item,35
+user_451,1683601845.0,https://www.googlestore.com/help,Google Home,,view_item,36
+user_451,1685800481.0,https://www.googlestore.com/product/nest,Nest Hub - Google Store,,purchase,37
+user_451,1747354178.0,https://www.googlestore.com/product/nest,Checkout,,add_to_cart,38
+user_451,1760424995.0,https://www.googlestore.com/checkout,Checkout,,purchase,39
+user_451,1896240776.0,https://www.googlestore.com/help,Checkout,,purchase,40
+user_451,1921486094.0,https://www.googlestore.com/cart,Pixel Phone - Google Store,,view_item,41
+user_451,1942720632.0,https://www.googlestore.com/product/home,Checkout,,add_to_cart,42
+user_464,1026922231.0,https://www.googlestore.com/product/pixel,Checkout,,add_to_cart,0
+user_464,1079713547.0,https://www.googlestore.com/cart,Checkout,,add_to_cart,1
+user_464,1116671522.0,https://www.googlestore.com/product/nest,Checkout,,add_to_cart,2
+user_464,1117033407.0,https://www.googlestore.com/product/home,Shopping Cart,,add_to_cart,3
+user_464,1133760074.0,https://www.googlestore.com/product/nest,Google Home,,page_view,4
+user_464,1142207128.0,https://www.googlestore.com/search?q=phone,Nest Hub - Google Store,,view_item,5
+user_464,1150249027.0,https://www.googlestore.com/cart,Nest Hub - Google Store,,add_to_cart,6
+user_464,1155403604.0,https://www.googlestore.com/product/nest,Pixel Phone - Google Store,,add_to_cart,7
+user_464,1218197157.0,https://www.googlestore.com/product/home,Shopping Cart,,page_view,8
+user_464,1229274694.0,https://www.googlestore.com/search?q=phone,Pixel Phone - Google Store,,add_to_cart,9
+user_464,1264621283.0,https://www.googlestore.com/help,Google Home,,purchase,10
+user_464,1293938751.0,https://www.googlestore.com/product/nest,Google Home,,purchase,11
+user_464,1325323653.0,https://www.googlestore.com/product/nest,Shopping Cart,,purchase,12
+user_464,1326686172.0,https://www.googlestore.com/product/nest,Pixel Phone - Google Store,,add_to_cart,13
+user_464,1355811979.0,https://www.googlestore.com/product/home,Nest Hub - Google Store,,view_item,14
+user_464,1387924211.0,https://www.googlestore.com/product/nest,Nest Hub - Google Store,,add_to_cart,15
+user_464,1390136370.0,https://www.googlestore.com/search?q=phone,Google Home,,view_item,16
+user_464,1417784797.0,https://www.googlestore.com/checkout,Nest Hub - Google Store,,page_view,17
+user_464,1476542637.0,https://www.googlestore.com/product/home,Pixel Phone - Google Store,,purchase,18
+user_464,1490007023.0,https://www.googlestore.com/product/home,Shopping Cart,,page_view,19
+user_464,1521388431.0,https://www.googlestore.com/product/pixel,Google Home,,purchase,20
+user_464,1537474363.0,https://www.googlestore.com/help,Pixel Phone - Google Store,,page_view,21
+user_464,1562100350.0,https://www.googlestore.com/search?q=phone,Google Home,,page_view,22
+user_464,1568844888.0,https://www.googlestore.com/search?q=phone,Nest Hub - Google Store,,add_to_cart,23
+user_464,1574655288.0,https://www.googlestore.com/product/nest,Nest Hub - Google Store,,add_to_cart,24
+user_464,1624074547.0,https://www.googlestore.com/checkout,Nest Hub - Google Store,,page_view,25
+user_464,1641750774.0,https://www.googlestore.com/product/pixel,Pixel Phone - Google Store,,view_item,26
+user_464,1646328624.0,https://www.googlestore.com/search?q=phone,Pixel Phone - Google Store,,view_item,27
+user_464,1719098830.0,https://www.googlestore.com/product/home,Google Home,,page_view,28
+user_464,1719466903.0,https://www.googlestore.com/cart,Nest Hub - Google Store,,add_to_cart,29
+user_464,1895493610.0,https://www.googlestore.com/search?q=phone,Checkout,,purchase,30
+user_464,1916477884.0,https://www.googlestore.com/product/nest,Shopping Cart,,page_view,31
+user_464,1925263035.0,https://www.googlestore.com/checkout,Nest Hub - Google Store,,add_to_cart,32
+user_464,1933382538.0,https://www.googlestore.com/search?q=phone,Checkout,,purchase,33
+user_464,1937539896.0,https://www.googlestore.com/help,Pixel Phone - Google Store,,view_item,34
+user_464,1951152421.0,https://www.googlestore.com/checkout,Pixel Phone - Google Store,,add_to_cart,35
+user_464,1981409627.0,https://www.googlestore.com/product/pixel,Shopping Cart,,view_item,36
+user_466,1002440966.0,https://www.googlestore.com/help,Pixel Phone - Google Store,,page_view,0
+user_466,1007369085.0,https://www.googlestore.com/product/pixel,Google Home,,add_to_cart,1
+user_466,1046967257.0,https://www.googlestore.com/product/home,Shopping Cart,,purchase,2
+user_466,1061936768.0,https://www.googlestore.com/cart,Checkout,,view_item,3
+user_466,1062555026.0,https://www.googlestore.com/checkout,Pixel Phone - Google Store,,purchase,4
+user_466,1092617737.0,https://www.googlestore.com/search?q=phone,Nest Hub - Google Store,,add_to_cart,5
+user_466,1094070525.0,https://www.googlestore.com/checkout,Shopping Cart,,purchase,6
+user_466,1135243470.0,https://www.googlestore.com/product/home,Pixel Phone - Google Store,,purchase,7
+user_466,1139493623.0,https://www.googlestore.com/help,Google Home,,view_item,8
+user_466,1142677756.0,https://www.googlestore.com/product/home,Checkout,,add_to_cart,9
+user_466,1194316998.0,https://www.googlestore.com/search?q=phone,Shopping Cart,,purchase,10
+user_466,1250526390.0,https://www.googlestore.com/product/nest,Checkout,,purchase,11
+user_466,1290886456.0,https://www.googlestore.com/product/nest,Pixel Phone - Google Store,,view_item,12
+user_466,1331827664.0,https://www.googlestore.com/cart,Google Home,,purchase,13
+user_466,1375843356.0,https://www.googlestore.com/product/pixel,Shopping Cart,,purchase,14
+user_466,1399575564.0,https://www.googlestore.com/help,Nest Hub - Google Store,,view_item,15
+user_466,1415487910.0,https://www.googlestore.com/search?q=phone,Pixel Phone - Google Store,,add_to_cart,16
+user_466,1468012354.0,https://www.googlestore.com/product/pixel,Shopping Cart,,page_view,17
+user_466,1478926928.0,https://www.googlestore.com/help,Pixel Phone - Google Store,,add_to_cart,18
+user_466,1485491138.0,https://www.googlestore.com/product/home,Google Home,,purchase,19
+user_466,1514499658.0,https://www.googlestore.com/cart,Google Home,,view_item,20
+user_466,1524871378.0,https://www.googlestore.com/product/nest,Google Home,,add_to_cart,21
+user_466,1529604610.0,https://www.googlestore.com/cart,Nest Hub - Google Store,,purchase,22
+user_466,1530772222.0,https://www.googlestore.com/help,Pixel Phone - Google Store,,purchase,23
+user_466,1538091635.0,https://www.googlestore.com/product/nest,Shopping Cart,,view_item,24
+user_466,1542251885.0,https://www.googlestore.com/product/nest,Shopping Cart,,add_to_cart,25
+user_466,1551607401.0,https://www.googlestore.com/search?q=phone,Google Home,,view_item,26
+user_466,1552952049.0,https://www.googlestore.com/cart,Pixel Phone - Google Store,,add_to_cart,27
+user_466,1615792186.0,https://www.googlestore.com/product/nest,Nest Hub - Google Store,,add_to_cart,28
+user_466,1710105258.0,https://www.googlestore.com/search?q=phone,Shopping Cart,,view_item,29
+user_466,1756262399.0,https://www.googlestore.com/checkout,Nest Hub - Google Store,,page_view,30
+user_466,1836463710.0,https://www.googlestore.com/help,Nest Hub - Google Store,,add_to_cart,31
+user_466,1868650288.0,https://www.googlestore.com/cart,Nest Hub - Google Store,,purchase,32
+user_466,1894493183.0,https://www.googlestore.com/cart,Checkout,,purchase,33
+user_466,1905594358.0,https://www.googlestore.com/product/home,Pixel Phone - Google Store,,purchase,34
+user_466,1920008072.0,https://www.googlestore.com/cart,Nest Hub - Google Store,,view_item,35
+user_466,1923931026.0,https://www.googlestore.com/checkout,Pixel Phone - Google Store,,add_to_cart,36
+user_466,1924816958.0,https://www.googlestore.com/help,Google Home,,purchase,37
+user_466,1925573884.0,https://www.googlestore.com/checkout,Google Home,,page_view,38
+user_466,1975926814.0,https://www.googlestore.com/help,Shopping Cart,,purchase,39
+user_47,1102883176.0,https://www.googlestore.com/cart,Checkout,,add_to_cart,0
+user_47,1360400027.0,https://www.googlestore.com/search?q=phone,Nest Hub - Google Store,,add_to_cart,1
+user_47,1364322923.0,https://www.googlestore.com/cart,Checkout,,add_to_cart,2
+user_47,1389166198.0,https://www.googlestore.com/search?q=phone,Checkout,,add_to_cart,3
+user_47,1554872363.0,https://www.googlestore.com/cart,Google Home,,purchase,4
+user_47,1569463539.0,https://www.googlestore.com/product/nest,Checkout,,view_item,5
+user_47,1662373173.0,https://www.googlestore.com/search?q=phone,Shopping Cart,,purchase,6
+user_47,1683608525.0,https://www.googlestore.com/product/pixel,Shopping Cart,,purchase,7
+user_47,1685042173.0,https://www.googlestore.com/search?q=phone,Nest Hub - Google Store,,page_view,8
+user_47,1695438235.0,https://www.googlestore.com/product/home,Pixel Phone - Google Store,,purchase,9
+user_47,1750823958.0,https://www.googlestore.com/product/pixel,Shopping Cart,,view_item,10
+user_47,1967373136.0,https://www.googlestore.com/help,Pixel Phone - Google Store,,purchase,11
+user_479,1002706410.0,https://www.googlestore.com/search?q=phone,Nest Hub - Google Store,,add_to_cart,0
+user_479,1007363182.0,https://www.googlestore.com/checkout,Pixel Phone - Google Store,,purchase,1
+user_479,1059555208.0,https://www.googlestore.com/help,Google Home,,view_item,2
+user_479,1239289869.0,https://www.googlestore.com/cart,Pixel Phone - Google Store,,purchase,3
+user_479,1327923215.0,https://www.googlestore.com/search?q=phone,Pixel Phone - Google Store,,page_view,4
+user_479,1330016123.0,https://www.googlestore.com/help,Nest Hub - Google Store,,add_to_cart,5
+user_479,1343601327.0,https://www.googlestore.com/product/nest,Pixel Phone - Google Store,,view_item,6
+user_479,1565979146.0,https://www.googlestore.com/search?q=phone,Google Home,,page_view,7
+user_479,1630436442.0,https://www.googlestore.com/help,Nest Hub - Google Store,,view_item,8
+user_479,1634059037.0,https://www.googlestore.com/help,Google Home,,page_view,9
+user_479,1711187666.0,https://www.googlestore.com/search?q=phone,Pixel Phone - Google Store,,add_to_cart,10
+user_479,1748983343.0,https://www.googlestore.com/product/nest,Nest Hub - Google Store,,view_item,11
+user_479,1777775775.0,https://www.googlestore.com/product/pixel,Google Home,,page_view,12
+user_479,1902504030.0,https://www.googlestore.com/checkout,Checkout,,add_to_cart,13
+user_479,1943476162.0,https://www.googlestore.com/search?q=phone,Nest Hub - Google Store,,view_item,14
+user_483,1558658399.0,https://www.googlestore.com/product/pixel,Shopping Cart,,add_to_cart,0
+user_483,1585228013.0,https://www.googlestore.com/product/nest,Shopping Cart,,page_view,1
+user_483,1665024999.0,https://www.googlestore.com/checkout,Nest Hub - Google Store,,add_to_cart,2
+user_483,1784426828.0,https://www.googlestore.com/product/home,Checkout,,purchase,3
+user_483,1986518986.0,https://www.googlestore.com/product/home,Nest Hub - Google Store,,page_view,4
+user_485,1032982295.0,https://www.googlestore.com/product/pixel,Pixel Phone - Google Store,,view_item,0
+user_485,1056915501.0,https://www.googlestore.com/search?q=phone,Pixel Phone - Google Store,,add_to_cart,1
+user_485,1081957184.0,https://www.googlestore.com/product/nest,Shopping Cart,,view_item,2
+user_485,1201312999.0,https://www.googlestore.com/product/home,Shopping Cart,,page_view,3
+user_485,1249517261.0,https://www.googlestore.com/product/home,Nest Hub - Google Store,,add_to_cart,4
+user_485,1258414430.0,https://www.googlestore.com/search?q=phone,Nest Hub - Google Store,,view_item,5
+user_485,1283175674.0,https://www.googlestore.com/product/home,Shopping Cart,,purchase,6
+user_485,1334373205.0,https://www.googlestore.com/checkout,Pixel Phone - Google Store,,add_to_cart,7
+user_485,1367773901.0,https://www.googlestore.com/cart,Nest Hub - Google Store,,view_item,8
+user_485,1386947280.0,https://www.googlestore.com/checkout,Nest Hub - Google Store,,add_to_cart,9
+user_485,1420067382.0,https://www.googlestore.com/help,Google Home,,add_to_cart,10
+user_485,1433982462.0,https://www.googlestore.com/checkout,Shopping Cart,,add_to_cart,11
+user_485,1448586885.0,https://www.googlestore.com/cart,Pixel Phone - Google Store,,page_view,12
+user_485,1497770466.0,https://www.googlestore.com/search?q=phone,Pixel Phone - Google Store,,add_to_cart,13
+user_485,1539032718.0,https://www.googlestore.com/product/home,Google Home,,page_view,14
+user_485,1576928223.0,https://www.googlestore.com/search?q=phone,Google Home,,purchase,15
+user_485,1588121085.0,https://www.googlestore.com/checkout,Nest Hub - Google Store,,page_view,16
+user_485,1589820173.0,https://www.googlestore.com/product/pixel,Pixel Phone - Google Store,,add_to_cart,17
+user_485,1828645784.0,https://www.googlestore.com/product/pixel,Google Home,,view_item,18
+user_485,1835926869.0,https://www.googlestore.com/cart,Google Home,,page_view,19
+user_485,1844297996.0,https://www.googlestore.com/cart,Nest Hub - Google Store,,add_to_cart,20
+user_485,1894525346.0,https://www.googlestore.com/product/home,Google Home,,add_to_cart,21
+user_485,1922809530.0,https://www.googlestore.com/product/pixel,Nest Hub - Google Store,,add_to_cart,22
+user_485,1949911155.0,https://www.googlestore.com/checkout,Checkout,,purchase,23
+user_49,1013977518.0,https://www.googlestore.com/help,Shopping Cart,,purchase,0
+user_49,1069536336.0,https://www.googlestore.com/search?q=phone,Shopping Cart,,add_to_cart,1
+user_49,1093201252.0,https://www.googlestore.com/search?q=phone,Nest Hub - Google Store,,add_to_cart,2
+user_49,1105399372.0,https://www.googlestore.com/help,Nest Hub - Google Store,,view_item,3
+user_49,1166546566.0,https://www.googlestore.com/cart,Nest Hub - Google Store,,page_view,4
+user_49,1218179835.0,https://www.googlestore.com/help,Shopping Cart,,page_view,5
+user_49,1238398614.0,https://www.googlestore.com/checkout,Nest Hub - Google Store,,page_view,6
+user_49,1245484904.0,https://www.googlestore.com/product/home,Google Home,,view_item,7
+user_49,1287906551.0,https://www.googlestore.com/product/pixel,Google Home,,add_to_cart,8
+user_49,1296238387.0,https://www.googlestore.com/product/nest,Shopping Cart,,view_item,9
+user_49,1367451781.0,https://www.googlestore.com/search?q=phone,Google Home,,page_view,10
+user_49,1379583732.0,https://www.googlestore.com/product/nest,Google Home,,view_item,11
+user_49,1409491944.0,https://www.googlestore.com/product/nest,Google Home,,view_item,12
+user_49,1418289184.0,https://www.googlestore.com/help,Shopping Cart,,add_to_cart,13
+user_49,1449067572.0,https://www.googlestore.com/search?q=phone,Shopping Cart,,purchase,14
+user_49,1478577727.0,https://www.googlestore.com/product/nest,Google Home,,view_item,15
+user_49,1488254424.0,https://www.googlestore.com/search?q=phone,Shopping Cart,,page_view,16
+user_49,1496272871.0,https://www.googlestore.com/cart,Google Home,,view_item,17
+user_49,1520922641.0,https://www.googlestore.com/help,Checkout,,page_view,18
+user_49,1526024665.0,https://www.googlestore.com/help,Nest Hub - Google Store,,view_item,19
+user_49,1529863706.0,https://www.googlestore.com/search?q=phone,Nest Hub - Google Store,,view_item,20
+user_49,1534671224.0,https://www.googlestore.com/checkout,Shopping Cart,,purchase,21
+user_49,1606114055.0,https://www.googlestore.com/checkout,Google Home,,purchase,22
+user_49,1670602960.0,https://www.googlestore.com/product/nest,Shopping Cart,,page_view,23
+user_49,1702331694.0,https://www.googlestore.com/help,Pixel Phone - Google Store,,view_item,24
+user_49,1714545637.0,https://www.googlestore.com/product/pixel,Checkout,,purchase,25
+user_49,1724421049.0,https://www.googlestore.com/product/nest,Google Home,,purchase,26
+user_49,1730017681.0,https://www.googlestore.com/product/home,Pixel Phone - Google Store,,page_view,27
+user_49,1748304052.0,https://www.googlestore.com/search?q=phone,Checkout,,purchase,28
+user_49,1759368372.0,https://www.googlestore.com/checkout,Nest Hub - Google Store,,view_item,29
+user_49,1808853274.0,https://www.googlestore.com/checkout,Shopping Cart,,purchase,30
+user_49,1811921893.0,https://www.googlestore.com/product/home,Pixel Phone - Google Store,,page_view,31
+user_49,1821306397.0,https://www.googlestore.com/checkout,Nest Hub - Google Store,,purchase,32
+user_49,1837556511.0,https://www.googlestore.com/product/nest,Nest Hub - Google Store,,add_to_cart,33
+user_49,1849766812.0,https://www.googlestore.com/cart,Checkout,,view_item,34
+user_49,1973941383.0,https://www.googlestore.com/product/nest,Pixel Phone - Google Store,,view_item,35
+user_54,1069783782.0,https://www.googlestore.com/search?q=phone,Pixel Phone - Google Store,,purchase,0
+user_54,1138076308.0,https://www.googlestore.com/product/nest,Checkout,,purchase,1
+user_54,1155344542.0,https://www.googlestore.com/product/home,Shopping Cart,,page_view,2
+user_54,1171469058.0,https://www.googlestore.com/cart,Google Home,,purchase,3
+user_54,1231828398.0,https://www.googlestore.com/cart,Pixel Phone - Google Store,,purchase,4
+user_54,1246257221.0,https://www.googlestore.com/checkout,Nest Hub - Google Store,,purchase,5
+user_54,1249998469.0,https://www.googlestore.com/search?q=phone,Pixel Phone - Google Store,,add_to_cart,6
+user_54,1253180959.0,https://www.googlestore.com/cart,Shopping Cart,,add_to_cart,7
+user_54,1302272391.0,https://www.googlestore.com/search?q=phone,Pixel Phone - Google Store,,add_to_cart,8
+user_54,1339332033.0,https://www.googlestore.com/product/nest,Nest Hub - Google Store,,view_item,9
+user_54,1357225076.0,https://www.googlestore.com/cart,Google Home,,page_view,10
+user_54,1383929577.0,https://www.googlestore.com/checkout,Shopping Cart,,page_view,11
+user_54,1464550516.0,https://www.googlestore.com/product/nest,Checkout,,purchase,12
+user_54,1480064244.0,https://www.googlestore.com/product/nest,Shopping Cart,,view_item,13
+user_54,1558807586.0,https://www.googlestore.com/help,Shopping Cart,,page_view,14
+user_54,1600198386.0,https://www.googlestore.com/product/home,Checkout,,purchase,15
+user_54,1607156886.0,https://www.googlestore.com/product/nest,Checkout,,add_to_cart,16
+user_54,1642475499.0,https://www.googlestore.com/product/home,Pixel Phone - Google Store,,purchase,17
+user_54,1651434067.0,https://www.googlestore.com/product/nest,Shopping Cart,,purchase,18
+user_54,1730397663.0,https://www.googlestore.com/product/pixel,Nest Hub - Google Store,,view_item,19
+user_54,1832322005.0,https://www.googlestore.com/product/nest,Nest Hub - Google Store,,view_item,20
+user_54,1866407340.0,https://www.googlestore.com/product/pixel,Checkout,,page_view,21
+user_54,1869411247.0,https://www.googlestore.com/product/home,Shopping Cart,,page_view,22
+user_54,1930699781.0,https://www.googlestore.com/help,Nest Hub - Google Store,,view_item,23
+user_56,1007802856.0,https://www.googlestore.com/checkout,Shopping Cart,,add_to_cart,0
+user_56,1035482385.0,https://www.googlestore.com/product/nest,Nest Hub - Google Store,,add_to_cart,1
+user_56,1111742869.0,https://www.googlestore.com/help,Pixel Phone - Google Store,,page_view,2
+user_56,1112789741.0,https://www.googlestore.com/search?q=phone,Google Home,,page_view,3
+user_56,1113014503.0,https://www.googlestore.com/checkout,Shopping Cart,,page_view,4
+user_56,1126451446.0,https://www.googlestore.com/checkout,Checkout,,view_item,5
+user_56,1129595541.0,https://www.googlestore.com/help,Nest Hub - Google Store,,page_view,6
+user_56,1183722630.0,https://www.googlestore.com/product/pixel,Pixel Phone - Google Store,,view_item,7
+user_56,1195000848.0,https://www.googlestore.com/cart,Shopping Cart,,view_item,8
+user_56,1197450758.0,https://www.googlestore.com/product/nest,Nest Hub - Google Store,,view_item,9
+user_56,1204099918.0,https://www.googlestore.com/product/home,Checkout,,purchase,10
+user_56,1208433469.0,https://www.googlestore.com/product/home,Pixel Phone - Google Store,,page_view,11
+user_56,1208630638.0,https://www.googlestore.com/search?q=phone,Google Home,,page_view,12
+user_56,1248002219.0,https://www.googlestore.com/product/pixel,Shopping Cart,,view_item,13
+user_56,1288549916.0,https://www.googlestore.com/checkout,Google Home,,purchase,14
+user_56,1291819875.0,https://www.googlestore.com/product/home,Nest Hub - Google Store,,view_item,15
+user_56,1303116252.0,https://www.googlestore.com/help,Shopping Cart,,view_item,16
+user_56,1338518747.0,https://www.googlestore.com/checkout,Shopping Cart,,page_view,17
+user_56,1344615971.0,https://www.googlestore.com/cart,Pixel Phone - Google Store,,page_view,18
+user_56,1347211605.0,https://www.googlestore.com/product/pixel,Checkout,,view_item,19
+user_56,1348384470.0,https://www.googlestore.com/search?q=phone,Google Home,,purchase,20
+user_56,1351973381.0,https://www.googlestore.com/help,Pixel Phone - Google Store,,view_item,21
+user_56,1403169767.0,https://www.googlestore.com/product/nest,Nest Hub - Google Store,,purchase,22
+user_56,1403786457.0,https://www.googlestore.com/search?q=phone,Checkout,,add_to_cart,23
+user_56,1443909284.0,https://www.googlestore.com/cart,Google Home,,page_view,24
+user_56,1444313609.0,https://www.googlestore.com/search?q=phone,Pixel Phone - Google Store,,add_to_cart,25
+user_56,1447469523.0,https://www.googlestore.com/checkout,Pixel Phone - Google Store,,purchase,26
+user_56,1459204541.0,https://www.googlestore.com/product/pixel,Google Home,,view_item,27
+user_56,1473716071.0,https://www.googlestore.com/product/pixel,Checkout,,view_item,28
+user_56,1477675674.0,https://www.googlestore.com/product/home,Shopping Cart,,add_to_cart,29
+user_56,1505694169.0,https://www.googlestore.com/product/nest,Nest Hub - Google Store,,view_item,30
+user_56,1508921516.0,https://www.googlestore.com/help,Checkout,,add_to_cart,31
+user_56,1609761723.0,https://www.googlestore.com/product/home,Nest Hub - Google Store,,add_to_cart,32
+user_56,1614734481.0,https://www.googlestore.com/checkout,Google Home,,page_view,33
+user_56,1618935380.0,https://www.googlestore.com/product/pixel,Pixel Phone - Google Store,,page_view,34
+user_56,1629452828.0,https://www.googlestore.com/product/pixel,Checkout,,purchase,35
+user_56,1696254279.0,https://www.googlestore.com/checkout,Shopping Cart,,page_view,36
+user_56,1726599899.0,https://www.googlestore.com/product/home,Pixel Phone - Google Store,,view_item,37
+user_56,1741087125.0,https://www.googlestore.com/product/pixel,Google Home,,add_to_cart,38
+user_56,1742404068.0,https://www.googlestore.com/checkout,Checkout,,purchase,39
+user_56,1792737794.0,https://www.googlestore.com/help,Nest Hub - Google Store,,page_view,40
+user_56,1799661205.0,https://www.googlestore.com/checkout,Pixel Phone - Google Store,,view_item,41
+user_56,1800288160.0,https://www.googlestore.com/product/home,Shopping Cart,,purchase,42
+user_56,1830988115.0,https://www.googlestore.com/search?q=phone,Nest Hub - Google Store,,page_view,43
+user_56,1899167689.0,https://www.googlestore.com/checkout,Shopping Cart,,view_item,44
+user_56,1988188127.0,https://www.googlestore.com/help,Nest Hub - Google Store,,add_to_cart,45
+user_56,1990637351.0,https://www.googlestore.com/product/pixel,Shopping Cart,,purchase,46
+user_57,1017498447.0,https://www.googlestore.com/help,Nest Hub - Google Store,,add_to_cart,0
+user_57,1024817878.0,https://www.googlestore.com/cart,Pixel Phone - Google Store,,page_view,1
+user_57,1059198791.0,https://www.googlestore.com/product/home,Checkout,,add_to_cart,2
+user_57,1105644857.0,https://www.googlestore.com/checkout,Pixel Phone - Google Store,,page_view,3
+user_57,1275538693.0,https://www.googlestore.com/product/pixel,Pixel Phone - Google Store,,add_to_cart,4
+user_57,1391651969.0,https://www.googlestore.com/search?q=phone,Pixel Phone - Google Store,,page_view,5
+user_57,1413351765.0,https://www.googlestore.com/checkout,Pixel Phone - Google Store,,page_view,6
+user_57,1481359007.0,https://www.googlestore.com/cart,Google Home,,page_view,7
+user_57,1567128526.0,https://www.googlestore.com/product/pixel,Checkout,,view_item,8
+user_57,1632971789.0,https://www.googlestore.com/search?q=phone,Nest Hub - Google Store,,purchase,9
+user_57,1701128761.0,https://www.googlestore.com/product/nest,Nest Hub - Google Store,,purchase,10
+user_57,1703186089.0,https://www.googlestore.com/product/pixel,Google Home,,add_to_cart,11
+user_57,1764284734.0,https://www.googlestore.com/help,Checkout,,add_to_cart,12
+user_57,1770329629.0,https://www.googlestore.com/cart,Nest Hub - Google Store,,add_to_cart,13
+user_57,1814024551.0,https://www.googlestore.com/product/pixel,Shopping Cart,,view_item,14
+user_57,1847796090.0,https://www.googlestore.com/search?q=phone,Checkout,,add_to_cart,15
+user_57,1883643803.0,https://www.googlestore.com/product/home,Pixel Phone - Google Store,,purchase,16
+user_57,1883802927.0,https://www.googlestore.com/checkout,Pixel Phone - Google Store,,view_item,17
+user_57,1899525149.0,https://www.googlestore.com/cart,Pixel Phone - Google Store,,add_to_cart,18
+user_57,1908833121.0,https://www.googlestore.com/product/pixel,Checkout,,add_to_cart,19
+user_57,1933964464.0,https://www.googlestore.com/help,Pixel Phone - Google Store,,page_view,20
+user_66,1033432127.0,https://www.googlestore.com/product/pixel,Shopping Cart,,view_item,0
+user_66,1044526724.0,https://www.googlestore.com/search?q=phone,Google Home,,add_to_cart,1
+user_66,1070555924.0,https://www.googlestore.com/cart,Shopping Cart,,add_to_cart,2
+user_66,1076738809.0,https://www.googlestore.com/product/home,Shopping Cart,,purchase,3
+user_66,1077837804.0,https://www.googlestore.com/product/home,Pixel Phone - Google Store,,add_to_cart,4
+user_66,1081112378.0,https://www.googlestore.com/product/nest,Nest Hub - Google Store,,page_view,5
+user_66,1087958065.0,https://www.googlestore.com/product/home,Pixel Phone - Google Store,,view_item,6
+user_66,1091256219.0,https://www.googlestore.com/product/nest,Shopping Cart,,purchase,7
+user_66,1103673433.0,https://www.googlestore.com/cart,Checkout,,page_view,8
+user_66,1122625839.0,https://www.googlestore.com/product/nest,Checkout,,add_to_cart,9
+user_66,1142408328.0,https://www.googlestore.com/product/pixel,Shopping Cart,,add_to_cart,10
+user_66,1142809677.0,https://www.googlestore.com/product/nest,Shopping Cart,,view_item,11
+user_66,1169094743.0,https://www.googlestore.com/product/home,Shopping Cart,,view_item,12
+user_66,1173090518.0,https://www.googlestore.com/checkout,Nest Hub - Google Store,,page_view,13
+user_66,1183694193.0,https://www.googlestore.com/checkout,Nest Hub - Google Store,,view_item,14
+user_66,1199726150.0,https://www.googlestore.com/product/home,Checkout,,page_view,15
+user_66,1243819210.0,https://www.googlestore.com/cart,Checkout,,view_item,16
+user_66,1266136548.0,https://www.googlestore.com/product/nest,Google Home,,add_to_cart,17
+user_66,1284497942.0,https://www.googlestore.com/product/pixel,Nest Hub - Google Store,,add_to_cart,18
+user_66,1311899200.0,https://www.googlestore.com/product/pixel,Shopping Cart,,page_view,19
+user_66,1375992635.0,https://www.googlestore.com/cart,Nest Hub - Google Store,,add_to_cart,20
+user_66,1378110242.0,https://www.googlestore.com/product/home,Checkout,,page_view,21
+user_66,1380143899.0,https://www.googlestore.com/cart,Checkout,,add_to_cart,22
+user_66,1403425649.0,https://www.googlestore.com/product/nest,Shopping Cart,,page_view,23
+user_66,1426146972.0,https://www.googlestore.com/product/pixel,Nest Hub - Google Store,,add_to_cart,24
+user_66,1433424215.0,https://www.googlestore.com/checkout,Shopping Cart,,page_view,25
+user_66,1434917283.0,https://www.googlestore.com/product/pixel,Checkout,,purchase,26
+user_66,1444827151.0,https://www.googlestore.com/product/nest,Shopping Cart,,page_view,27
+user_66,1453393325.0,https://www.googlestore.com/help,Google Home,,page_view,28
+user_66,1463542531.0,https://www.googlestore.com/checkout,Google Home,,add_to_cart,29
+user_66,1502335381.0,https://www.googlestore.com/cart,Google Home,,page_view,30
+user_66,1512698702.0,https://www.googlestore.com/product/nest,Shopping Cart,,page_view,31
+user_66,1517542984.0,https://www.googlestore.com/product/home,Checkout,,view_item,32
+user_66,1528240096.0,https://www.googlestore.com/product/pixel,Checkout,,add_to_cart,33
+user_66,1589821523.0,https://www.googlestore.com/help,Google Home,,page_view,34
+user_66,1626261620.0,https://www.googlestore.com/cart,Checkout,,purchase,35
+user_66,1673973104.0,https://www.googlestore.com/checkout,Shopping Cart,,view_item,36
+user_66,1676784619.0,https://www.googlestore.com/checkout,Checkout,,add_to_cart,37
+user_66,1679562086.0,https://www.googlestore.com/cart,Checkout,,view_item,38
+user_66,1698046700.0,https://www.googlestore.com/product/pixel,Shopping Cart,,purchase,39
+user_66,1704788834.0,https://www.googlestore.com/help,Checkout,,view_item,40
+user_66,1720917400.0,https://www.googlestore.com/product/nest,Google Home,,page_view,41
+user_66,1724376525.0,https://www.googlestore.com/product/pixel,Google Home,,purchase,42
+user_66,1803273618.0,https://www.googlestore.com/help,Pixel Phone - Google Store,,page_view,43
+user_66,1879289996.0,https://www.googlestore.com/cart,Shopping Cart,,view_item,44
+user_66,1893096751.0,https://www.googlestore.com/product/pixel,Checkout,,view_item,45
+user_66,1910960532.0,https://www.googlestore.com/product/nest,Shopping Cart,,view_item,46
+user_66,1944697725.0,https://www.googlestore.com/search?q=phone,Pixel Phone - Google Store,,add_to_cart,47
+user_66,1962800029.0,https://www.googlestore.com/product/pixel,Checkout,,add_to_cart,48
+user_72,1018691677.0,https://www.googlestore.com/search?q=phone,Shopping Cart,,add_to_cart,0
+user_72,1019331802.0,https://www.googlestore.com/product/pixel,Nest Hub - Google Store,,view_item,1
+user_72,1134571764.0,https://www.googlestore.com/cart,Nest Hub - Google Store,,page_view,2
+user_72,1140894298.0,https://www.googlestore.com/cart,Checkout,,page_view,3
+user_72,1142795904.0,https://www.googlestore.com/help,Nest Hub - Google Store,,page_view,4
+user_72,1143733020.0,https://www.googlestore.com/search?q=phone,Checkout,,view_item,5
+user_72,1195645164.0,https://www.googlestore.com/checkout,Google Home,,view_item,6
+user_72,1231981226.0,https://www.googlestore.com/search?q=phone,Shopping Cart,,add_to_cart,7
+user_72,1269063141.0,https://www.googlestore.com/cart,Pixel Phone - Google Store,,view_item,8
+user_72,1337793525.0,https://www.googlestore.com/product/home,Google Home,,view_item,9
+user_72,1343110089.0,https://www.googlestore.com/search?q=phone,Shopping Cart,,page_view,10
+user_72,1387774488.0,https://www.googlestore.com/cart,Shopping Cart,,purchase,11
+user_72,1387863640.0,https://www.googlestore.com/search?q=phone,Shopping Cart,,purchase,12
+user_72,1390194391.0,https://www.googlestore.com/cart,Shopping Cart,,page_view,13
+user_72,1392546240.0,https://www.googlestore.com/product/pixel,Shopping Cart,,page_view,14
+user_72,1461421885.0,https://www.googlestore.com/product/pixel,Google Home,,view_item,15
+user_72,1468126993.0,https://www.googlestore.com/checkout,Checkout,,view_item,16
+user_72,1468523276.0,https://www.googlestore.com/product/nest,Shopping Cart,,view_item,17
+user_72,1484568594.0,https://www.googlestore.com/help,Shopping Cart,,add_to_cart,18
+user_72,1491397490.0,https://www.googlestore.com/checkout,Shopping Cart,,view_item,19
+user_72,1565577666.0,https://www.googlestore.com/product/pixel,Pixel Phone - Google Store,,view_item,20
+user_72,1609923751.0,https://www.googlestore.com/checkout,Shopping Cart,,page_view,21
+user_72,1614514763.0,https://www.googlestore.com/checkout,Checkout,,add_to_cart,22
+user_72,1619753083.0,https://www.googlestore.com/product/pixel,Google Home,,add_to_cart,23
+user_72,1624158149.0,https://www.googlestore.com/product/home,Pixel Phone - Google Store,,add_to_cart,24
+user_72,1628681961.0,https://www.googlestore.com/product/nest,Pixel Phone - Google Store,,view_item,25
+user_72,1670299218.0,https://www.googlestore.com/product/pixel,Checkout,,view_item,26
+user_72,1692099725.0,https://www.googlestore.com/checkout,Nest Hub - Google Store,,view_item,27
+user_72,1721672809.0,https://www.googlestore.com/product/nest,Pixel Phone - Google Store,,add_to_cart,28
+user_72,1724129352.0,https://www.googlestore.com/product/nest,Shopping Cart,,view_item,29
+user_72,1738728213.0,https://www.googlestore.com/product/home,Shopping Cart,,add_to_cart,30
+user_72,1772659401.0,https://www.googlestore.com/cart,Checkout,,add_to_cart,31
+user_72,1781385401.0,https://www.googlestore.com/checkout,Pixel Phone - Google Store,,page_view,32
+user_72,1810937097.0,https://www.googlestore.com/product/home,Pixel Phone - Google Store,,purchase,33
+user_72,1819724866.0,https://www.googlestore.com/checkout,Shopping Cart,,view_item,34
+user_72,1841484911.0,https://www.googlestore.com/checkout,Checkout,,add_to_cart,35
+user_72,1841955530.0,https://www.googlestore.com/checkout,Nest Hub - Google Store,,page_view,36
+user_72,1852594231.0,https://www.googlestore.com/product/nest,Checkout,,purchase,37
+user_72,1869085238.0,https://www.googlestore.com/search?q=phone,Nest Hub - Google Store,,purchase,38
+user_72,1963794768.0,https://www.googlestore.com/product/pixel,Shopping Cart,,page_view,39
+user_8,1022200942.0,https://www.googlestore.com/product/pixel,Google Home,,purchase,0
+user_8,1093407521.0,https://www.googlestore.com/product/pixel,Nest Hub - Google Store,,page_view,1
+user_8,1093849671.0,https://www.googlestore.com/cart,Shopping Cart,,view_item,2
+user_8,1136996862.0,https://www.googlestore.com/help,Pixel Phone - Google Store,,page_view,3
+user_8,1142156159.0,https://www.googlestore.com/product/nest,Nest Hub - Google Store,,page_view,4
+user_8,1154325293.0,https://www.googlestore.com/product/nest,Google Home,,page_view,5
+user_8,1194410788.0,https://www.googlestore.com/help,Nest Hub - Google Store,,purchase,6
+user_8,1202330040.0,https://www.googlestore.com/search?q=phone,Google Home,,purchase,7
+user_8,1263202420.0,https://www.googlestore.com/help,Google Home,,purchase,8
+user_8,1263423668.0,https://www.googlestore.com/cart,Google Home,,add_to_cart,9
+user_8,1315093440.0,https://www.googlestore.com/checkout,Pixel Phone - Google Store,,view_item,10
+user_8,1317995963.0,https://www.googlestore.com/search?q=phone,Pixel Phone - Google Store,,purchase,11
+user_8,1335355684.0,https://www.googlestore.com/product/pixel,Nest Hub - Google Store,,view_item,12
+user_8,1405604512.0,https://www.googlestore.com/search?q=phone,Pixel Phone - Google Store,,view_item,13
+user_8,1431379764.0,https://www.googlestore.com/product/home,Shopping Cart,,add_to_cart,14
+user_8,1567070914.0,https://www.googlestore.com/product/home,Shopping Cart,,view_item,15
+user_8,1593631139.0,https://www.googlestore.com/product/nest,Shopping Cart,,purchase,16
+user_8,1610665277.0,https://www.googlestore.com/search?q=phone,Shopping Cart,,page_view,17
+user_8,1612233911.0,https://www.googlestore.com/search?q=phone,Shopping Cart,,page_view,18
+user_8,1739063509.0,https://www.googlestore.com/help,Shopping Cart,,add_to_cart,19
+user_8,1788730842.0,https://www.googlestore.com/product/nest,Google Home,,add_to_cart,20
+user_8,1887498301.0,https://www.googlestore.com/help,Checkout,,page_view,21
+user_8,1888172564.0,https://www.googlestore.com/help,Shopping Cart,,purchase,22
+user_8,1975422349.0,https://www.googlestore.com/product/pixel,Google Home,,view_item,23
+user_81,1105655371.0,https://www.googlestore.com/help,Shopping Cart,,purchase,0
+user_81,1128215461.0,https://www.googlestore.com/cart,Pixel Phone - Google Store,,purchase,1
+user_81,1172748808.0,https://www.googlestore.com/product/nest,Checkout,,add_to_cart,2
+user_81,1222637412.0,https://www.googlestore.com/product/home,Google Home,,page_view,3
+user_81,1324090030.0,https://www.googlestore.com/help,Shopping Cart,,add_to_cart,4
+user_81,1374638637.0,https://www.googlestore.com/checkout,Checkout,,purchase,5
+user_81,1439008064.0,https://www.googlestore.com/cart,Pixel Phone - Google Store,,purchase,6
+user_81,1467760462.0,https://www.googlestore.com/product/nest,Google Home,,page_view,7
+user_81,1504475535.0,https://www.googlestore.com/product/home,Google Home,,add_to_cart,8
+user_81,1508795590.0,https://www.googlestore.com/product/home,Shopping Cart,,purchase,9
+user_81,1580918844.0,https://www.googlestore.com/search?q=phone,Pixel Phone - Google Store,,purchase,10
+user_81,1633258229.0,https://www.googlestore.com/checkout,Nest Hub - Google Store,,page_view,11
+user_81,1651120513.0,https://www.googlestore.com/product/home,Checkout,,add_to_cart,12
+user_81,1741773513.0,https://www.googlestore.com/cart,Checkout,,add_to_cart,13
+user_81,1768350210.0,https://www.googlestore.com/product/home,Nest Hub - Google Store,,page_view,14
+user_81,1769193921.0,https://www.googlestore.com/search?q=phone,Nest Hub - Google Store,,add_to_cart,15
+user_81,1788672681.0,https://www.googlestore.com/cart,Checkout,,purchase,16
+user_81,1797550784.0,https://www.googlestore.com/checkout,Checkout,,page_view,17
+user_81,1996691969.0,https://www.googlestore.com/checkout,Nest Hub - Google Store,,purchase,18
+user_87,1033884144.0,https://www.googlestore.com/help,Nest Hub - Google Store,,add_to_cart,0
+user_87,1051861567.0,https://www.googlestore.com/cart,Checkout,,purchase,1
+user_87,1161519263.0,https://www.googlestore.com/search?q=phone,Shopping Cart,,view_item,2
+user_87,1186219897.0,https://www.googlestore.com/product/home,Pixel Phone - Google Store,,page_view,3
+user_87,1234836955.0,https://www.googlestore.com/product/nest,Pixel Phone - Google Store,,page_view,4
+user_87,1251916572.0,https://www.googlestore.com/cart,Nest Hub - Google Store,,add_to_cart,5
+user_87,1358807242.0,https://www.googlestore.com/search?q=phone,Pixel Phone - Google Store,,view_item,6
+user_87,1413765594.0,https://www.googlestore.com/product/nest,Pixel Phone - Google Store,,page_view,7
+user_87,1419842689.0,https://www.googlestore.com/checkout,Google Home,,view_item,8
+user_87,1951992573.0,https://www.googlestore.com/product/nest,Checkout,,add_to_cart,9
+user_9,1130647075.0,https://www.googlestore.com/help,Checkout,,view_item,0
+user_9,1285816771.0,https://www.googlestore.com/search?q=phone,Shopping Cart,,purchase,1
+user_9,1558129448.0,https://www.googlestore.com/cart,Checkout,,add_to_cart,2
+user_9,1597832317.0,https://www.googlestore.com/search?q=phone,Checkout,,purchase,3
+user_9,1635871162.0,https://www.googlestore.com/checkout,Google Home,,purchase,4
+user_9,1635878496.0,https://www.googlestore.com/help,Shopping Cart,,add_to_cart,5
+user_9,1725362255.0,https://www.googlestore.com/search?q=phone,Google Home,,add_to_cart,6
+user_9,1827429239.0,https://www.googlestore.com/product/home,Nest Hub - Google Store,,purchase,7
+user_9,1862538571.0,https://www.googlestore.com/checkout,Pixel Phone - Google Store,,add_to_cart,8
+user_95,1059855487.0,https://www.googlestore.com/help,Checkout,,view_item,0
+user_95,1132278757.0,https://www.googlestore.com/product/nest,Checkout,,purchase,1
+user_95,1132632952.0,https://www.googlestore.com/cart,Google Home,,view_item,2
+user_95,1185583031.0,https://www.googlestore.com/search?q=phone,Google Home,,view_item,3
+user_95,1360640295.0,https://www.googlestore.com/product/nest,Shopping Cart,,page_view,4
+user_95,1439723647.0,https://www.googlestore.com/product/pixel,Nest Hub - Google Store,,purchase,5
+user_95,1456986237.0,https://www.googlestore.com/checkout,Nest Hub - Google Store,,page_view,6
+user_95,1614228264.0,https://www.googlestore.com/product/pixel,Pixel Phone - Google Store,,add_to_cart,7
+user_95,1653409359.0,https://www.googlestore.com/help,Pixel Phone - Google Store,,page_view,8
+user_95,1665345385.0,https://www.googlestore.com/product/nest,Pixel Phone - Google Store,,page_view,9
+user_95,1794987766.0,https://www.googlestore.com/product/pixel,Pixel Phone - Google Store,,purchase,10
+user_95,1855584241.0,https://www.googlestore.com/product/pixel,Pixel Phone - Google Store,,view_item,11
+user_95,1934839858.0,https://www.googlestore.com/help,Checkout,,add_to_cart,12
+user_95,1953461500.0,https://www.googlestore.com/cart,Google Home,,view_item,13
+user_95,1961861601.0,https://www.googlestore.com/cart,Pixel Phone - Google Store,,view_item,14
+user_95,1967151152.0,https://www.googlestore.com/search?q=phone,Pixel Phone - Google Store,,add_to_cart,15
+user_95,1978740457.0,https://www.googlestore.com/product/home,Pixel Phone - Google Store,,purchase,16
