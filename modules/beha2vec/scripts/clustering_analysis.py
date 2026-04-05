@@ -5,13 +5,19 @@ import random
 import pandas as pd
 from sklearn.cluster import KMeans
 from dotenv import load_dotenv
-from openai import OpenAI, RateLimitError, OpenAIError
 
 # Load environment variables from config.env
 CONFIG_PATH = os.path.join(os.path.dirname(__file__), '..', 'config.env')
 load_dotenv(CONFIG_PATH)
 
 logger = logging.getLogger(__name__)
+
+# Try to import Gemini API (optional, only for advanced features)
+try:
+    import google.generativeai as genai
+    HAS_GEMINI = True
+except ImportError:
+    HAS_GEMINI = False
 
 class ClusterAnalyzer:
     """
@@ -23,18 +29,21 @@ class ClusterAnalyzer:
         self.kmeans = KMeans(n_clusters=n_clusters, random_state=42, n_init=10)
         self.max_retries = max_retries
 
-        # Load the Gemini API key from the environment
+        # Load the Gemini API key from the environment (optional)
         self.api_key = os.getenv("GEMINI_API_KEY")
-        if not self.api_key:
-            logger.warning("GEMINI_API_KEY is not set in config.env. Cluster descriptions will not work.")
-
-        # Initialize OpenAI client only if API key is available
         self.client = None
-        if self.api_key:
+        
+        if self.api_key and HAS_GEMINI:
             try:
-                self.client = OpenAI(api_key=self.api_key)
+                genai.configure(api_key=self.api_key)
+                self.client = genai.GenerativeModel('gemini-pro')
+                logger.info("✓ Gemini API configured for cluster descriptions")
             except Exception as e:
-                logger.warning(f"Failed to initialize OpenAI client: {e}. Clustering will work without API descriptions.")
+                logger.warning(f"Failed to configure Gemini API: {e}. Clustering will work without descriptions.")
+        elif self.api_key and not HAS_GEMINI:
+            logger.warning("GEMINI_API_KEY set but google-generativeai not installed. Install with: pip install google-generativeai")
+        else:
+            logger.info("GEMINI_API_KEY not set. Basic clustering works fine, but AI-powered descriptions unavailable.")
 
     def fit_and_predict(self, embeddings_file="user_combined_embeddings.csv", output_file="clustered_users.csv"):
         df = pd.read_csv(embeddings_file, header=None, index_col=0)
@@ -164,18 +173,17 @@ class ClusterAnalyzer:
 
     def perform_interactive_qna(self, sample_file, quantitative_file, overall_file):
         """
-        Interactive Q&A session using GPT-4, incorporating sample data and analysis.
+        Interactive Q&A session using Gemini API, incorporating sample data and analysis.
         """
         if not self.client:
-            logger.warning("OpenAI client is not configured. Q&A session cannot proceed.")
+            logger.warning("Gemini API is not configured. Q&A session cannot proceed.")
+            print("Q&A feature requires GEMINI_API_KEY to be set. See README for setup instructions.")
             return
 
         sample_data = pd.read_csv(sample_file)
         quantitative_data = pd.read_csv(quantitative_file)
         with open(overall_file, "r", encoding="utf-8") as f:
             overall_summary = f.read()
-
-        conversation_context = []
 
         print("\nInteractive Q&A Session. Type 'exit' to end the session.")
         while True:
@@ -192,20 +200,9 @@ class ClusterAnalyzer:
                 f"Answer the user's question:\n{user_question}"
             )
 
-            conversation_context.append({"role": "user", "content": user_question})
-
             try:
-                response = self.client.chat.completions.create(
-                    model="gpt-4o",
-                    messages=[
-                        {"role": "system", "content": "You are a behavioral analysis expert."},
-                        *conversation_context,
-                        {"role": "user", "content": prompt},
-                    ]
-                )
-                reply = response.choices[0].message.content
-                print(f"Answer: {reply}")
-                conversation_context.append({"role": "assistant", "content": reply})
+                response = self.client.generate_content(prompt)
+                print(f"Answer: {response.text}\n")
             except Exception as e:
                 logger.error(f"Error during Q&A: {e}")
                 print("Could not process your question. Please try again.")
@@ -216,24 +213,24 @@ class ClusterAnalyzer:
         return "\n".join(formatted_records)
 
     def _call_gpt4(self, prompt):
+        """Call Gemini API to generate description. Returns fallback if API unavailable."""
+        if not self.client:
+            logger.warning("Gemini API not configured. Returning basic summary instead.")
+            return "API not configured. Unable to generate detailed description. Please set GEMINI_API_KEY to enable this feature."
+        
         for attempt in range(self.max_retries):
             try:
-                response = self.client.chat.completions.create(
-                    model="gpt-4o",
-                    messages=[
-                        {"role": "system", "content": "You are a behavioral analysis expert."},
-                        {"role": "user", "content": prompt}
-                    ]
+                response = self.client.generate_content(
+                    f"You are a behavioral analysis expert. {prompt}",
+                    generation_config=genai.types.GenerationConfig(
+                        max_output_tokens=500,
+                        temperature=0.7,
+                    )
                 )
-                return response.choices[0].message.content
-            except RateLimitError as e:
-                logger.warning(f"Rate limit exceeded (attempt {attempt + 1}/{self.max_retries}): {e}")
-                time.sleep(10)
-            except OpenAIError as e:
-                logger.error(f"OpenAI API error (attempt {attempt + 1}/{self.max_retries}): {e}")
-                time.sleep(2)
+                return response.text
             except Exception as e:
-                logger.error(f"Unexpected error during GPT-4 call (attempt {attempt + 1}/{self.max_retries}): {e}")
-                time.sleep(2)
+                logger.warning(f"Gemini API error (attempt {attempt + 1}/{self.max_retries}): {e}")
+                if attempt < self.max_retries - 1:
+                    time.sleep(2)
 
-        return "Failed to retrieve GPT-4 description after multiple retries."
+        return "Failed to generate description after multiple retries. Please check your API key."

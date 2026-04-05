@@ -4,16 +4,17 @@ A unified ML pipeline for real-time user behavior prediction and personalized nu
 
 ## � Recent Updates (April 5, 2026)
 
-### ✅ Module 3 (ELCRec Clustering) - Fixed & Hardened
-- **Fixed**: ClusterAnalyzer OpenAI client now truly optional (GEMINI_API_KEY not required)
-- **Fixed**: KMeans compatibility with scikit-learn >= 1.0 (added `n_init=10` parameter)
-- **Improved**: Graceful error handling with 4-tier fallback system:
-  1. ClusterAnalyzer (semantic clustering with descriptions)
-  2. KMeans (statistical clustering, fastest)
-  3. Embedding norm-based assignment (deterministic)
-  4. Random cluster assignment (guaranteed fallback)
-- **Result**: Module 3 never fails completely - always returns valid cluster assignments
-- **Testing**: All clustering tests passing, verified with real embeddings
+### ✅ Module 3 (ELCRec Clustering) - Fixed & Working  
+We fixed some issues with the clustering module to make it more robust:
+
+- **No API key required**: The clustering works fine without GEMINI_API_KEY. It does basic K-Means clustering right out of the box.
+- **API key is optional**: If you want fancy AI-generated descriptions of what each cluster represents, you can add GEMINI_API_KEY. But it's not needed for the core clustering to work.
+- **Better error handling**: If something goes wrong, it falls back gracefully instead of crashing. We've got 4 backup plans:
+  1. Use the Gemini API descriptions (if key is set)
+  2. Use plain K-Means clustering (always works)
+  3. Use embedding magnitude as a simple fallback
+  4. Random assignment as absolute last resort
+- **Fixed the wrong library reference**: We were incorrectly referencing OpenAI's API. Now it properly uses Google's Gemini API when available.
 
 ---
 
@@ -121,11 +122,9 @@ Processed splits available in `data/google_merch_store/processed/`:
 Create a `.env` file (copy from `.env.example`):
 
 ```bash
-# Required: Google Gemini API Key
-GEMINI_API_KEY=your-api-key-here
-
-# Optional: Backup LLM provider
-# ANTHROPIC_API_KEY=your-anthropic-key
+# Optional: Google Gemini API Key (for AI cluster descriptions)
+# If not set, clustering still works - just without descriptions
+GEMINI_API_KEY=your-gemini-api-key-here
 
 # Logging
 LOG_LEVEL=INFO
@@ -133,11 +132,15 @@ DEBUG=false
 ENVIRONMENT=production
 ```
 
-**Get Gemini API Key:**
-1. Visit: https://makersuite.google.com/app/apikey
-2. Click "Create API Key"
-3. Copy the key to your `.env` file
-4. ⚠️ **NEVER commit `.env` to git** - only `.env.example` should be version controlled
+**About GEMINI_API_KEY:**
+- **Not required** for basic clustering to work
+- **Optional** if you want AI-generated descriptions of behavior clusters  
+- Get a free key here: https://makersuite.google.com/app/apikey
+- The system gracefully works without it - you just get cluster numbers instead of descriptions
+
+**About the API Keys:**
+- ⚠️ **NEVER commit `.env` to git** - only `.env.example` should be version controlled
+- Keep sensitive keys private - they shouldn't be in code or version control
 
 ## 📁 Project Structure
 
@@ -215,15 +218,29 @@ When you start the server, watch the logs to see which modules are **ACTIVE** vs
   python train_150epochs.py
   ```
 
-### Module 3: ELCRec Clustering ✅ ACTIVE (HARDENED)
-- **Status**: Fully working with graceful fallback
-- **Features**: 
-  - K-Means clustering on behavioral embeddings (10 clusters)
-  - Graceful degradation if dependencies missing
-  - 4-tier fallback system ensures cluster assignments always available
-- **Dependencies**: scikit-learn >= 1.0 (auto-handled with fallbacks)
-- **API Key**: GEMINI_API_KEY optional (clustering works without it)
-- **Note**: No additional setup required, works out-of-the-box
+### Module 3: ELCRec Clustering ✅ ACTIVE (No Setup Needed)
+The clustering module groups users based on their behavior patterns. Here's what you need to know:
+
+- **Basic clustering**: Works without any API keys. We use K-Means, a standard machine learning algorithm.
+- **Optional AI descriptions**: If you want the system to write human-readable descriptions of each cluster, set GEMINI_API_KEY. Without it, you still get the clusters - just no descriptions.
+- **Why Gemini instead of OpenAI?**: We're using Google's Gemini API because it's more cost-effective for this use case. It's optional though.
+- **No installation needed**: Just run the pipeline. If GEMINI_API_KEY is not set, it still works fine for clustering.
+
+**Example output without API key:**
+```
+Cluster 0: 150 users
+Cluster 1: 200 users
+Cluster 2: 180 users
+... (clustering works, just no AI descriptions)
+```
+
+**Example with API key:**
+```
+Cluster 0: "Users interested in product research and comparison"
+Cluster 1: "Quick browsers looking for specific items" 
+Cluster 2: "Repeat customers browsing sale items"
+... (AI generates descriptions like this)
+```
 
 ### Module 4: FlowBoost Trajectory
 - **Status**: May require model file
