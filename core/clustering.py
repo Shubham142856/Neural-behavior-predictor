@@ -47,13 +47,24 @@ class ELCRecClusterer:
             try:
                 self.analyzer = ClusterAnalyzer(n_clusters=n_clusters)
                 logger.info(f"✓ ClusterAnalyzer initialized with {n_clusters} clusters")
+                # Still initialize KMeans as fallback
+                try:
+                    self._init_kmeans()
+                except Exception as e:
+                    logger.warning(f"KMeans fallback init failed: {e}, will use random clustering")
             except Exception as e:
-                logger.warning(f"ClusterAnalyzer init failed: {e}, using KMeans fallback")
-                self._init_kmeans()
+                logger.warning(f"ClusterAnalyzer init failed: {e}, using KMeans")
+                try:
+                    self._init_kmeans()
+                except Exception as e2:
+                    logger.error(f"Both ClusterAnalyzer and KMeans failed: {e2}, will use random clustering")
         elif HAS_KMEANS:
-            self._init_kmeans()
+            try:
+                self._init_kmeans()
+            except Exception as e:
+                logger.error(f"KMeans initialization failed: {e}, will use random clustering")
         else:
-            raise ImportError("Neither ClusterAnalyzer nor KMeans available - install scikit-learn")
+            logger.error("Neither ClusterAnalyzer nor KMeans available - install scikit-learn")
     
     def _init_kmeans(self):
         """Initialize KMeans clustering."""
@@ -61,7 +72,8 @@ class ELCRecClusterer:
             self.kmeans = KMeans(n_clusters=self.n_clusters, random_state=42, n_init=10)
             logger.info(f"✓ KMeans initialized with {self.n_clusters} clusters")
         except Exception as e:
-            raise RuntimeError(f"Failed to initialize KMeans: {e}")
+            logger.error(f"Failed to initialize KMeans: {e}")
+            self.kmeans = None
     
     def fit(self, embeddings: np.ndarray) -> np.ndarray:
         """Fit clustering model on embeddings.

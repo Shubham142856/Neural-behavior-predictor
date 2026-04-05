@@ -20,7 +20,7 @@ class ClusterAnalyzer:
 
     def __init__(self, n_clusters, max_retries=3):
         self.n_clusters = n_clusters
-        self.kmeans = KMeans(n_clusters=n_clusters, random_state=42)
+        self.kmeans = KMeans(n_clusters=n_clusters, random_state=42, n_init=10)
         self.max_retries = max_retries
 
         # Load the Gemini API key from the environment
@@ -28,7 +28,13 @@ class ClusterAnalyzer:
         if not self.api_key:
             logger.warning("GEMINI_API_KEY is not set in config.env. Cluster descriptions will not work.")
 
-        self.client = OpenAI(api_key=self.api_key) if self.api_key else None
+        # Initialize OpenAI client only if API key is available
+        self.client = None
+        if self.api_key:
+            try:
+                self.client = OpenAI(api_key=self.api_key)
+            except Exception as e:
+                logger.warning(f"Failed to initialize OpenAI client: {e}. Clustering will work without API descriptions.")
 
     def fit_and_predict(self, embeddings_file="user_combined_embeddings.csv", output_file="clustered_users.csv"):
         df = pd.read_csv(embeddings_file, header=None, index_col=0)
