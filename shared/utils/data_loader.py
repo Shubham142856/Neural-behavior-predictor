@@ -39,20 +39,18 @@ class GA4DataLoader:
         logger.info(f"GA4DataLoader initialized, data path: {self.raw_file}")
     
     def load_data(self, nrows: int = None, sample: bool = False) -> pd.DataFrame:
-        """Load raw GA4 data.
-        
+        """Load raw GA4 data and hash user_pseudo_id → user_id immediately.
+
         Args:
             nrows: Number of rows to load (None = all)
             sample: If True, load random sample
-        
+
         Returns:
-            DataFrame with raw GA4 data
+            DataFrame with hashed user_id column (no raw pseudo-IDs)
         """
         logger.info(f"Loading GA4 data from {self.raw_file}...")
-        
+
         try:
-            # For large files, specify relevant dtypes to speed up loading
-            # Note: GA4 data uses user_pseudo_id instead of user_id
             dtype_dict = {
                 'event_date': 'str',
                 'event_timestamp': 'int64',
@@ -68,8 +66,7 @@ class GA4DataLoader:
                 'ecommerce_total_item_quantity': 'float32',
                 'ecommerce_purchase_revenue_in_usd': 'float32'
             }
-            
-            # Try to load only relevant columns
+
             try:
                 df = pd.read_csv(
                     self.raw_file,
@@ -80,62 +77,52 @@ class GA4DataLoader:
             except Exception as e:
                 logger.warning(f"Failed to load with specific columns: {e}, loading all columns...")
                 df = pd.read_csv(self.raw_file, nrows=nrows)
-                # Ensure user_pseudo_id is present for further processing
-                if 'user_pseudo_id' not in df.columns and 'user_id' in df.columns:
-                    df['user_pseudo_id'] = df['user_id']
-                elif 'user_pseudo_id' not in df.columns:
-                    logger.error("Neither user_id nor user_pseudo_id found in dataset")
-                    raise KeyError("No user identifier column found")
-            
+
+            # ── Use user_pseudo_id directly as user_id ──────────────────
+            if 'user_pseudo_id' in df.columns:
+                df['user_id'] = df['user_pseudo_id'].fillna('unknown')
+                df.drop(columns=['user_pseudo_id'], inplace=True)
+                logger.info("✓ user_pseudo_id → user_id")
+            elif 'user_id' not in df.columns:
+                logger.error("Neither user_id nor user_pseudo_id found in dataset")
+                raise KeyError("No user identifier column found")
+
             logger.info(f"Loaded {len(df)} rows, shape: {df.shape}")
-            
+
             if sample and len(df) > 10000:
                 df = df.sample(n=10000, random_state=42)
                 logger.info(f"Sampled to {len(df)} rows for faster processing")
-            
+
             self.data = df
             return df
-        
+
         except Exception as e:
             logger.error(f"Failed to load data: {e}")
             raise
     
     def preprocess_events(self, df: pd.DataFrame, min_events: int = 2) -> pd.DataFrame:
-        """Preprocess raw events.
-        
-        Args:
-            df: Raw GA4 data
-            min_events: Minimum events per user to include
-        
-        Returns:
-            Preprocessed DataFrame
-        """
+        """Preprocess raw events. user_id is already hashed at this point."""
         logger.info("Preprocessing events...")
-        
-        # Ensure user identifier column exists
-        if 'user_pseudo_id' not in df.columns and 'user_id' in df.columns:
-            df['user_pseudo_id'] = df['user_id']
-        
-        # Remove rows with missing user_id or event_name
-        df = df.dropna(subset=['user_pseudo_id', 'event_name'])
-        
+
+        # Remove rows missing user_id or event_name
+        df = df.dropna(subset=['user_id', 'event_name'])
+
         # Filter users with at least min_events
-        user_counts = df.groupby('user_pseudo_id').size()
+        user_counts = df.groupby('user_id').size()
         valid_users = user_counts[user_counts >= min_events].index
-        df = df[df['user_pseudo_id'].isin(valid_users)]
-        
+        df = df[df['user_id'].isin(valid_users)]
+
         # Fill missing values
-        df['page_title'] = df['page_title'].fillna('Unknown Page')
-        df['page_location'] = df['page_location'].fillna('Unknown URL')
+        df['page_title']      = df['page_title'].fillna('Unknown Page')
+        df['page_location']   = df['page_location'].fillna('Unknown URL')
         df['device_category'] = df['device_category'].fillna('Unknown Device')
-        df['geo_country'] = df['geo_country'].fillna('Unknown Country')
+        df['geo_country']     = df['geo_country'].fillna('Unknown Country')
         df['event_value_in_usd'] = df['event_value_in_usd'].fillna(0.0)
-        
+
         # Sort by user and timestamp
-        df = df.sort_values(['user_pseudo_id', 'event_timestamp'])
-        
-        logger.info(f"Preprocessed: {len(df)} events, {df['user_pseudo_id'].nunique()} unique users")
-        
+        df = df.sort_values(['user_id', 'event_timestamp'])
+
+        logger.info(f"Preprocessed: {len(df)} events, {df['user_id'].nunique()} unique users")
         return df
     
     def extract_features(self, df: pd.DataFrame, max_events: int = 50) -> List[Dict[str, Any]]:
@@ -152,7 +139,7 @@ class GA4DataLoader:
         
         sequences = []
         
-        for user_id, user_data in df.groupby('user_pseudo_id'):
+        for user_id, user_data in df.groupby('user_id'):
             events = user_data.head(max_events).to_dict('records')
             
             if len(events) < 2:

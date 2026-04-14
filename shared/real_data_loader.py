@@ -5,7 +5,8 @@ Loads actual user sequences from Google Merchandise Store dataset
 import json
 from pathlib import Path
 from typing import List, Dict, Any, Optional
-import random
+import numpy as np
+from shared.preprocessing.semantic_operators import pick_semantic_item
 
 class RealDataLoader:
     """Load real user behavior data from JSONL files"""
@@ -35,7 +36,8 @@ class RealDataLoader:
     
     def get_user_list(self, limit: int = 50) -> List[Dict[str, Any]]:
         """Get list of available users with summary info"""
-        sampled = random.sample(self.users, min(limit, len(self.users)))
+        indices = np.random.choice(len(self.users), size=min(limit, len(self.users)), replace=False)
+        sampled = [self.users[i] for i in indices]
         return [
             {
                 "user_id": u["user_id"],
@@ -73,13 +75,21 @@ class RealDataLoader:
         return events
     
     def get_random_user(self) -> Dict[str, Any]:
-        """Get a random user"""
-        user = random.choice(self.users)
+        """Get a semantically representative user (most similar to corpus average)."""
+        # Build a corpus-average event-type profile for comparison
+        all_event_types = [et for u in self.users for et in u.get("event_types", [])]
+        user_seqs = [u.get("event_types", []) for u in self.users]
+        user = pick_semantic_item(all_event_types, user_seqs)
+        # user is the event_types list — get the matching user dict
+        matched = next(
+            (u for u in self.users if u.get("event_types", []) == user),
+            self.users[0]
+        )
         return {
-            "user_id": user["user_id"],
-            "num_events": user.get("num_events", 0),
-            "event_types": user.get("event_types", []),
-            "pages": user.get("pages", [])
+            "user_id": matched["user_id"],
+            "num_events": matched.get("num_events", 0),
+            "event_types": matched.get("event_types", []),
+            "pages": matched.get("pages", [])
         }
 
 # Global loader instance

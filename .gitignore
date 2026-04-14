@@ -117,3 +117,5 @@ Thumbs.db
 tmp/
 temp/
 *.tmp
+
+tests/

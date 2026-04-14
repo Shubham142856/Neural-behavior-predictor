@@ -17,7 +17,7 @@ The project includes **real Google Analytics 4 (GA4) data** from the Google Merc
 | **Columns** | 60+ attributes |
 | **Source** | Kaggle - Google Merchandise Store Dataset |
 | **Date Range** | 2020-2021 |
-| **Status** | ✅ Ready to use |
+| **Status** |  Ready to use |
 
 ### Column Categories
 
