@@ -1,4 +1,4 @@
-# Neural Behavior Predictor v2.0 - Learnable Agent System
+# Neural Behavior Predictor - Learnable Agent System
 
 A unified ML pipeline for real-time user behavior prediction and personalized nudge generation with continuous reward-guided learning.
 
@@ -28,7 +28,7 @@ Predicts user behavior and generates personalized recommendations using 5 integr
 4. **FlowBoost** - Next-action trajectory prediction
 5. **Agent Interface** - LLM nudge generation (Google Gemini API)
 
-## 🏗️ Architecture
+##  Architecture
 
 ```
 User Events (POST /pipeline)
@@ -102,7 +102,7 @@ curl -X POST http://localhost:8010/pipeline \
 
 **API Documentation**: http://localhost:8010/docs (Swagger UI)
 
-## 📊 Real Dataset Included
+##  Real Dataset Included
 
 The project includes **real Google Analytics 4 data** from Google Merchandise Store:
 - **Location**: `data/raw/GA4_Google_merchendisestore_bigquery.csv`
@@ -115,7 +115,7 @@ Processed splits available in `data/google_merch_store/processed/`:
 - `val.jsonl` - Validation data (15%)
 - `test.jsonl` - Test data (15%)
 
-## 🔧 Configuration
+##  Configuration
 
 ### Environment File (.env)
 
@@ -139,7 +139,7 @@ ENVIRONMENT=production
 - The system gracefully works without it - you just get cluster numbers instead of descriptions
 
 **About the API Keys:**
-- ⚠️ **NEVER commit `.env` to git** - only `.env.example` should be version controlled
+-  **NEVER commit `.env` to git** - only `.env.example` should be version controlled
 - Keep sensitive keys private - they shouldn't be in code or version control
 
 ## 📁 Project Structure
@@ -355,7 +355,7 @@ curl http://localhost:8010/health
 
 Interactive Swagger UI: http://localhost:8010/docs
 
-## 🔒 Security
+##  Security
 
 ✓ **API Keys Secured**:
 - Gemini API key stored in `.env` (not committed to git)
@@ -417,7 +417,7 @@ pip install -r requirements.txt
 
 See project documentation for license information.
 
-## ✅ Systems Status (v2.0)
+## Systems Status 
 
 **Core Modules:**
 - [x] Module 1: Sincerity Filter - FFT-based validation ✓ ACTIVE
